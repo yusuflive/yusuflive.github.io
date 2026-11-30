@@ -144,3 +144,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tv-bar input[type=range]{width:110px;accent-color:var(--p)}
 .tv-searchrow{margin:0 0 14px}
 @media (max-width:560px){.tv-bar input[type=range]{width:80px}.tv-meta{flex:1 1 100%;order:-1}}
+
+/* hidden attribute must beat display:flex */
+.tv-idle[hidden],.tv-loading[hidden],.tv-bar[hidden]{display:none}
