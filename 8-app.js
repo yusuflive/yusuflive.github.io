@@ -1,0 +1,517 @@
+(() => {
+'use strict';
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem('rw_' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('rw_' + k, JSON.stringify(v)); } catch {} }
+};
+const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+
+/* ---------- i18n ---------- */
+const T = {
+  ar: {
+    logoAr: 'راديو يوسف', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
+    nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية',
+    search_ph: 'ابحث عن إذاعة أو دولة أو لغة أو تصنيف…', hero_h: 'كل إذاعات العالم... في مكان واحد', hero_p: 'استمع إلى محطاتك المفضلة من مصر والسعودية والعالم، مباشرة عبر الإنترنت.',
+    footer_src: 'بيانات المحطات من Radio Browser (مجتمعية ومفتوحة). لا يضمن الموقع عمل كل بث.',
+    follow: 'تابع يوسف:', play: 'تشغيل', pause: 'إيقاف مؤقت', retry: 'إعادة المحاولة', station_page: 'صفحة الإذاعة', fav_add: 'أضف للمفضلة', fav_rm: 'احذف من المفضلة',
+    sec_eg: 'الإذاعات المصرية', sec_sa: 'الإذاعات السعودية', sec_recent: 'استمعت مؤخرًا', sec_fav: 'مفضلتك', sec_cats: 'تصفح حسب التصنيف', sec_top: 'الأكثر تصويتًا عالميًا', view_all: 'عرض الكل ←',
+    api_err: 'تعذر تحميل الإذاعات حاليًا. يرجى المحاولة مرة أخرى.', none: 'لا توجد محطات مطابقة.', load_more: 'تحميل المزيد', loading: 'جاري التحميل…',
+    connecting: 'جاري الاتصال…', buffering: 'جاري التخزين المؤقت…', live: 'يعمل · بث مباشر', stopped: 'متوقف', fail: 'تعذر تشغيل هذه المحطة. جرّب إعادة المحاولة أو اختر محطة أخرى.', fail_mixed: 'تعذر التشغيل: البث يستخدم HTTP غير آمن وتحظره الصفحة الآمنة.', fallback: 'الرابط الأول فشل، جاري تجربة الرابط البديل…',
+    country: 'الدولة', language: 'اللغة', type: 'المحتوى', codec: 'الترميز', bitrate: 'معدل البت', votes: 'الأصوات', homepage: 'الموقع الرسمي', status: 'حالة البث', last_check: 'آخر فحص', city: 'المنطقة', open_stream: 'رابط البث المباشر',
+    st_ok: 'يعمل (آخر فحص)', st_bad: 'لم يعمل في آخر فحص', st_unk: 'غير مفحوص',
+    all_gen: 'عامة', f_all: 'الكل', f_country: 'كل الدول', f_lang: 'اللغة', f_tag: 'التصنيف', f_codec: 'الترميز', f_br: 'أقل معدل بت', f_order: 'الترتيب', o_votes: 'الأكثر تصويتًا', o_name: 'الاسم', o_clicks: 'الأكثر استماعًا', o_bitrate: 'معدل البت', go: 'بحث',
+    cat_news: 'أخبار', cat_talk: 'برامج حوارية', cat_music: 'موسيقى', cat_pop: 'بوب', cat_rock: 'روك', cat_classical: 'كلاسيك', cat_jazz: 'جاز', cat_sports: 'رياضة', cat_religious: 'دينية', cat_quran: 'القرآن الكريم', cat_arabic: 'عربية', cat_english: 'إنجليزية', cat_international: 'دولية', cat_youth: 'شبابية', cat_variety: 'منوعات', cat_entertainment: 'ترفيه',
+    cities: 'المناطق والمدن', city_note: 'مطابقة بالاسم',
+    arab_h: 'الإذاعات العربية', world_h: 'الإذاعات العالمية', cats_h: 'التصنيفات', cats_sub: 'التصنيفات التالية مأخوذة من قاعدة Radio Browser مع عدد المحطات المسجلة في كل منها.', cats_other: 'تصنيفات أخرى شائعة',
+    favs_h: 'المفضلة', favs_empty: 'لم تضف أي إذاعة بعد. اضغط ♡ على أي محطة.', recent_h: 'آخر ما استمعت إليه', resume: 'استكمال الاستماع', stations: 'محطة',
+    search_h: 'البحث', search_res: 'نتيجة', search_hint: 'اكتب اسم إذاعة أو دولة أو لغة أو نوع موسيقى.', not_found: 'الإذاعة غير موجودة.',
+    src_name: 'المصدر: ', sugg_st: 'إذاعة', sugg_tag: 'تصنيف', sugg_c: 'دولة'
+  },
+  en: {
+    logoAr: '', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy',
+    nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio',
+    search_ph: 'Search station, country, language or genre…', hero_h: 'All the world\u2019s radio... in one place', hero_p: 'Listen live to your favorite stations from Egypt, Saudi Arabia and around the world.',
+    footer_src: 'Station data from Radio Browser (open, community-maintained). Streams are not guaranteed to work.',
+    follow: 'Follow Yusuf:', play: 'Play', pause: 'Pause', retry: 'Retry', station_page: 'Station page', fav_add: 'Add to favorites', fav_rm: 'Remove from favorites',
+    sec_eg: 'Egyptian Radio', sec_sa: 'Saudi Radio', sec_recent: 'Recently played', sec_fav: 'Your favorites', sec_cats: 'Browse by category', sec_top: 'Top voted worldwide', view_all: 'View all →',
+    api_err: 'Could not load stations right now. Please try again.', none: 'No matching stations.', load_more: 'Load more', loading: 'Loading…',
+    connecting: 'Connecting…', buffering: 'Buffering…', live: 'Playing · live', stopped: 'Stopped', fail: 'This station could not be played. Try Retry or pick another one.', fail_mixed: 'Cannot play: the stream is insecure HTTP and blocked by this secure page.', fallback: 'First link failed, trying the fallback link…',
+    country: 'Country', language: 'Language', type: 'Content', codec: 'Codec', bitrate: 'Bitrate', votes: 'Votes', homepage: 'Website', status: 'Stream status', last_check: 'Last check', city: 'Region', open_stream: 'Direct stream URL',
+    st_ok: 'Working (last check)', st_bad: 'Failed last check', st_unk: 'Not checked',
+    all_gen: 'General', f_all: 'All', f_country: 'All countries', f_lang: 'Language', f_tag: 'Genre', f_codec: 'Codec', f_br: 'Min bitrate', f_order: 'Order', o_votes: 'Most voted', o_name: 'Name', o_clicks: 'Most listened', o_bitrate: 'Bitrate', go: 'Search',
+    cat_news: 'News', cat_talk: 'Talk', cat_music: 'Music', cat_pop: 'Pop', cat_rock: 'Rock', cat_classical: 'Classical', cat_jazz: 'Jazz', cat_sports: 'Sports', cat_religious: 'Religious', cat_quran: 'Quran', cat_arabic: 'Arabic', cat_english: 'English', cat_international: 'International', cat_youth: 'Youth', cat_variety: 'Variety', cat_entertainment: 'Entertainment',
+    cities: 'Regions & cities', city_note: 'name match',
+    arab_h: 'Arab Radio', world_h: 'World Radio', cats_h: 'Categories', cats_sub: 'These tags come from the Radio Browser database with the number of registered stations.', cats_other: 'Other popular tags',
+    favs_h: 'Favorites', favs_empty: 'No favorites yet. Tap ♡ on any station.', recent_h: 'Recently played', resume: 'Resume listening', stations: 'stations',
+    search_h: 'Search', search_res: 'results', search_hint: 'Type a station name, country, language or genre.', not_found: 'Station not found.',
+    src_name: 'Source: ', sugg_st: 'station', sugg_tag: 'tag', sugg_c: 'country'
+  }
+};
+let lang = LS.get('lang', 'ar');
+const t = k => (T[lang] && T[lang][k]) ?? T.ar[k] ?? k;
+function applyLang() {
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = t(e.dataset.i18n));
+  document.querySelectorAll('[data-i18n-ph]').forEach(e => e.placeholder = t(e.dataset.i18nPh));
+  $('#langbtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
+  document.title = lang === 'ar' ? 'راديو يوسف | Yusuf Radio' : 'Yusuf Radio';
+}
+
+/* ---------- Radio Browser client: dynamic server discovery + failover + cache ---------- */
+const FALLBACK_HOSTS = ['de1.api.radio-browser.info', 'de2.api.radio-browser.info', 'fi1.api.radio-browser.info', 'nl1.api.radio-browser.info'];
+let hosts = null;
+async function discover() {
+  if (hosts) return hosts;
+  const cached = LS.get('hosts', null);
+  if (cached && Date.now() - cached.t < 6 * 3600e3) return (hosts = cached.h);
+  let list = [];
+  try {
+    const r = await fetchTO('https://all.api.radio-browser.info/json/servers', 6000);
+    const j = await r.json();
+    list = [...new Set(j.map(s => s.name).filter(Boolean))];
+  } catch {}
+  if (!list.length) list = FALLBACK_HOSTS.slice();
+  list.sort(() => Math.random() - .5);
+  LS.set('hosts', { t: Date.now(), h: list });
+  return (hosts = list);
+}
+function fetchTO(url, ms = 10000) {
+  const c = new AbortController(); const id = setTimeout(() => c.abort(), ms);
+  return fetch(url, { signal: c.signal, headers: { Accept: 'application/json' } }).finally(() => clearTimeout(id));
+}
+const memCache = new Map();
+async function api(path, params = {}, { ttl = 600e3 } = {}) {
+  const qs = new URLSearchParams();
+  for (const [k, v] of Object.entries(params)) if (v !== '' && v != null && v !== false) qs.set(k, v);
+  const key = path + '?' + qs;
+  const m = memCache.get(key);
+  if (m && Date.now() - m.t < ttl) return m.d;
+  try { const s = sessionStorage.getItem('rwc_' + key); if (s) { const o = JSON.parse(s); if (Date.now() - o.t < ttl) { memCache.set(key, o); return o.d; } } } catch {}
+  let order = (await discover()).slice();
+  // try each server, retry the list once (Retry + Failover)
+  for (let round = 0; round < 2; round++) {
+    for (const h of order) {
+      try {
+        const r = await fetchTO(`https://${h}${path}${qs.toString() ? '?' + qs : ''}`, 9000);
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const d = await r.json();
+        const o = { t: Date.now(), d }; memCache.set(key, o);
+        try { sessionStorage.setItem('rwc_' + key, JSON.stringify(o)); } catch {}
+        hosts = [h, ...order.filter(x => x !== h)];
+        return d;
+      } catch { /* next server */ }
+    }
+  }
+  throw new Error('api');
+}
+const stationsSearch = (p, o) => api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, limit: 24, ...p }, o);
+
+/* ---------- constants ---------- */
+const ARAB = [['AE', 'الإمارات', 'UAE'], ['KW', 'الكويت', 'Kuwait'], ['QA', 'قطر', 'Qatar'], ['BH', 'البحرين', 'Bahrain'], ['OM', 'عمان', 'Oman'], ['JO', 'الأردن', 'Jordan'], ['LB', 'لبنان', 'Lebanon'], ['SY', 'سوريا', 'Syria'], ['IQ', 'العراق', 'Iraq'], ['PS', 'فلسطين', 'Palestine'], ['MA', 'المغرب', 'Morocco'], ['DZ', 'الجزائر', 'Algeria'], ['TN', 'تونس', 'Tunisia'], ['SD', 'السودان', 'Sudan'], ['YE', 'اليمن', 'Yemen'], ['LY', 'ليبيا', 'Libya']];
+const GULF = ['AE', 'KW', 'QA', 'BH', 'OM'];
+const WORLD = [['US', 'الولايات المتحدة', 'United States'], ['GB', 'المملكة المتحدة', 'United Kingdom'], ['FR', 'فرنسا', 'France'], ['DE', 'ألمانيا', 'Germany'], ['IT', 'إيطاليا', 'Italy'], ['TR', 'تركيا', 'Turkey'], ['IN', 'الهند', 'India'], ['JP', 'اليابان', 'Japan'], ['CA', 'كندا', 'Canada'], ['AU', 'أستراليا', 'Australia']];
+const CAT_TAGS = ['news', 'talk', 'music', 'pop', 'rock', 'classical', 'jazz', 'sports', 'religious', 'quran', 'arabic', 'english', 'international'];
+const COUNTRY_CATS = [['', 'all_gen'], ['news', 'cat_news'], ['music', 'cat_music'], ['quran', 'cat_quran'], ['sports', 'cat_sports'], ['talk', 'cat_talk'], ['pop', 'cat_pop'], ['youth', 'cat_youth'], ['variety', 'cat_variety']];
+const SA_CITIES = [['Riyadh', 'الرياض'], ['Jeddah', 'جدة'], ['Makkah', 'مكة'], ['Madinah', 'المدينة'], ['Dammam', 'الدمام'], ['Abha', 'أبها'], ['Tabuk', 'تبوك'], ['Qassim', 'القصيم']];
+const countryName = (cc, name) => { const a = [...ARAB, ...WORLD, ['EG', 'مصر', 'Egypt'], ['SA', 'السعودية', 'Saudi Arabia']].find(x => x[0] === cc); return a ? (lang === 'ar' ? a[1] : a[2]) : (name || cc); };
+let countriesCache = null;
+async function countryCounts() {
+  if (countriesCache) return countriesCache;
+  const d = await api('/json/countries', { hidebroken: true }, { ttl: 6 * 3600e3 });
+  countriesCache = Object.fromEntries(d.map(c => [c.iso_3166_1, c.stationcount]));
+  return countriesCache;
+}
+
+/* ---------- state: favorites / recents ---------- */
+let favs = LS.get('favs', []); // [{uuid,...station snapshot}]
+let recents = LS.get('recents', []);
+const isFav = u => favs.some(s => s.stationuuid === u);
+const snap = s => ({ stationuuid: s.stationuuid, name: s.name, url: s.url, url_resolved: s.url_resolved, favicon: s.favicon, country: s.country, countrycode: s.countrycode, language: s.language, tags: s.tags, codec: s.codec, bitrate: s.bitrate, homepage: s.homepage, lastcheckok: s.lastcheckok, lastchecktime_iso8601: s.lastchecktime_iso8601, state: s.state, votes: s.votes });
+function toggleFav(s) {
+  if (isFav(s.stationuuid)) favs = favs.filter(x => x.stationuuid !== s.stationuuid);
+  else favs.unshift(snap(s));
+  LS.set('favs', favs); syncFavUI();
+  if (location.hash.startsWith('#/favorites')) pageFavorites();
+  toast(isFav(s.stationuuid) ? t('fav_add') + ' ✓' : t('fav_rm') + ' ✓');
+}
+let pst = 'idle'; // idle | loading | playing | paused | failed
+function syncPlayUI() {
+  document.querySelectorAll('[data-play]').forEach(b => {
+    const mine = cur && b.dataset.play === cur.stationuuid;
+    const lab = mine && pst === 'playing' ? '⏸ ' + t('pause') : mine && pst === 'loading' ? '⏳ ' + t('connecting') : mine && pst === 'failed' ? '↻ ' + t('retry') : '▶ ' + t('play');
+    const small = b.classList.contains('btn') && b.textContent.trim().length <= 2;
+    b.textContent = small ? (mine && pst === 'playing' ? '⏸' : mine && pst === 'loading' ? '⏳' : '▶') : lab;
+    b.setAttribute('aria-pressed', mine && pst === 'playing');
+  });
+  document.querySelectorAll('[data-card]').forEach(c => c.classList.toggle('now', !!cur && c.dataset.card === cur.stationuuid));
+}
+function setPst(v) { pst = v; syncPlayUI(); }
+function syncFavUI() {
+  syncPlayUI();
+  document.querySelectorAll('[data-fav]').forEach(b => { const on = isFav(b.dataset.fav); b.classList.toggle('on', on); b.textContent = on ? '♥' : '♡'; b.title = on ? t('fav_rm') : t('fav_add'); b.setAttribute('aria-pressed', on); });
+  const pf = $('#pFav');
+  if (cur) { const on = isFav(cur.stationuuid); pf.textContent = on ? '♥' : '♡'; pf.classList.toggle('on', on); }
+}
+function toast(m) { const e = $('#toast'); e.textContent = m; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => e.hidden = true, 1800); }
+
+/* ---------- station registry for click handlers ---------- */
+const reg = new Map();
+const keep = list => { list.forEach(s => reg.set(s.stationuuid, s)); return list; };
+
+/* ---------- UI pieces ---------- */
+function logoHTML(s, size) {
+  const ch = esc((s.name || '?').trim().charAt(0).toUpperCase());
+  const fav = s.favicon && /^https?:/.test(s.favicon) ? s.favicon : '';
+  return `<div class="logo-s" ${size ? `style="width:${size}px;height:${size}px"` : ''}>${fav ? `<img loading="lazy" src="${esc(fav)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span>${ch}</span></div>`;
+}
+function statusTag(s) {
+  if (s.lastcheckok === 1) return `<span class="tag ok">● ${t('st_ok')}</span>`;
+  if (s.lastcheckok === 0) return `<span class="tag bad">● ${t('st_bad')}</span>`;
+  return `<span class="tag unk">${t('st_unk')}</span>`;
+}
+const tagList = s => (s.tags || '').split(',').map(x => x.trim()).filter(Boolean);
+function cardHTML(s) {
+  const tags = tagList(s).slice(0, 3).map(x => `<span class="tag">${esc(x)}</span>`).join('');
+  const now = cur && cur.stationuuid === s.stationuuid;
+  return `<article class="card${now ? ' now' : ''}" data-card="${esc(s.stationuuid)}">
+    <div class="c-top">${logoHTML(s)}<div style="min-width:0"><a class="c-name" href="#/station/${esc(s.stationuuid)}">${esc((s.name || '').trim() || '—')}</a>
+    <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(s.countrycode, s.country))}</span>${s.language ? `<span class="tag">${esc(s.language)}</span>` : ''}</div></div></div>
+    <div class="meta">${tags}${statusTag(s)}</div>
+    <div class="c-act"><button class="btn" data-play="${esc(s.stationuuid)}">▶ ${t('play')}</button><button class="ib" data-fav="${esc(s.stationuuid)}" aria-label="favorite">♡</button></div></article>`;
+}
+const skeleton = n => `<div class="grid">${'<div class="skel"></div>'.repeat(n)}</div>`;
+const errBox = () => `<div class="msg err">${t('api_err')}<div style="margin-top:12px"><button class="btn" onclick="location.reload()">${t('retry')}</button></div></div>`;
+
+/* paged station list bound to a container */
+function pagedList(host, params, { pageSize = 24, fetcher } = {}) {
+  let offset = 0, done = false, busy = false;
+  host.innerHTML = skeleton(8);
+  const load = async first => {
+    if (busy || done) return; busy = true;
+    try {
+      const list = keep(await (fetcher ? fetcher(offset, pageSize) : stationsSearch({ ...params, limit: pageSize, offset })));
+      if (first) host.innerHTML = list.length ? '<div class="grid"></div><div class="more"></div>' : `<div class="msg">${t('none')}</div>`;
+      const g = $('.grid', host); if (!g) return;
+      g.insertAdjacentHTML('beforeend', list.map(cardHTML).join(''));
+      offset += list.length;
+      if (list.length < pageSize) done = true;
+      const more = $('.more', host);
+      if (more) more.innerHTML = done ? '' : `<button class="btn ghost">${t('load_more')}</button>`;
+      if (more && !done) $('button', more).onclick = () => load(false);
+      syncFavUI();
+    } catch { if (first) host.innerHTML = errBox(); else toast(t('api_err')); }
+    busy = false;
+  };
+  load(true);
+}
+function hideEmptyChips(chips, build) { // remove chips with zero stations
+  chips.forEach(async c => { try { const r = await build(c); if (!r.length) { const e = document.querySelector(`[data-chip="${CSS.escape(c.key)}"]`); if (e && !e.classList.contains('on')) e.remove(); } } catch {} });
+}
+
+/* ---------- pages ---------- */
+const app = $('#app');
+const pageHead = (title, sub) => `<h1 class="pt">${title}</h1>${sub ? `<p class="sub">${sub}</p>` : ''}`;
+
+function heroCard() {
+  const last = recents[0];
+  if (!last) return '';
+  return `<div class="hero-card">${logoHTML(last)}<div class="grow"><span>${t('resume')}</span><b>${esc(last.name)}</b></div><button class="btn" data-play="${esc(last.stationuuid)}">▶ ${t('play')}</button></div>`;
+}
+async function pageHome() {
+  app.innerHTML = `<section class="hero"><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p><div id="heroSlot">${heroCard()}</div></section>
+  ${recents.length ? `<section class="sec"><div class="sec-h"><h2>${t('sec_recent')}</h2></div><div class="grid" id="rec"></div></section>` : ''}
+  <section class="sec"><div class="sec-h"><h2><span class="ccb">EG</span> ${t('sec_eg')}</h2><a href="#/country/EG">${t('view_all')}</a></div><div id="egH"></div></section>
+  <section class="sec"><div class="sec-h"><h2><span class="ccb">SA</span> ${t('sec_sa')}</h2><a href="#/country/SA">${t('view_all')}</a></div><div id="saH"></div></section>
+  <section class="sec"><div class="sec-h"><h2>${t('sec_cats')}</h2><a href="#/categories">${t('view_all')}</a></div><div class="chips" id="catH"></div></section>
+  <section class="sec"><div class="sec-h"><h2>${t('sec_top')}</h2></div><div id="topH"></div></section>`;
+  if (recents.length) { const r = $('#rec'); r.innerHTML = recents.slice(0, 6).map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join(''); }
+  const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(4); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(l[0])}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((l[0].name||'').trim())}</b></div><button class="btn" data-play="${esc(l[0].stationuuid)}">▶ ${t('play')}</button></div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
+  mini('#egH', { countrycode: 'EG' }); mini('#saH', { countrycode: 'SA' }); mini('#topH', {});
+  renderCatChips($('#catH'), 10);
+  syncFavUI();
+}
+async function renderCatChips(host, max) {
+  try {
+    const tags = await api('/json/tags', { order: 'stationcount', reverse: true, hidebroken: true, limit: 400 }, { ttl: 6 * 3600e3 });
+    const m = Object.fromEntries(tags.map(x => [x.name.toLowerCase(), x.stationcount]));
+    const list = CAT_TAGS.filter(k => m[k] > 0).slice(0, max || 99);
+    host.innerHTML = list.map(k => `<a class="chip" href="#/tag/${k}">${t('cat_' + k)}<small>${m[k].toLocaleString()}</small></a>`).join('');
+    return tags;
+  } catch { host.innerHTML = errBox(); return []; }
+}
+
+async function pageCountry(cc) {
+  const params = new URLSearchParams((location.hash.split('?')[1]) || '');
+  const tag = params.get('tag') || '', city = params.get('city') || '';
+  const gulf = cc === 'GULF';
+  const title = gulf ? (lang === 'ar' ? 'إذاعات الخليج العربي' : 'Gulf Arab Radio') : countryName(cc);
+  app.innerHTML = `<a href="#/${cc === 'EG' || cc === 'SA' ? '' : 'arab'}" class="sub">${lang === 'ar' ? '→' : '←'} ${t('nav_home')}</a>` + pageHead(title + ' ' + (cc.length === 2 ? `<span class="ccb">${cc}</span>` : ''), '') + '<div class="chips" id="chips"></div>' + (cc === 'SA' ? `<div class="sec-h"><h2 style="font-size:1.05rem">${t('cities')} <small style="color:var(--mut)">(${t('city_note')})</small></h2></div><div class="chips" id="cityChips"></div>` : '') + '<div id="list"></div>';
+  const base = gulf ? '#/gulf' : '#/country/' + cc;
+  const chips = COUNTRY_CATS.map(([k, lab]) => ({ key: 'c' + k, k, lab }));
+  $('#chips').innerHTML = chips.map(c => `<a class="chip${tag === c.k && !city ? ' on' : ''}" data-chip="${c.key}" href="${base}${c.k ? '?tag=' + c.k : ''}">${t(c.lab)}</a>`).join('');
+  const cparam = gulf ? undefined : cc;
+  hideEmptyChips(chips.filter(c => c.k), c => stationsSearch({ countrycode: cparam, tag: c.k, tagExact: true, limit: 1 }).then(r => r));
+  if (cc === 'SA') {
+    const cs = SA_CITIES.map(([en, ar]) => ({ key: 'x' + en, en, ar }));
+    $('#cityChips').innerHTML = cs.map(c => `<a class="chip${city === c.en ? ' on' : ''}" data-chip="x${c.en}" href="${base}?city=${c.en}">${lang === 'ar' ? c.ar : c.en}</a>`).join('');
+    hideEmptyChips(cs, c => stationsSearch({ countrycode: 'SA', name: c.en, limit: 1 }));
+  }
+  if (gulf) {
+    pagedList($('#list'), {}, { fetcher: async (off, n) => {
+      const per = await Promise.all(GULF.map(c => stationsSearch({ countrycode: c, tag, tagExact: tag ? true : undefined, limit: 12, offset: Math.floor(off / GULF.length) }).catch(() => [])));
+      return per.flat().sort((a, b) => b.votes - a.votes);
+    }, pageSize: 60 });
+    return;
+  }
+  pagedList($('#list'), { countrycode: cc, ...(tag ? { tag, tagExact: true } : {}), ...(city ? { name: city } : {}) });
+}
+
+async function pageGroup(kind) {
+  const list = kind === 'arab' ? ARAB : WORLD;
+  app.innerHTML = pageHead(t(kind === 'arab' ? 'arab_h' : 'world_h'), '') + (kind === 'arab' ? `<div class="chips"><a class="chip on" href="#/gulf">${lang === 'ar' ? 'إذاعات الخليج العربي' : 'Gulf Arab Radio'}</a><a class="chip" href="#/country/EG">${countryName('EG')}</a><a class="chip" href="#/country/SA">${countryName('SA')}</a></div>` : '') + `<div id="cc">${skeleton(6)}</div>`;
+  try {
+    const counts = await countryCounts();
+    const avail = list.filter(c => counts[c[0]] > 0);
+    $('#cc').innerHTML = `<div class="chips">${avail.map(c => `<a class="chip" href="#/country/${c[0]}">${lang === 'ar' ? c[1] : c[2]}<small>${counts[c[0]].toLocaleString()}</small></a>`).join('')}</div>`;
+    // preview top stations for each available country
+    const wrap = $('#cc'); 
+    for (const c of avail.slice(0, 8)) {
+      const sec = document.createElement('section'); sec.className = 'sec';
+      sec.innerHTML = `<div class="sec-h"><h2>${lang === 'ar' ? c[1] : c[2]}</h2><a href="#/country/${c[0]}">${t('view_all')}</a></div><div class="grid">${'<div class="skel"></div>'.repeat(4)}</div>`;
+      wrap.appendChild(sec);
+      stationsSearch({ countrycode: c[0], limit: 4 }).then(l => { keep(l); $('.grid', sec).innerHTML = l.map(cardHTML).join(''); syncFavUI(); }).catch(() => $('.grid', sec).innerHTML = errBox());
+    }
+  } catch { $('#cc').innerHTML = errBox(); }
+}
+
+async function pageCategories() {
+  app.innerHTML = pageHead(t('cats_h'), t('cats_sub')) + '<div class="chips" id="cc1">' + skeleton(1) + '</div><h2 style="font-size:1.1rem;margin-top:30px">' + t('cats_other') + '</h2><div class="chips" id="cc2"></div>';
+  const tags = await renderCatChips($('#cc1'));
+  const used = new Set(CAT_TAGS);
+  $('#cc2').innerHTML = tags.filter(x => !used.has(x.name.toLowerCase()) && x.name.length > 2 && x.name.length < 24 && !/^[\d\W]+$/.test(x.name)).slice(0, 40).map(x => `<a class="chip" href="#/tag/${encodeURIComponent(x.name)}">${esc(x.name)}<small>${x.stationcount.toLocaleString()}</small></a>`).join('');
+}
+function pageTag(tag) {
+  const label = CAT_TAGS.includes(tag) ? t('cat_' + tag) : tag;
+  app.innerHTML = `<a href="#/categories" class="sub">${lang === 'ar' ? '→' : '←'} ${t('nav_cats')}</a>` + pageHead(label) + '<div id="list"></div>';
+  pagedList($('#list'), { tag, tagExact: true });
+}
+
+async function pageSearch() {
+  const hp = new URLSearchParams(location.hash.split('?')[1] || '');
+  const v = Object.fromEntries(['q', 'cc', 'lang', 'tag', 'codec', 'br', 'order'].map(k => [k, hp.get(k) || '']));
+  app.innerHTML = pageHead(t('search_h')) + `<form class="filters" id="sf">
+    <input class="field" name="q" value="${esc(v.q)}" placeholder="${t('search_ph')}" style="grid-column:1/-1">
+    <select class="field" name="cc"><option value="">${t('f_country')}</option></select>
+    <input class="field" name="lang" placeholder="${t('f_lang')}" value="${esc(v.lang)}">
+    <input class="field" name="tag" placeholder="${t('f_tag')}" value="${esc(v.tag)}">
+    <select class="field" name="codec"><option value="">${t('f_codec')}</option>${['MP3', 'AAC', 'AAC+', 'OGG', 'HLS'].map(c => `<option ${v.codec === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+    <select class="field" name="br"><option value="">${t('f_br')}</option>${[64, 96, 128, 192].map(b => `<option ${v.br == b ? 'selected' : ''}>${b}</option>`).join('')}</select>
+    <select class="field" name="order">${[['votes', 'o_votes'], ['name', 'o_name'], ['clickcount', 'o_clicks'], ['bitrate', 'o_bitrate']].map(([k, l]) => `<option value="${k}" ${v.order === k ? 'selected' : ''}>${t(l)}</option>`).join('')}</select>
+    <button class="btn">${t('go')}</button></form><div id="list"></div>`;
+  const sel = $('select[name=cc]');
+  countryCounts().then(c => {
+    const ccs = Object.keys(c).filter(k => c[k] > 0);
+    const names = (() => { try { return new Intl.DisplayNames([lang], { type: 'region' }); } catch { return null; } })();
+    const opts = ccs.map(k => [k, (names && names.of(k)) || k]).sort((a, b) => a[1].localeCompare(b[1], lang));
+    sel.insertAdjacentHTML('beforeend', opts.map(([k, n]) => `<option value="${k}" ${v.cc === k ? 'selected' : ''}>${esc(n)} (${c[k]})</option>`).join(''));
+  }).catch(() => {});
+  $('#sf').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target); const p = new URLSearchParams(); for (const [k, val] of f) if (val) p.set(k, val); location.hash = '#/search' + (p.toString() ? '?' + p : ''); };
+  const any = Object.values(v).some(Boolean);
+  if (!any) { $('#list').innerHTML = `<div class="msg">${t('search_hint')}</div>`; return; }
+  const order = v.order || 'votes';
+  const common = { countrycode: v.cc, language: v.lang, codec: v.codec, bitrateMin: v.br, order, reverse: order !== 'name' };
+  let fetcher;
+  const words = v.q.toLowerCase().split(/\s+/).filter(Boolean);
+  if (v.q && words.length > 1) {
+    // multi-word: fetch by the longest word (name, then tag), keep rows that match every word in any field
+    const key = [...words].sort((a, b) => b.length - a.length)[0];
+    fetcher = async () => {
+      const rs = await Promise.allSettled([stationsSearch({ ...common, name: key, tag: v.tag, limit: 200 }), stationsSearch({ ...common, tag: key, limit: 200 }), stationsSearch({ ...common, country: key, limit: 200 })]);
+      if (rs.every(r => r.status === 'rejected')) throw new Error('api');
+      const seen = new Set(), out = [];
+      rs.forEach(r => r.status === 'fulfilled' && r.value.forEach(x => { if (seen.has(x.stationuuid)) return; seen.add(x.stationuuid); const hay = [x.name, x.tags, x.country, x.state, x.language, x.countrycode].join(' ').toLowerCase(); if (words.every(w => hay.includes(w))) out.push(x); }));
+      return out.sort((a, b) => b.votes - a.votes);
+    };
+  } else if (v.q) {
+    // name + tag + language + country-name searches merged and de-duplicated
+    fetcher = async (off, n) => {
+      const reqs = [stationsSearch({ ...common, name: v.q, tag: v.tag, limit: n, offset: off }), stationsSearch({ ...common, tag: v.q, language: v.lang, limit: n, offset: off }), stationsSearch({ ...common, countrycode: v.cc, country: v.q, limit: n, offset: off }), stationsSearch({ ...common, language: v.q, limit: n, offset: off })];
+      const rs = await Promise.allSettled(reqs);
+      if (rs.every(r => r.status === 'rejected')) throw new Error('api');
+      const seen = new Set(), out = [];
+      rs.forEach(r => r.status === 'fulfilled' && r.value.forEach(s => { if (!seen.has(s.stationuuid)) { seen.add(s.stationuuid); out.push(s); } }));
+      return out.sort((a, b) => (order === 'name' ? a.name.localeCompare(b.name) : b.votes - a.votes));
+    };
+  } else fetcher = (off, n) => stationsSearch({ ...common, tag: v.tag, limit: n, offset: off });
+  pagedList($('#list'), {}, { fetcher, pageSize: words.length > 1 ? 1000 : 24 });
+}
+
+function pageFavorites() {
+  app.innerHTML = `<span id="favHead"></span>` + pageHead(t('favs_h')) + (favs.length ? `<div class="grid">${favs.map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join('')}</div>` : `<div class="msg">${t('favs_empty')}</div>`)
+    + (recents.length ? `<section class="sec"><div class="sec-h"><h2>${t('recent_h')}</h2></div><div class="grid">${recents.map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join('')}</div></section>` : '');
+  syncFavUI();
+}
+
+async function pageStation(uuid) {
+  app.innerHTML = `<div class="detail"><div class="skel" style="height:200px"></div><div class="skel" style="height:200px"></div></div>`;
+  let s = reg.get(uuid);
+  try { const r = await api('/json/stations/byuuid/' + encodeURIComponent(uuid), {}, { ttl: 300e3 }); if (r[0]) s = r[0]; } catch { if (!s) { app.innerHTML = errBox(); return; } }
+  if (!s) { app.innerHTML = `<div class="msg">${t('not_found')}</div>`; return; }
+  reg.set(uuid, s);
+  const tags = tagList(s).map(x => `<a class="tag" href="#/tag/${encodeURIComponent(x)}">${esc(x)}</a>`).join(' ');
+  const row = (k, v) => v ? `<dt>${t(k)}</dt><dd>${v}</dd>` : '';
+  const safeHome = /^https?:\/\//.test(s.homepage || '') ? `<a href="${esc(s.homepage)}" target="_blank" rel="noopener noreferrer">${esc(s.homepage)}</a>` : '';
+  const stream = s.url_resolved || s.url;
+  app.innerHTML = `<div class="detail">${logoHTML(s)}<div><h1>${esc((s.name || '').trim())}</h1><div class="meta">${statusTag(s)}</div>
+    <dl class="dl">${row('country', esc(countryName(s.countrycode, s.country)))}${row('city', esc(s.state))}${row('language', esc(s.language))}${row('type', tags)}${row('codec', esc(s.codec) + (s.bitrate ? ' · ' + s.bitrate + ' kbps' : ''))}${row('votes', s.votes)}${row('homepage', safeHome)}${row('last_check', s.lastchecktime_iso8601 ? esc(new Date(s.lastchecktime_iso8601).toLocaleString(lang)) : '')}${row('open_stream', `<a href="${esc(stream)}" target="_blank" rel="noopener noreferrer">${esc(stream)}</a>`)}</dl>
+    <div class="c-act" style="max-width:340px"><button class="btn" data-play="${esc(uuid)}">▶ ${t('play')}</button><button class="ib" data-fav="${esc(uuid)}" aria-label="favorite">♡</button></div></div></div>
+    <div class="ad-slot" data-ad="station-detail"></div>
+    <section class="sec"><div class="sec-h"><h2>${lang === 'ar' ? 'إذاعات مشابهة' : 'Similar stations'}</h2></div><div id="sim">${skeleton(4)}</div></section>`;
+  syncFavUI();
+  const tg = tagList(s)[0];
+  stationsSearch({ countrycode: s.countrycode, tag: tg, tagExact: tg ? true : undefined, limit: 9 }).then(l => { l = keep(l.filter(x => x.stationuuid !== uuid).slice(0, 8)); $('#sim').innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : ''; syncFavUI(); }).catch(() => { const e = $('#sim'); if (e) e.innerHTML = ''; });
+}
+
+const STATIC = {
+  about: () => lang === 'ar' ? `<h1>حول الموقع</h1><p>راديو يوسف | Yusuf Radio موقع مجاني للاستماع إلى محطات الراديو عبر الإنترنت، مع تركيز على المحطات المصرية والسعودية.</p><h2>مصدر البيانات</h2><p>تُجلب المحطات مباشرة من <a href="https://api.radio-browser.info/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Radio Browser</a>، وهي قاعدة بيانات مفتوحة يحرّرها المجتمع. لا يضم الموقع «كل» إذاعات العالم، بل المحطات المسجلة في تلك القاعدة، ويمكن إضافة محطات جديدة إليها من موقعها.</p><h2>حالة البث</h2><p>الوسم «يعمل (آخر فحص)» يعني أن Radio Browser فحص الرابط ونجح في وقت سابق، ولا يضمن نجاحه الآن أو على جهازك. بعض الروابط لا تعمل على بعض المتصفحات أو الشبكات.</p><h2>الصيغ المدعومة</h2><p>MP3 وAAC وAAC+ وOGG حسب دعم المتصفح، وHLS عبر المتصفح أو مكتبة hls.js.</p>`
+    : `<h1>About</h1><p>Yusuf Radio is a free web player for internet radio stations, focused on Egypt and Saudi Arabia.</p><h2>Data source</h2><p>Stations come live from <a href="https://api.radio-browser.info/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Radio Browser</a>, an open community database. The site lists the stations registered there, not every station in the world. New stations can be added at the source.</p><h2>Stream status</h2><p>"Working (last check)" means Radio Browser tested the link successfully at some earlier time. It does not guarantee playback now or on your device.</p><h2>Formats</h2><p>MP3, AAC, AAC+, OGG depending on browser support, and HLS natively or through hls.js.</p>`,
+  privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم Radio Browser لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات أو أدوات تتبع حاليًا. عند إضافتها مستقبلًا ستُحدَّث هذه الصفحة.</p>`
+    : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls Radio Browser servers to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads or trackers today. This page will be updated if that changes.</p>`
+};
+
+/* ---------- router ---------- */
+function route() {
+  const h = location.hash || '#/';
+  const path = h.slice(1).split('?')[0];
+  const seg = path.split('/').filter(Boolean);
+  document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('on', a.dataset.r === (seg[0] || 'home') || (a.dataset.r === 'arab' && seg[0] === 'gulf')));
+  $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false');
+  scrollTo(0, 0);
+  const r = seg[0] || 'home';
+  if (r === 'home') pageHome();
+  else if (r === 'country') { const cc = (seg[1] || '').toUpperCase(); (cc === 'EG' || cc === 'SA' || /^[A-Z]{2}$/.test(cc)) ? pageCountry(cc) : pageHome(); }
+  else if (r === 'gulf') pageCountry('GULF');
+  else if (r === 'arab') pageGroup('arab');
+  else if (r === 'world') pageGroup('world');
+  else if (r === 'categories') pageCategories();
+  else if (r === 'tag') pageTag(decodeURIComponent(seg[1] || ''));
+  else if (r === 'search') pageSearch();
+  else if (r === 'favorites') pageFavorites();
+  else if (r === 'station') pageStation(seg[1]);
+  else if (r === 'about' || r === 'privacy') app.innerHTML = `<div class="prose">${STATIC[r]()}</div>`;
+  else pageHome();
+}
+addEventListener('hashchange', route);
+
+/* ---------- player ---------- */
+const audio = $('#audio'), player = $('#player');
+let cur = null, hls = null, tryIdx = 0, urls = [], stallT = null, userPaused = false;
+const setStatus = (k, cls, raw) => { const e = $('#pStatus'); e.textContent = raw || t(k); e.className = 'p-status ' + (cls || ''); e.dataset.k = k; };
+function cleanup() { clearTimeout(stallT); if (hls) { hls.destroy(); hls = null; } }
+function playStation(s) {
+  cur = s; reg.set(s.stationuuid, s); userPaused = false;
+  player.hidden = false;
+  $('#pName').textContent = (s.name || '').trim(); $('#pName').href = '#/station/' + s.stationuuid; $('#pPage').href = '#/station/' + s.stationuuid;
+  const lg = $('#pLogo'); const ch = ((s.name || '?').trim().charAt(0) || '?').toUpperCase(); const ph = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"><defs><linearGradient id="g"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><rect width="44" height="44" rx="10" fill="url(#g)"/><text x="22" y="30" font-size="22" font-family="sans-serif" font-weight="700" fill="#fff" text-anchor="middle">${ch.replace(/[<>&]/g,'')}</text></svg>`); lg.src = ph; lg.style.visibility = 'visible';
+  if (s.favicon && /^https?:/.test(s.favicon)) { lg.referrerPolicy = 'no-referrer'; lg.onerror = () => { lg.onerror = null; lg.src = ph; }; lg.src = s.favicon; }
+  recents = [snap(s), ...recents.filter(x => x.stationuuid !== s.stationuuid)].slice(0, 12); LS.set('recents', recents);
+  urls = [...new Set([s.url_resolved, s.url].filter(Boolean))]; tryIdx = 0;
+  fetch(`https://${(hosts || FALLBACK_HOSTS)[0]}/json/url/${encodeURIComponent(s.stationuuid)}`, { mode: 'no-cors' }).catch(() => {}); // polite click count
+  attempt();
+  document.querySelectorAll('[data-card]').forEach(c => c.classList.toggle('now', c.dataset.card === s.stationuuid));
+  syncFavUI();
+  if ('mediaSession' in navigator) { navigator.mediaSession.metadata = new MediaMetadata({ title: (s.name || '').trim(), artist: 'Yusuf Radio' }); navigator.mediaSession.setActionHandler('play', () => audio.play()); navigator.mediaSession.setActionHandler('pause', () => audio.pause()); }
+}
+function attempt() {
+  cleanup(); $('#pRetry').hidden = true;
+  const u = urls[tryIdx];
+  if (!u) return fail();
+  if (location.protocol === 'https:' && u.startsWith('http:')) { // blocked mixed content: skip to next url if any
+    if (tryIdx < urls.length - 1) { tryIdx++; return attempt(); }
+    return fail('fail_mixed');
+  }
+  setStatus(tryIdx ? 'fallback' : 'connecting', 'load'); player.classList.remove('playing'); $('#pPlay').textContent = '⏳'; setPst('loading');
+  const isHls = /\.m3u8(\?|$)/i.test(u) || (cur.codec || '').toUpperCase() === 'HLS' || cur.hls === 1;
+  audio.removeAttribute('src');
+  if (isHls && !audio.canPlayType('application/vnd.apple.mpegurl')) {
+    const mine = cur; const myTry = tryIdx;
+    loadHls().then(() => {
+      if (cur !== mine || tryIdx !== myTry) return;
+      if (!window.Hls || !Hls.isSupported()) return next();
+      hls = new Hls({ lowLatencyMode: false });
+      hls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) next(); });
+      hls.loadSource(u); hls.attachMedia(audio);
+      const p2 = audio.play(); if (p2 && p2.catch) p2.catch(() => {});
+    }).catch(() => next());
+  } else audio.src = u;
+  stallT = setTimeout(() => { if (audio.readyState < 3 && !userPaused) next(); }, 15000);
+  const p = audio.play(); if (p && p.catch) p.catch(e => { if (e.name === 'NotAllowedError') { setStatus('stopped', ''); $('#pPlay').textContent = '▶'; clearTimeout(stallT); setPst('paused'); } });
+}
+let hlsP = null;
+function loadHls() { // hls.js is loaded only when an HLS stream needs it
+  if (window.Hls) return Promise.resolve();
+  return hlsP || (hlsP = new Promise((res, rej) => { const e = document.createElement('script'); e.src = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js'; e.onload = res; e.onerror = () => { hlsP = null; rej(new Error('hls')); }; document.head.appendChild(e); }));
+}
+function next() { cleanup(); if (tryIdx < urls.length - 1) { tryIdx++; attempt(); } else fail(); }
+function fail(k) { cleanup(); audio.removeAttribute('src'); audio.load(); setStatus('fail', 'err', t(k || 'fail')); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pRetry').hidden = false; setPst('failed'); }
+audio.addEventListener('playing', () => { clearTimeout(stallT); setStatus('live', 'ok'); player.classList.add('playing'); $('#pPlay').textContent = '⏸'; $('#pPlay').setAttribute('aria-label', t('pause')); setPst('playing'); });
+audio.addEventListener('waiting', () => { if (cur && !userPaused) { setStatus('buffering', 'load'); player.classList.remove('playing'); setPst('loading'); } });
+audio.addEventListener('pause', () => { if (!audio.src && !hls) return; if (userPaused) { setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); } });
+audio.addEventListener('error', () => { if (cur && audio.getAttribute('src')) next(); });
+$('#pPlay').onclick = () => {
+  if (!cur) return;
+  if (!$('#pRetry').hidden) return attempt();
+  if (audio.paused) { userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); } else { userPaused = true; audio.pause(); }
+};
+$('#pRetry').onclick = () => { tryIdx = 0; attempt(); };
+const vol = $('#pVol'); vol.value = LS.get('vol', 0.8); audio.volume = +vol.value;
+let muted = false;
+const volIcon = () => $('#pMute').textContent = (muted || audio.volume === 0) ? '🔇' : audio.volume < .5 ? '🔉' : '🔊';
+vol.oninput = () => { audio.volume = +vol.value; muted = false; audio.muted = false; LS.set('vol', +vol.value); volIcon(); };
+$('#pMute').onclick = () => { muted = !muted; audio.muted = muted; volIcon(); };
+$('#pFav').onclick = () => cur && toggleFav(cur);
+volIcon();
+
+/* ---------- global events ---------- */
+document.addEventListener('click', e => {
+  const p = e.target.closest('[data-play]'); if (p) { const s = reg.get(p.dataset.play); if (s) { if (cur && cur.stationuuid === s.stationuuid && !audio.paused) { userPaused = true; audio.pause(); } else playStation(s); } return; }
+  const f = e.target.closest('[data-fav]'); if (f) { const s = reg.get(f.dataset.fav); if (s) toggleFav(s); }
+});
+$('#burger').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
+$('#langbtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; LS.set('lang', lang); applyLang(); if (cur) { $('#pPage').textContent = t('station_page'); if ($('#pStatus').dataset.k) setStatus($('#pStatus').dataset.k, $('#pStatus').className.replace('p-status', '').trim()); } route(); syncFavUI(); };
+
+/* search box with suggestions */
+const q = $('#q'), sg = $('#sugg');
+let tagNames = null;
+const suggest = debounce(async () => {
+  const v = q.value.trim(); if (v.length < 2) { sg.hidden = true; return; }
+  const items = [];
+  try {
+    const [st, tags] = await Promise.all([stationsSearch({ name: v, limit: 5 }), tagNames ? tagNames : (tagNames = api('/json/tags', { order: 'stationcount', reverse: true, hidebroken: true, limit: 500 }, { ttl: 6 * 3600e3 }))]);
+    st.forEach(s => { keep([s]); items.push({ l: (s.name || '').trim(), s: `${t('sugg_st')} · ${countryName(s.countrycode, s.country)}`, h: '#/station/' + s.stationuuid }); });
+    tags.filter(x => x.name.toLowerCase().includes(v.toLowerCase())).slice(0, 3).forEach(x => items.push({ l: x.name, s: `${t('sugg_tag')} · ${x.stationcount}`, h: '#/tag/' + encodeURIComponent(x.name) }));
+    const counts = await countryCounts().catch(() => ({}));
+    [...ARAB, ...WORLD, ['EG', 'مصر', 'Egypt'], ['SA', 'السعودية', 'Saudi Arabia']].filter(c => (c[1].includes(v) || c[2].toLowerCase().includes(v.toLowerCase())) && counts[c[0]] > 0).slice(0, 2).forEach(c => items.push({ l: lang === 'ar' ? c[1] : c[2], s: t('sugg_c'), h: '#/country/' + c[0] }));
+  } catch {}
+  if (q.value.trim() !== v) return;
+  sg.innerHTML = items.map((i, n) => `<li data-h="${esc(i.h)}" data-n="${n}"><span>${esc(i.l)}</span><small>${esc(i.s)}</small></li>`).join('');
+  sg.hidden = !items.length;
+}, 300);
+q.addEventListener('input', suggest);
+q.addEventListener('keydown', e => {
+  const lis = [...sg.children]; let i = lis.findIndex(x => x.classList.contains('act'));
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!lis.length) return; lis[i]?.classList.remove('act'); i = e.key === 'ArrowDown' ? (i + 1) % lis.length : (i <= 0 ? lis.length - 1 : i - 1); lis[i].classList.add('act'); }
+  else if (e.key === 'Escape') sg.hidden = true;
+  else if (e.key === 'Enter' && i >= 0) { e.preventDefault(); location.hash = lis[i].dataset.h; sg.hidden = true; }
+});
+sg.addEventListener('mousedown', e => { const li = e.target.closest('li'); if (li) { e.preventDefault(); location.hash = li.dataset.h; sg.hidden = true; q.blur(); } });
+document.addEventListener('click', e => { if (!e.target.closest('#hsearch')) sg.hidden = true; });
+$('#hsearch').onsubmit = e => { e.preventDefault(); const v = q.value.trim(); if (v) { sg.hidden = true; location.hash = '#/search?q=' + encodeURIComponent(v); } };
+
+/* init */
+applyLang();
+route();
+})();
