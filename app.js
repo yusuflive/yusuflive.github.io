@@ -587,13 +587,6 @@ async function pageTv() {
 }
 
 /* ---------- router ---------- */
-function pageWelcome() {
-  app.innerHTML = `<section class="hero"><h1>${t('gate_h')}</h1><p>${t('gate_p')}</p></section>
-  <div class="gate-grid">
-    <a class="gate-card" href="#/home" data-entry="radio"><span class="gate-ic">📻</span><b>${t('gate_radio')}</b><span>${t('gate_radio_p')}</span></a>
-    <a class="gate-card" href="#/tv" data-entry="tv"><span class="gate-ic">📺</span><b>${t('gate_tv')}</b><span>${t('gate_tv_p')}</span></a>
-  </div>`;
-}
 function route() {
   const h = location.hash || '#/';
   const path = h.slice(1).split('?')[0];
@@ -601,13 +594,7 @@ function route() {
   document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('on', a.dataset.r === seg[0] || (a.dataset.r === 'arab' && seg[0] === 'gulf')));
   $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false');
   scrollTo(0, 0);
-  const r = seg[0] || 'welcome';
-  if (r === 'welcome') {
-    const e = LS.get('entry', '');
-    if (e === 'tv') return location.replace('#/tv');
-    if (e === 'radio') return location.replace('#/home');
-    return pageWelcome();
-  }
+  const r = seg[0] || 'home';
   if (r === 'home') pageHome();
   else if (r === 'country') { const cc = (seg[1] || '').toUpperCase(); (cc === 'EG' || cc === 'SA' || /^[A-Z]{2}$/.test(cc)) ? pageCountry(cc) : pageHome(); }
   else if (r === 'gulf') pageCountry('GULF');
@@ -703,7 +690,6 @@ document.addEventListener('click', e => {
   const tp = e.target.closest('[data-tvplay]'); if (tp) { const c = tvReg.get(tp.dataset.tvplay); if (c) tvPlay(c); return; }
   const tf = e.target.closest('[data-tvfav]'); if (tf) { const c = tvReg.get(tf.dataset.tvfav); if (c) toggleTvFav(c); return; }
   const tc = e.target.closest('[data-tvcat]'); if (tc) { tvCat = tc.dataset.tvcat; tvShown = 24; document.querySelectorAll('[data-tvcat]').forEach(x => x.classList.toggle('on', x === tc)); renderTvGrid(); }
-  const ge = e.target.closest('[data-entry]'); if (ge) LS.set('entry', ge.dataset.entry);
 });
 $('#burger').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
 $('#langbtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; LS.set('lang', lang); applyLang(); if (cur) { $('#pPage').textContent = t('station_page'); if ($('#pStatus').dataset.k) setStatus($('#pStatus').dataset.k, $('#pStatus').className.replace('p-status', '').trim()); } route(); syncFavUI(); };
