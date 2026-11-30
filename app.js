@@ -19,7 +19,7 @@ const T = {
     follow: 'تابع يوسف:', play: 'تشغيل', pause: 'إيقاف مؤقت', retry: 'إعادة المحاولة', station_page: 'صفحة الإذاعة', fav_add: 'أضف للمفضلة', fav_rm: 'احذف من المفضلة',
     sec_eg: 'الإذاعات المصرية', sec_sa: 'الإذاعات السعودية', sec_recent: 'استمعت مؤخرًا', sec_fav: 'مفضلتك', sec_cats: 'تصفح حسب التصنيف', sec_top: 'الأكثر تصويتًا عالميًا', view_all: 'عرض الكل ←',
     api_err: 'تعذر تحميل الإذاعات حاليًا. يرجى المحاولة مرة أخرى.', none: 'لا توجد محطات مطابقة.', load_more: 'تحميل المزيد', loading: 'جاري التحميل…',
-    connecting: 'جاري الاتصال…', buffering: 'جاري التخزين المؤقت…', live: 'يعمل · بث مباشر', stopped: 'متوقف', fail: 'تعذر تشغيل هذه المحطة. جرّب إعادة المحاولة أو اختر محطة أخرى.', fail_mixed: 'تعذر التشغيل: البث يستخدم HTTP غير آمن وتحظره الصفحة الآمنة.', fallback: 'الرابط الأول فشل، جاري تجربة الرابط البديل…',
+    insecure: 'غير متاح هنا (بث HTTP)', connecting: 'جاري الاتصال…', buffering: 'جاري التخزين المؤقت…', live: 'يعمل · بث مباشر', stopped: 'متوقف', fail: 'تعذر تشغيل هذه المحطة. جرّب إعادة المحاولة أو اختر محطة أخرى.', fail_mixed: 'تعذر التشغيل: البث يستخدم HTTP غير آمن وتحظره الصفحة الآمنة.', fallback: 'الرابط الأول فشل، جاري تجربة الرابط البديل…',
     country: 'الدولة', language: 'اللغة', type: 'المحتوى', codec: 'الترميز', bitrate: 'معدل البت', votes: 'الأصوات', homepage: 'الموقع الرسمي', status: 'حالة البث', last_check: 'آخر فحص', city: 'المنطقة', open_stream: 'رابط البث المباشر',
     st_ok: 'يعمل (آخر فحص)', st_bad: 'لم يعمل في آخر فحص', st_unk: 'غير مفحوص',
     all_gen: 'عامة', f_all: 'الكل', f_country: 'كل الدول', f_lang: 'اللغة', f_tag: 'التصنيف', f_codec: 'الترميز', f_br: 'أقل معدل بت', f_order: 'الترتيب', o_votes: 'الأكثر تصويتًا', o_name: 'الاسم', o_clicks: 'الأكثر استماعًا', o_bitrate: 'معدل البت', go: 'بحث',
@@ -38,7 +38,7 @@ const T = {
     follow: 'Follow Yusuf:', play: 'Play', pause: 'Pause', retry: 'Retry', station_page: 'Station page', fav_add: 'Add to favorites', fav_rm: 'Remove from favorites',
     sec_eg: 'Egyptian Radio', sec_sa: 'Saudi Radio', sec_recent: 'Recently played', sec_fav: 'Your favorites', sec_cats: 'Browse by category', sec_top: 'Top voted worldwide', view_all: 'View all →',
     api_err: 'Could not load stations right now. Please try again.', none: 'No matching stations.', load_more: 'Load more', loading: 'Loading…',
-    connecting: 'Connecting…', buffering: 'Buffering…', live: 'Playing · live', stopped: 'Stopped', fail: 'This station could not be played. Try Retry or pick another one.', fail_mixed: 'Cannot play: the stream is insecure HTTP and blocked by this secure page.', fallback: 'First link failed, trying the fallback link…',
+    insecure: 'Unavailable here (HTTP stream)', connecting: 'Connecting…', buffering: 'Buffering…', live: 'Playing · live', stopped: 'Stopped', fail: 'This station could not be played. Try Retry or pick another one.', fail_mixed: 'Cannot play: the stream is insecure HTTP and blocked by this secure page.', fallback: 'First link failed, trying the fallback link…',
     country: 'Country', language: 'Language', type: 'Content', codec: 'Codec', bitrate: 'Bitrate', votes: 'Votes', homepage: 'Website', status: 'Stream status', last_check: 'Last check', city: 'Region', open_stream: 'Direct stream URL',
     st_ok: 'Working (last check)', st_bad: 'Failed last check', st_unk: 'Not checked',
     all_gen: 'General', f_all: 'All', f_country: 'All countries', f_lang: 'Language', f_tag: 'Genre', f_codec: 'Codec', f_br: 'Min bitrate', f_order: 'Order', o_votes: 'Most voted', o_name: 'Name', o_clicks: 'Most listened', o_bitrate: 'Bitrate', go: 'Search',
@@ -107,7 +107,10 @@ async function api(path, params = {}, { ttl = 600e3 } = {}) {
   }
   throw new Error('api');
 }
-const stationsSearch = (p, o) => api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, limit: 24, ...p }, o);
+const secure = s => location.protocol !== 'https:' || /^https:/i.test(s.url_resolved || '') || /^https:/i.test(s.url || '');
+const sortSecure = l => location.protocol === 'https:' ? [...l.filter(secure), ...l.filter(x => !secure(x))] : l;
+const playBtn = (s, id) => secure(s) ? `<button class="btn" data-play="${esc(id)}">▶ ${t('play')}</button>` : `<button class="btn nosec" disabled data-nosec="1" title="${t('insecure')}">⛔ ${t('insecure')}</button>`;
+const stationsSearch = (p, o) => api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, limit: 24, ...p }, o).then(sortSecure);
 
 /* ---------- constants ---------- */
 const ARAB = [['AE', 'الإمارات', 'UAE'], ['KW', 'الكويت', 'Kuwait'], ['QA', 'قطر', 'Qatar'], ['BH', 'البحرين', 'Bahrain'], ['OM', 'عمان', 'Oman'], ['JO', 'الأردن', 'Jordan'], ['LB', 'لبنان', 'Lebanon'], ['SY', 'سوريا', 'Syria'], ['IQ', 'العراق', 'Iraq'], ['PS', 'فلسطين', 'Palestine'], ['MA', 'المغرب', 'Morocco'], ['DZ', 'الجزائر', 'Algeria'], ['TN', 'تونس', 'Tunisia'], ['SD', 'السودان', 'Sudan'], ['YE', 'اليمن', 'Yemen'], ['LY', 'ليبيا', 'Libya']];
@@ -180,7 +183,7 @@ function cardHTML(s) {
     <div class="c-top">${logoHTML(s)}<div style="min-width:0"><a class="c-name" href="#/station/${esc(s.stationuuid)}">${esc((s.name || '').trim() || '—')}</a>
     <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(s.countrycode, s.country))}</span>${s.language ? `<span class="tag">${esc(s.language)}</span>` : ''}</div></div></div>
     <div class="meta">${tags}${statusTag(s)}</div>
-    <div class="c-act"><button class="btn" data-play="${esc(s.stationuuid)}">▶ ${t('play')}</button><button class="ib" data-fav="${esc(s.stationuuid)}" aria-label="favorite">♡</button></div></article>`;
+    <div class="c-act">${playBtn(s, s.stationuuid)}<button class="ib" data-fav="${esc(s.stationuuid)}" aria-label="favorite">♡</button></div></article>`;
 }
 const skeleton = n => `<div class="grid">${'<div class="skel"></div>'.repeat(n)}</div>`;
 const errBox = () => `<div class="msg err">${t('api_err')}<div style="margin-top:12px"><button class="btn" onclick="location.reload()">${t('retry')}</button></div></div>`;
@@ -218,7 +221,7 @@ const pageHead = (title, sub) => `<h1 class="pt">${title}</h1>${sub ? `<p class=
 function heroCard() {
   const last = recents[0];
   if (!last) return '';
-  return `<div class="hero-card">${logoHTML(last)}<div class="grow"><span>${t('resume')}</span><b>${esc(last.name)}</b></div><button class="btn" data-play="${esc(last.stationuuid)}">▶ ${t('play')}</button></div>`;
+  return `<div class="hero-card">${logoHTML(last)}<div class="grow"><span>${t('resume')}</span><b>${esc(last.name)}</b></div>${playBtn(last, last.stationuuid)}</div>`;
 }
 async function pageHome() {
   app.innerHTML = `<section class="hero"><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p><div id="heroSlot">${heroCard()}</div></section>
@@ -228,7 +231,7 @@ async function pageHome() {
   <section class="sec"><div class="sec-h"><h2>${t('sec_cats')}</h2><a href="#/categories">${t('view_all')}</a></div><div class="chips" id="catH"></div></section>
   <section class="sec"><div class="sec-h"><h2>${t('sec_top')}</h2></div><div id="topH"></div></section>`;
   if (recents.length) { const r = $('#rec'); r.innerHTML = recents.slice(0, 6).map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join(''); }
-  const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(4); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); const hp = l.find(x => /^https:/i.test(x.url_resolved || x.url || '')) || l[0]; if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(hp)}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((hp.name||'').trim())}</b></div><button class="btn" data-play="${esc(hp.stationuuid)}">▶ ${t('play')}</button></div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
+  const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(4); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); const hp = l.find(secure) || l[0]; if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(hp)}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((hp.name||'').trim())}</b></div>${playBtn(hp, hp.stationuuid)}</div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
   mini('#egH', { countrycode: 'EG' }); mini('#saH', { countrycode: 'SA' }); mini('#topH', {});
   renderCatChips($('#catH'), 10);
   syncFavUI();
@@ -367,7 +370,7 @@ async function pageStation(uuid) {
   const stream = s.url_resolved || s.url;
   app.innerHTML = `<div class="detail">${logoHTML(s)}<div><h1>${esc((s.name || '').trim())}</h1><div class="meta">${statusTag(s)}</div>
     <dl class="dl">${row('country', esc(countryName(s.countrycode, s.country)))}${row('city', esc(s.state))}${row('language', esc(s.language))}${row('type', tags)}${row('codec', esc(s.codec) + (s.bitrate ? ' · ' + s.bitrate + ' kbps' : ''))}${row('votes', s.votes)}${row('homepage', safeHome)}${row('last_check', s.lastchecktime_iso8601 ? esc(new Date(s.lastchecktime_iso8601).toLocaleString(lang)) : '')}${row('open_stream', `<a href="${esc(stream)}" target="_blank" rel="noopener noreferrer">${esc(stream)}</a>`)}</dl>
-    <div class="c-act" style="max-width:340px"><button class="btn" data-play="${esc(uuid)}">▶ ${t('play')}</button><button class="ib" data-fav="${esc(uuid)}" aria-label="favorite">♡</button></div></div></div>
+    <div class="c-act" style="max-width:340px">${playBtn(s, uuid)}<button class="ib" data-fav="${esc(uuid)}" aria-label="favorite">♡</button></div></div></div>
     <div class="ad-slot" data-ad="station-detail"></div>
     <section class="sec"><div class="sec-h"><h2>${lang === 'ar' ? 'إذاعات مشابهة' : 'Similar stations'}</h2></div><div id="sim">${skeleton(4)}</div></section>`;
   syncFavUI();
