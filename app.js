@@ -406,6 +406,7 @@ const STATIC = {
 const TV_CAT_MAP = { general: 'cat_general', news: 'cat_news', sports: 'cat_sports', kids: 'cat_kids', culture: 'cat_culture', education: 'cat_education', religious: 'cat_religious', faith: 'cat_faith', movies: 'cat_movies', documentary: 'cat_documentary', music: 'cat_music', entertainment: 'cat_entertainment', series: 'cat_series', family: 'cat_family', lifestyle: 'cat_lifestyle', animation: 'cat_animation', comedy: 'cat_comedy', business: 'cat_business', travel: 'cat_travel', weather: 'cat_weather', science: 'cat_science', shop: 'cat_shop', classic: 'cat_classic', outdoor: 'cat_outdoor', relax: 'cat_relax', legislative: 'cat_legislative', cooking: 'cat_cooking', auto: 'cat_auto' };
 const tvCatLabel = x => { const k = TV_CAT_MAP[x]; return (k && t(k) !== k) ? t(k) : x; };
 const TV_BLOCK = /mekameleen|mekamelin|مكملين/i;
+const tvBlocked = c => TV_BLOCK.test(c.name || '') || TV_BLOCK.test(c.id || '') || (c.urls || []).some(u => TV_BLOCK.test(u));
 const TV_FEATURED = [
   { id: 'feat:aja', name: 'الجزيرة | Al Jazeera Arabic', cats: ['news'], urls: ['https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8'], country: 'QA' },
   { id: 'feat:ajm', name: 'الجزيرة مباشر | Al Jazeera Mubasher', cats: ['news'], urls: ['https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8'], country: 'QA' },
@@ -420,6 +421,7 @@ const TV_FEATURED = [
 const TV_MAGHREB = ['MA', 'DZ', 'TN', 'LY', 'MR'];
 const tvReg = new Map();
 let tvFavs = LS.get('tvfavs', []);
+{ const cleanFavs = tvFavs.filter(c => !tvBlocked(c)); if (cleanFavs.length !== tvFavs.length) { tvFavs = cleanFavs; LS.set('tvfavs', tvFavs); } }
 const isTvFav = id => tvFavs.some(c => c.id === id);
 function toggleTvFav(c) {
   if (isTvFav(c.id)) tvFavs = tvFavs.filter(x => x.id !== c.id);
@@ -470,7 +472,7 @@ async function tvLoad(codes) {
 }
 let tvChans = [], tvCat = '', tvQ = '', tvFavOnly = false, tvShown = 24;
 function tvFiltered() {
-  let l = tvChans;
+  let l = tvChans.filter(c => !tvBlocked(c));
   if (tvFavOnly) l = l.filter(c => isTvFav(c.id));
   if (tvCat) l = l.filter(c => c.cats.includes(tvCat));
   if (tvQ) { const v = tvQ.toLowerCase(); l = l.filter(c => c.name.toLowerCase().includes(v)); }
