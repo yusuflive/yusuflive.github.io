@@ -581,7 +581,7 @@ function tvSetStatus(txt, cls) { const e = $('#tvStatus'); if (e) { e.textConten
 function tvCleanup() { clearTimeout(tvStall); if (tvHls) { tvHls.destroy(); tvHls = null; } }
 function tvStop() {
   tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); }
-  tvCur = null;
+  tvCur = null; try { if (window.YLAndroid) YLAndroid.state(2, ''); } catch {}
   const idle = $('#tvIdle'), bar = $('#tvBar'), ld = $('#tvLoad');
   if (idle) idle.hidden = false; if (bar) bar.hidden = true; if (ld) ld.hidden = true;
 }
@@ -594,6 +594,7 @@ function tvPlay(c) {
   const lg = $('#tvLogo'); lg.style.visibility = 'hidden';
   if (c.logo && /^https?:/.test(c.logo)) { lg.referrerPolicy = 'no-referrer'; lg.onerror = () => { lg.style.visibility = 'hidden'; }; lg.src = c.logo; lg.style.visibility = 'visible'; }
   $('#tvPlay').textContent = '⏳';
+  setMediaSession(c, 'tv');
   scrollTo({ top: 0, behavior: 'smooth' });
   tvAttempt();
 }
@@ -634,7 +635,8 @@ function tvNext() { tvCleanup(); if (tvTry < tvUrls.length - 1) { tvTry++; tvAtt
 function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; const pb = $('#tvPlay'); if (pb) pb.textContent = '▶'; }
 function bindTv() {
   const v = $('#tvVideo'); if (!v) return;
-  v.addEventListener('playing', () => { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
+  v.addEventListener('playing', () => { msState('playing'); ylNotify(true, tvCur && tvCur.name); clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
+  v.addEventListener('pause', () => { if (!tvCur) return; msState('paused'); if (tvUserPaused) ylNotify(false, tvCur.name); });
   v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
   v.addEventListener('timeupdate', () => { if (!v.paused && v.readyState >= 3) $('#tvLoad').hidden = true; });
   v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
@@ -735,7 +737,7 @@ function playStation(s) {
   attempt();
   document.querySelectorAll('[data-card]').forEach(c => c.classList.toggle('now', c.dataset.card === s.stationuuid));
   syncFavUI();
-  setMediaSession(s);
+  setMediaSession(s, 'radio');
 }
 // Browser blocked play() (no user gesture): wait for a tap instead of reporting a network failure.
 function needTap() { clearTimeout(stallT); userPaused = true; setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); }
@@ -780,15 +782,24 @@ let waitT = null, recon = 0;
 const clearWatch = () => { clearTimeout(waitT); waitT = null; };
 const startWatch = () => { if (waitT || !cur || userPaused) return; waitT = setTimeout(() => { waitT = null; if (!cur || userPaused) return; if (audio.readyState >= 3 && !audio.paused) return; if (recon < 8) { recon++; attempt(); } else { recon = 0; next(); } }, 12000); };
 const msState = st => { try { if ('mediaSession' in navigator) navigator.mediaSession.playbackState = st; } catch {} };
-function setMediaSession(s) {
+let msKind = 'radio';
+function msResume() {
+  if (msKind === 'tv') { const v = $('#tvVideo'); if (!v || !tvCur) return; tvUserPaused = false; $('#tvPlay').textContent = '⏸'; if (!v.src && !tvHls) tvAttempt(); else v.play().catch(() => tvAttempt()); }
+  else { userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); }
+}
+function msHalt() {
+  if (msKind === 'tv') { const v = $('#tvVideo'); tvUserPaused = true; if (v) v.pause(); const b = $('#tvPlay'); if (b) b.textContent = '▶'; }
+  else { userPaused = true; clearWatch(); audio.pause(); }
+}
+window.ylPlay = msResume; window.ylPause = msHalt; // called by the Android app notification buttons
+function setMediaSession(s, kind) {
+  msKind = kind || 'radio';
   if (!('mediaSession' in navigator)) return;
   const ms = navigator.mediaSession, icon = new URL('icon-512.png', location.href).href;
   try { ms.metadata = new MediaMetadata({ title: (s.name || '').trim(), artist: 'يوسف لايف', album: 'Yusuf Live', artwork: [{ src: icon, sizes: '512x512', type: 'image/png' }] }); } catch {}
-  const resume = () => { userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); };
-  const halt = () => { userPaused = true; clearWatch(); audio.pause(); };
-  [['play', resume], ['pause', halt], ['stop', halt]].forEach(([a, f]) => { try { ms.setActionHandler(a, f); } catch {} });
+  [['play', msResume], ['pause', msHalt], ['stop', msHalt]].forEach(([a, f]) => { try { ms.setActionHandler(a, f); } catch {} });
 }
-const ylNotify = on => { try { if (window.YLAndroid) YLAndroid.state(on ? 1 : 0, (cur && cur.name) || ''); } catch {} }; // Android app: keep a foreground service while playing
+const ylNotify = (on, ttl) => { try { if (window.YLAndroid) YLAndroid.state(on ? 1 : 0, ttl || (cur && cur.name) || ''); } catch {} }; // Android app: keep a foreground service while playing
 audio.addEventListener('playing', () => { clearWatch(); recon = 0; msState('playing'); ylNotify(true); });
 audio.addEventListener('waiting', startWatch);
 audio.addEventListener('stalled', startWatch);
