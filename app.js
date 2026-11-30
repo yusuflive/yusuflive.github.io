@@ -13,7 +13,7 @@ const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = se
 const T = {
   ar: {
     gate_h: 'ماذا تحب الآن؟', gate_p: 'استمع إلى الراديو أو شاهد التلفزيون المباشر، مجانًا ومن مصادرها الأصلية.', gate_radio: 'الراديو', gate_radio_p: 'محطات من مصر والسعودية والعالم', gate_tv: 'التلفزيون المباشر', gate_tv_p: 'قنوات مفتوحة من مصادرها الأصلية',
-    logoAr: 'راديو يوسف', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
+    logoAr: 'يوسف لايف', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
     nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية', nav_tv: 'التلفزيون المباشر',
     tv_h: 'التلفزيون المباشر | Live TV', tv_sub: 'شاهد القنوات التلفزيونية المجانية المفتوحة من مصر والسعودية والعالم العربي والعالم، مباشرة من مصادرها الأصلية.',
     tv_pick: 'اختر قناة من القائمة لبدء المشاهدة.', tv_watch: 'مشاهدة', tv_close: 'إيقاف', tv_full: 'ملء الشاشة',
@@ -71,7 +71,7 @@ function applyLang() {
   document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = t(e.dataset.i18n));
   document.querySelectorAll('[data-i18n-ph]').forEach(e => e.placeholder = t(e.dataset.i18nPh));
   $('#langbtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
-  document.title = 'راديو يوسف';
+  document.title = 'يوسف لايف';
 }
 
 /* ---------- Radio Browser client: dynamic server discovery + failover + cache ---------- */
@@ -393,8 +393,8 @@ async function pageStation(uuid) {
 }
 
 const STATIC = {
-  about: () => lang === 'ar' ? `<h1>حول الموقع</h1><p>راديو يوسف موقع مجاني للاستماع إلى محطات الراديو عبر الإنترنت، مع تركيز على المحطات المصرية والسعودية.</p><h2>مصدر البيانات</h2><p>تُجلب المحطات مباشرة من <a href="https://api.radio-browser.info/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Radio Browser</a>، وهي قاعدة بيانات مفتوحة يحرّرها المجتمع. لا يضم الموقع «كل» إذاعات العالم، بل المحطات المسجلة في تلك القاعدة، ويمكن إضافة محطات جديدة إليها من موقعها.</p><h2>حالة البث</h2><p>الوسم «يعمل (آخر فحص)» يعني أن Radio Browser فحص الرابط ونجح في وقت سابق، ولا يضمن نجاحه الآن أو على جهازك. بعض الروابط لا تعمل على بعض المتصفحات أو الشبكات.</p><h2>الصيغ المدعومة</h2><p>MP3 وAAC وAAC+ وOGG حسب دعم المتصفح، وHLS عبر المتصفح أو مكتبة hls.js.</p>`
-    : `<h1>About</h1><p>راديو يوسف (Yusuf Radio) is a free web player for internet radio stations, focused on Egypt and Saudi Arabia.</p><h2>Data source</h2><p>Stations come live from <a href="https://api.radio-browser.info/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Radio Browser</a>, an open community database. The site lists the stations registered there, not every station in the world. New stations can be added at the source.</p><h2>Stream status</h2><p>"Working (last check)" means Radio Browser tested the link successfully at some earlier time. It does not guarantee playback now or on your device.</p><h2>Formats</h2><p>MP3, AAC, AAC+, OGG depending on browser support, and HLS natively or through hls.js.</p>`,
+  about: () => lang === 'ar' ? `<h1>حول الموقع</h1><p>يوسف لايف موقع مجاني للاستماع إلى محطات الراديو ومشاهدة القنوات التلفزيونية المباشرة المتاحة علناً، مع تركيز على مصر والسعودية.</p><h2>مصدر البيانات</h2><p>تُجلب المحطات مباشرة من <a href="https://api.radio-browser.info/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Radio Browser</a>، وهي قاعدة بيانات مفتوحة يحرّرها المجتمع. لا يضم الموقع «كل» إذاعات العالم، بل المحطات المسجلة في تلك القاعدة، ويمكن إضافة محطات جديدة إليها من موقعها.</p><h2>حالة البث</h2><p>الوسم «يعمل (آخر فحص)» يعني أن Radio Browser فحص الرابط ونجح في وقت سابق، ولا يضمن نجاحه الآن أو على جهازك. بعض الروابط لا تعمل على بعض المتصفحات أو الشبكات.</p><h2>الصيغ المدعومة</h2><p>MP3 وAAC وAAC+ وOGG حسب دعم المتصفح، وHLS عبر المتصفح أو مكتبة hls.js.</p>`
+    : `<h1>About</h1><p>يوسف لايف (Yusuf Live) is a free web player for internet radio and publicly available live TV channels, focused on Egypt and Saudi Arabia.</p><h2>Data source</h2><p>Stations come live from <a href="https://api.radio-browser.info/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Radio Browser</a>, an open community database. The site lists the stations registered there, not every station in the world. New stations can be added at the source.</p><h2>Stream status</h2><p>"Working (last check)" means Radio Browser tested the link successfully at some earlier time. It does not guarantee playback now or on your device.</p><h2>Formats</h2><p>MP3, AAC, AAC+, OGG depending on browser support, and HLS natively or through hls.js.</p>`,
   privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم Radio Browser لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات أو أدوات تتبع حاليًا. عند إضافتها مستقبلًا ستُحدَّث هذه الصفحة.</p>`
     : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls Radio Browser servers to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads or trackers today. This page will be updated if that changes.</p>`
 };
@@ -642,7 +642,7 @@ function playStation(s) {
   attempt();
   document.querySelectorAll('[data-card]').forEach(c => c.classList.toggle('now', c.dataset.card === s.stationuuid));
   syncFavUI();
-  if ('mediaSession' in navigator) { navigator.mediaSession.metadata = new MediaMetadata({ title: (s.name || '').trim(), artist: 'راديو يوسف' }); navigator.mediaSession.setActionHandler('play', () => audio.play()); navigator.mediaSession.setActionHandler('pause', () => audio.pause()); }
+  if ('mediaSession' in navigator) { navigator.mediaSession.metadata = new MediaMetadata({ title: (s.name || '').trim(), artist: 'يوسف لايف' }); navigator.mediaSession.setActionHandler('play', () => audio.play()); navigator.mediaSession.setActionHandler('pause', () => audio.pause()); }
 }
 // Browser blocked play() (no user gesture): wait for a tap instead of reporting a network failure.
 function needTap() { clearTimeout(stallT); userPaused = true; setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); }
