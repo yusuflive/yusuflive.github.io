@@ -132,7 +132,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tv-player{margin:4px 0 24px}
 .tv-screen{position:relative;background:#000;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;border:1px solid #ffffff1a}
 .tv-screen video{width:100%;height:100%;background:#000}
-.tv-idle{display:flex;flex-direction:column;gap:10px;align-items:center;color:var(--mut);font-size:1.6rem;text-align:center;padding:12px}
+.tv-idle{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;color:var(--mut);font-size:1.6rem;text-align:center;padding:12px}
 .tv-idle span{font-size:.95rem}
 .tv-loading{position:absolute;inset:0;display:flex;gap:10px;align-items:center;justify-content:center;background:rgba(0,0,0,.45);color:#fff;font-weight:600}
 .tv-loading .spin{width:22px;height:22px;border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:tvspin 1s linear infinite}
