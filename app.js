@@ -76,6 +76,18 @@ function applyLang() {
   document.title = 'يوسف لايف';
 }
 
+/* ---------- content filters: secure (HTTPS) streams only, no non-Islamic religious content ---------- */
+const REL_BLOCK = new RegExp(String.raw`\b(christian\w*|gospel|bible|biblical|church(es)?|catholic\w*|orthodox church|jesus|christ(?!mas)\w*|coptic|copts?|evangelic\w*|pentecost\w*|baptist|methodist|lutheran|adventist\w*|ministr(y|ies)|missionar\w*|vatican|rosary|hindu(ism)?|bhajan\w*|kirtan|vedic|iskcon|sikh\w*|gurbani|gurdwara|buddh\w*|jewish|judaism|torah|synagogue|aghapy|agape|elbeshara|beshara|alkarma|karma tv|al-?hayat tv|sat-?7|logos tv|miracle channel|loveworld|abn ?sat|almagd|al-?fady|atv ?sat|koogi|atfal|mawaheb|nour al (koddass|sharq)|noursat|llbn|brightstar|mission asia|3abn|it is written|hope channel|god tv|daystar|tbn|cbn|ewtn|trinity|kerygma|shalom|saint|radio maria|maria vision|lumi[eè]re|cristian\w*|crist[aãoó]\w*|igreja|iglesia|ev[aá]ngel\w*|cat[oó]lic\w*|adventista|chr[eé]tien\w*|[eé]glise|christlich\w*|kirche|evangelisch\w*|chiesa|cattolic\w*|bibel|b[ií]blia|hillsong|worship|praise|prayer line)\b|مسيحي|المسيح|كنيس|قبطي|قبطية|الأقباط|الاقباط|إنجيل|انجيل|الإنجيل|الكتاب المقدس|بشارة|البشارة|الكرمة|الفادي|الأغابي|اغابي|نور القدس|نور الشرق|سات ?7|لوجوس|يهود|توراة|هندوس|بوذ`, 'i');
+const REL_URL_BLOCK = /alkarmatv\.com|almagd\.tv|alfadytv|aghapy|koogi\.tv|atfal1\.com|elbesharagtv|icopts|atvsat|alhayat-live|sat7|miracleonline|abnvideos|nour\dsat|logoschannel|lwarabic|brightstar|elfaro|3abn|itiswritten|missionasia|christian|gospel|church|catholic|coptic/i;
+const ISLAMIC_OK = new RegExp(String.raw`islam|muslim|qur'?an|koran|kuran|quraan|tilawa|tilawat|tajwe|nasheed|anasheed|sunn?a|hadith|azan|adhan|iqra|makk?ah|mecca|madin(ah|a)\b|medina|haram|ruqya|khutba|fatwa|dakwah|dawah|pengajian|kajian|ngaji|ilahi|zikir|dzikir|dhikr|shalawat|sholawat|murottal|mawlid|salawat|naat|tarteel|sufi|resalah|risala|manar|kawthar|maaref|imam|hussain|hussein|ahl ?al ?bayt|ahlulbayt|karbala|najaf|alghadeer|mahdaw|jawadain|alabbas|beitolabbas|marjae|huda tv|aimma|al-?iman|istiqama|sahat|amozhgary|nour ?tv|peace ?tv|sharjah|ktv|\bdua\b|\bdeen\b|\bummah\b|قرآن|القرآن|قران|إسلام|اسلام|الإسلام|تلاوة|أذان|اذان|السنة|حديث|الحرم|دعاء|رقية|نشيد|خطبة|فتوى|شيخ|إقرأ|اقرأ|تجويد|مسلم|مكة|المدينة|الرسالة|المنار`, 'i');
+const REL_GENERIC = /(^|[\s,;|\/])(religio\w*|spiritual\w*|faith|worship|sermon\w*|devotion\w*|prayers?|diniyya|ديني\w*|دينية)(?=$|[\s,;|\/])/i;
+const nonIslamicReligious = (...parts) => {
+  const txt = parts.filter(Boolean).join(' ');
+  if (REL_BLOCK.test(txt)) return true;
+  return REL_GENERIC.test(txt) && !ISLAMIC_OK.test(txt);
+};
+const isHttps = u => /^https:\/\//i.test(u || '');
+
 /* ---------- Radio Browser client: dynamic server discovery + failover + cache ---------- */
 const FALLBACK_HOSTS = ['de1.api.radio-browser.info', 'de2.api.radio-browser.info', 'fi1.api.radio-browser.info', 'nl1.api.radio-browser.info'];
 let hosts = null;
@@ -123,10 +135,30 @@ async function api(path, params = {}, { ttl = 600e3 } = {}) {
   }
   throw new Error('api');
 }
-const secure = s => location.protocol !== 'https:' || /^https:/i.test(s.url_resolved || '') || /^https:/i.test(s.url || '');
-const sortSecure = l => location.protocol === 'https:' ? [...l.filter(secure), ...l.filter(x => !secure(x))] : l;
-const playBtn = (s, id) => secure(s) ? `<button class="btn" data-play="${esc(id)}">▶ ${t('play')}</button>` : `<button class="btn nosec" disabled data-nosec="1" title="${t('insecure')}">⛔ ${t('insecure')}</button>`;
-const stationsSearch = (p, o) => api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, limit: 24, ...p }, o).then(sortSecure);
+const secure = s => location.protocol !== 'https:' || isHttps(s.url_resolved) || isHttps(s.url);
+const okStation = s => secure(s) && !nonIslamicReligious(s.name, s.tags, s.homepage, s.url_resolved, s.url) && !REL_URL_BLOCK.test((s.url_resolved || '') + ' ' + (s.url || ''));
+const playBtn = (s, id) => `<button class="btn" data-play="${esc(id)}">▶ ${t('play')}</button>`;
+/* Server-side search cannot filter by https or religion, so scan raw pages in order, keep only allowed stations, and serve offset/limit over the kept list. */
+const ssCache = new Map();
+function stationsSearch(p, o) {
+  const { limit = 24, offset = 0, ...rest } = p;
+  const key = JSON.stringify(rest);
+  let st = ssCache.get(key);
+  if (!st) { st = { items: [], seen: new Set(), raw: 0, done: false, lock: Promise.resolve() }; ssCache.set(key, st); if (ssCache.size > 200) ssCache.delete(ssCache.keys().next().value); }
+  const run = st.lock.then(async () => {
+    const CH = limit <= 12 ? 60 : 120;
+    let rounds = 0;
+    while (!st.done && st.items.length < offset + limit && rounds++ < 12) {
+      const chunk = await api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, ...rest, limit: CH, offset: st.raw }, o);
+      st.raw += chunk.length;
+      if (chunk.length < CH) st.done = true;
+      chunk.forEach(x => { if (!st.seen.has(x.stationuuid) && okStation(x)) { st.seen.add(x.stationuuid); st.items.push(x); } });
+    }
+    return st.items.slice(offset, offset + limit);
+  });
+  st.lock = run.catch(() => {});
+  return run;
+}
 
 /* ---------- constants ---------- */
 const ARAB = [['AE', 'الإمارات', 'UAE'], ['KW', 'الكويت', 'Kuwait'], ['QA', 'قطر', 'Qatar'], ['BH', 'البحرين', 'Bahrain'], ['OM', 'عمان', 'Oman'], ['JO', 'الأردن', 'Jordan'], ['LB', 'لبنان', 'Lebanon'], ['SY', 'سوريا', 'Syria'], ['IQ', 'العراق', 'Iraq'], ['PS', 'فلسطين', 'Palestine'], ['MA', 'المغرب', 'Morocco'], ['DZ', 'الجزائر', 'Algeria'], ['TN', 'تونس', 'Tunisia'], ['SD', 'السودان', 'Sudan'], ['YE', 'اليمن', 'Yemen'], ['LY', 'ليبيا', 'Libya']];
@@ -147,6 +179,7 @@ async function countryCounts() {
 /* ---------- state: favorites / recents ---------- */
 let favs = LS.get('favs', []); // [{uuid,...station snapshot}]
 let recents = LS.get('recents', []);
+{ const f2 = favs.filter(okStation), r2 = recents.filter(okStation); if (f2.length !== favs.length) { favs = f2; LS.set('favs', favs); } if (r2.length !== recents.length) { recents = r2; LS.set('recents', recents); } }
 const isFav = u => favs.some(s => s.stationuuid === u);
 const snap = s => ({ stationuuid: s.stationuuid, name: s.name, url: s.url, url_resolved: s.url_resolved, favicon: s.favicon, country: s.country, countrycode: s.countrycode, language: s.language, tags: s.tags, codec: s.codec, bitrate: s.bitrate, homepage: s.homepage, lastcheckok: s.lastcheckok, lastchecktime_iso8601: s.lastchecktime_iso8601, state: s.state, votes: s.votes });
 function toggleFav(s) {
@@ -382,7 +415,7 @@ async function pageStation(uuid) {
   app.innerHTML = `<div class="detail"><div class="skel" style="height:200px"></div><div class="skel" style="height:200px"></div></div>`;
   let s = reg.get(uuid);
   try { const r = await api('/json/stations/byuuid/' + encodeURIComponent(uuid), {}, { ttl: 300e3 }); if (r[0]) s = r[0]; } catch { if (!s) { app.innerHTML = errBox(); return; } }
-  if (!s) { app.innerHTML = `<div class="msg">${t('not_found')}</div>`; return; }
+  if (!s || !okStation(s)) { app.innerHTML = `<div class="msg">${t('not_found')}</div>`; return; }
   reg.set(uuid, s);
   const tags = tagList(s).map(x => `<a class="tag" href="#/tag/${encodeURIComponent(x)}">${esc(x)}</a>`).join(' ');
   const row = (k, v) => v ? `<dt>${t(k)}</dt><dd>${v}</dd>` : '';
@@ -409,7 +442,9 @@ const STATIC = {
 const TV_CAT_MAP = { general: 'cat_general', news: 'cat_news', sports: 'cat_sports', kids: 'cat_kids', culture: 'cat_culture', education: 'cat_education', religious: 'cat_religious', faith: 'cat_faith', movies: 'cat_movies', documentary: 'cat_documentary', music: 'cat_music', entertainment: 'cat_entertainment', series: 'cat_series', family: 'cat_family', lifestyle: 'cat_lifestyle', animation: 'cat_animation', comedy: 'cat_comedy', business: 'cat_business', travel: 'cat_travel', weather: 'cat_weather', science: 'cat_science', shop: 'cat_shop', classic: 'cat_classic', outdoor: 'cat_outdoor', relax: 'cat_relax', legislative: 'cat_legislative', cooking: 'cat_cooking', auto: 'cat_auto' };
 const tvCatLabel = x => { const k = TV_CAT_MAP[x]; return (k && t(k) !== k) ? t(k) : x; };
 const TV_BLOCK = /mekameleen|mekamelin|مكملين/i;
-const tvBlocked = c => TV_BLOCK.test(c.name || '') || TV_BLOCK.test(c.id || '') || (c.urls || []).some(u => TV_BLOCK.test(u));
+const tvBlocked = c => TV_BLOCK.test(c.name || '') || TV_BLOCK.test(c.id || '') || (c.urls || []).some(u => TV_BLOCK.test(u))
+  || REL_URL_BLOCK.test((c.urls || []).join(' ')) || nonIslamicReligious(c.name, c.id)
+  || ((c.cats || []).some(x => /^(religious|religion|faith)$/.test(x)) && !ISLAMIC_OK.test((c.name || '') + ' ' + (c.id || '')));
 const TV_FEATURED = [
   { id: 'feat:aja', name: 'الجزيرة | Al Jazeera Arabic', cats: ['news'], urls: ['https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8'], country: 'QA' },
   { id: 'feat:ajm', name: 'الجزيرة مباشر | Al Jazeera Mubasher', cats: ['news'], urls: ['https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8'], country: 'QA' },
@@ -419,12 +454,42 @@ const TV_FEATURED = [
   { id: 'AsharqNews.sa@SD', name: 'الشرق | Asharq News', cats: ['business', 'news'], urls: ['https://live-news.asharq.com/asharq.m3u8'], country: 'SA' },
   { id: 'feat:dw', name: 'DW عربية | DW Arabic', cats: ['news'], urls: ['https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8'], country: 'DE' },
   { id: 'feat:f24', name: 'فرانس 24 بالعربية | France 24 Arabic', cats: ['news'], urls: ['https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8'], country: 'FR' },
+  { id: 'feat:saudi', name: 'السعودية | Al Saudiya', cats: ['general'], urls: ['https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8'], country: 'SA' },
+  { id: 'feat:ekhbariya', name: 'الإخبارية | Al Ekhbariya', cats: ['news'], urls: ['https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8'], country: 'SA' },
+  { id: 'feat:saudiquran', name: 'القرآن الكريم | Saudi Quran TV', cats: ['religious'], urls: ['https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8'], country: 'SA' },
+  { id: 'feat:saudisunnah', name: 'السنة النبوية | Saudi Sunnah TV', cats: ['religious'], urls: ['https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8'], country: 'SA' },
+  { id: 'feat:hadath', name: 'الحدث | Al Hadath', cats: ['news'], urls: ['https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8'], country: 'SA' },
+  { id: 'feat:mbcmasr', name: 'MBC مصر | MBC Masr', cats: ['general'], urls: ['https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8'], country: 'EG' },
+  { id: 'AlGhadTV.eg@SD', name: 'الغد | Al Ghad TV', cats: ['news'], urls: ['https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8'], country: 'EG' },
+  { id: 'feat:iqraa', name: 'اقرأ | Iqraa Quran', cats: ['religious'], urls: ['https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8'], country: 'SA' },
   { id: 'CNBCArabiya.ae@SD', name: 'CNBC عربية | CNBC Arabiya', cats: ['business', 'news'], urls: ['https://cnbc-live.akamaized.net/cnbc/master.m3u8'], country: 'AE' },
+];
+const TV_EXTRA = [ // verified HTTPS HLS streams (playlist and media segments reachable with CORS); merged into the country lists, verified URLs tried first
+  { id: "AlSaudiya.sa", name: "السعودية | Al Saudiya", cats: ["general"], urls: ["https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8"], country: "SA" },
+  { id: "AlEkhbariya.sa", name: "الإخبارية | Al Ekhbariya", cats: ["news"], urls: ["https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8"], country: "SA" },
+  { id: "AlQuranAlKareemTV.sa", name: "القرآن الكريم | Saudi Quran TV", cats: ["religious"], urls: ["https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"], country: "SA" },
+  { id: "AlSunnahAlNabawiyahTV.sa", name: "السنة النبوية | Saudi Sunnah TV", cats: ["religious"], urls: ["https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"], country: "SA" },
+  { id: "AlHadath.sa", name: "الحدث | Al Hadath", cats: ["news"], urls: ["https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8", "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8"], country: "SA" },
+  { id: "AsharqNews.sa", name: "الشرق | Asharq News", cats: ["business", "news"], urls: ["https://live-news.asharq.com/asharq.m3u8", "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"], country: "SA" },
+  { id: "LBC.sa", name: "LBC", cats: ["general"], urls: ["https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8"], country: "SA" },
+  { id: "MBCMasr.eg", name: "MBC مصر | MBC Masr", cats: ["general"], urls: ["https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"], country: "EG" },
+  { id: "Alarabiya.ae", name: "العربية | Al Arabiya", cats: ["news"], urls: ["https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"], country: "SA" },
+  { id: "AlArabiyaBusiness.ae", name: "العربية Business | Al Arabiya Business", cats: ["business", "news"], urls: ["https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8"], country: "SA" },
+  { id: "AlArabiyaPrograms.ae", name: "برامج العربية | Al Arabiya Programs", cats: ["general"], urls: ["https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8"], country: "SA" },
+  { id: "AlJazeera.qa", name: "الجزيرة | Al Jazeera", cats: ["news"], urls: ["https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8"], country: "QA" },
+  { id: "AlJazeera2.qa", name: "الجزيرة 2 | Al Jazeera 2", cats: ["news"], urls: ["https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8"], country: "QA" },
+  { id: "AlJazeeraMubasher.qa", name: "الجزيرة مباشر | Al Jazeera Mubasher", cats: ["news"], urls: ["https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8"], country: "QA" },
+  { id: "AlJazeeraMubasher24.qa", name: "الجزيرة مباشر 24 | Al Jazeera Mubasher 24", cats: ["news"], urls: ["https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8"], country: "QA" },
+  { id: "AlArabyTV.qa", name: "العربي | Al Araby TV", cats: ["news"], urls: ["https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8"], country: "QA" },
+  { id: "AlArabyTV2.qa", name: "العربي 2 | Al Araby TV 2", cats: ["news"], urls: ["https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8"], country: "QA" },
+  { id: "SkyNewsArabia.ae", name: "سكاي نيوز عربية | Sky News Arabia", cats: ["news"], urls: ["https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8", "https://stream.skynewsarabia.com/ott/ott.m3u8"], country: "AE" },
+  { id: "BahrainInternational.bh", name: "البحرين الدولية | Bahrain International", cats: ["general"], urls: ["https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8"], country: "BH" },
+  { id: "ElyssaTV.tn", name: "إليسا | Elyssa TV", cats: ["general"], urls: ["https://tv.elyssatv.com/live/master.m3u8"], country: "TN" },
 ];
 const TV_MAGHREB = ['MA', 'DZ', 'TN', 'LY', 'MR'];
 const tvReg = new Map();
 let tvFavs = LS.get('tvfavs', []);
-{ const cleanFavs = tvFavs.filter(c => !tvBlocked(c)); if (cleanFavs.length !== tvFavs.length) { tvFavs = cleanFavs; LS.set('tvfavs', tvFavs); } }
+{ const cleanFavs = tvFavs.map(c => ({ ...c, urls: (c.urls || []).filter(isHttps) })).filter(c => c.urls.length && !tvBlocked(c)); { const changed = JSON.stringify(cleanFavs) !== JSON.stringify(tvFavs); tvFavs = cleanFavs; if (changed) LS.set('tvfavs', tvFavs); } }
 const isTvFav = id => tvFavs.some(c => c.id === id);
 function toggleTvFav(c) {
   if (isTvFav(c.id)) tvFavs = tvFavs.filter(x => x.id !== c.id);
@@ -471,7 +536,16 @@ async function tvLoad(codes) {
       else m.set(c.id, c);
     });
   });
-  return [...m.values()].sort((a, b) => a.name.localeCompare(b.name, lang === 'ar' ? 'ar' : 'en'));
+  const base = new Map(); m.forEach(c => base.set(String(c.id).split('@')[0], c));
+  const allUrls = new Set(); m.forEach(c => c.urls.forEach(u => allUrls.add(u)));
+  TV_EXTRA.forEach(x => {
+    if (!codes.includes(x.country)) return;
+    const e = base.get(x.id);
+    if (e) { e.urls = [...x.urls, ...e.urls.filter(u => !x.urls.includes(u))]; x.cats.forEach(k => { if (!e.cats.includes(k)) e.cats.push(k); }); }
+    else if (!x.urls.some(u => allUrls.has(u))) { const c = { id: x.id, name: x.name, logo: '', cats: x.cats.slice(), urls: x.urls.slice(), country: x.country }; m.set(c.id, c); base.set(x.id, c); }
+  });
+  // secure streams only: drop plain-HTTP URLs, then drop channels left with none, and blocked (non-Islamic religious etc.) channels
+  return [...m.values()].map(c => ({ ...c, urls: c.urls.filter(isHttps) })).filter(c => c.urls.length && !tvBlocked(c)).sort((a, b) => a.name.localeCompare(b.name, lang === 'ar' ? 'ar' : 'en'));
 }
 let tvChans = [], tvCat = '', tvQ = '', tvFavOnly = false, tvShown = 24;
 function tvFiltered() {
