@@ -155,3 +155,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .gate-card b{font-size:1.15rem}
 .gate-card>span:last-child{color:var(--mut);font-size:.9rem}
 .gate-ic{font-size:2rem}
+
+.app-promo .app-in{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;background:linear-gradient(135deg,#8b5cf61f,#3b82f61a),var(--card);border:1px solid #ffffff1a;border-radius:var(--r);padding:22px}
+.app-promo h2{margin:0 0 6px;font-size:1.25rem}.app-promo p{margin:0 0 14px;color:var(--mut)}
+.app-promo small{display:block;margin-top:10px;color:var(--mut);font-size:.82rem;line-height:1.6}
+.app-ios{border-inline-start:1px solid #ffffff1a;padding-inline-start:22px}
+.app-ios h3{margin:0 0 8px;font-size:1rem}.app-ios ol{margin:0;padding-inline-start:20px;color:#d7d7ff;font-size:.92rem;line-height:1.8}
+@media(max-width:720px){.app-promo .app-in{grid-template-columns:1fr}.app-ios{border-inline-start:0;padding-inline-start:0;border-top:1px solid #ffffff1a;padding-top:14px}}
