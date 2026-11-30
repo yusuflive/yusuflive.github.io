@@ -411,13 +411,11 @@ const TV_FEATURED = [
   { id: 'feat:ajm', name: 'الجزيرة مباشر | Al Jazeera Mubasher', cats: ['news'], urls: ['https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8'], country: 'QA' },
   { id: 'feat:aje', name: 'Al Jazeera English', cats: ['news'], urls: ['https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8'], country: 'QA' },
   { id: 'feat:arabiya', name: 'العربية | Al Arabiya', cats: ['news'], urls: ['https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8'], country: 'SA' },
-  { id: 'AlHadath.sa@SD', name: 'الحدث | Al Hadath', cats: ['news'], urls: ['https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8'], country: 'SA' },
   { id: 'feat:sky', name: 'سكاي نيوز عربية | Sky News Arabia', cats: ['news'], urls: ['https://stream.skynewsarabia.com/hls/sna.m3u8'], country: 'AE' },
   { id: 'AsharqNews.sa@SD', name: 'الشرق | Asharq News', cats: ['business', 'news'], urls: ['https://live-news.asharq.com/asharq.m3u8'], country: 'SA' },
   { id: 'feat:dw', name: 'DW عربية | DW Arabic', cats: ['news'], urls: ['https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8'], country: 'DE' },
   { id: 'feat:f24', name: 'فرانس 24 بالعربية | France 24 Arabic', cats: ['news'], urls: ['https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8'], country: 'FR' },
   { id: 'CNBCArabiya.ae@SD', name: 'CNBC عربية | CNBC Arabiya', cats: ['business', 'news'], urls: ['https://cnbc-live.akamaized.net/cnbc/master.m3u8'], country: 'AE' },
-  { id: 'AlEkhbariya.sa@SD', name: 'الإخبارية | Al Ekhbariya', cats: ['news'], urls: ['https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8'], country: 'SA' },
 ];
 const TV_MAGHREB = ['MA', 'DZ', 'TN', 'LY', 'MR'];
 const tvReg = new Map();
