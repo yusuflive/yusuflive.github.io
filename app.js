@@ -13,7 +13,7 @@ const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = se
 const T = {
   ar: {
     gate_h: 'ماذا تحب الآن؟', gate_p: 'استمع إلى الراديو أو شاهد التلفزيون المباشر، مجانًا ومن مصادرها الأصلية.', gate_radio: 'الراديو', gate_radio_p: 'محطات من مصر والسعودية والعالم', gate_tv: 'التلفزيون المباشر', gate_tv_p: 'قنوات مفتوحة من مصادرها الأصلية',
-    logoAr: 'يوسف لايف', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
+    logoAr: 'يوسف لايف', nav_app: '📲 حمّل التطبيق', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
     nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية', nav_tv: 'التلفزيون المباشر',
     tv_h: 'التلفزيون المباشر | Live TV', tv_sub: 'شاهد القنوات التلفزيونية المجانية المفتوحة من مصر والسعودية والعالم العربي والعالم، مباشرة من مصادرها الأصلية.',
     tv_pick: 'اختر قناة من القائمة لبدء المشاهدة.', tv_watch: 'مشاهدة', tv_close: 'إيقاف', tv_full: 'ملء الشاشة',
@@ -40,7 +40,7 @@ const T = {
   },
   en: {
     gate_h: 'What are you in the mood for?', gate_p: 'Listen to the radio or watch live TV, free, from their original sources.', gate_radio: 'Radio', gate_radio_p: 'Stations from Egypt, Saudi Arabia and the world', gate_tv: 'Live TV', gate_tv_p: 'Open channels from their original sources',
-    logoAr: '', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy',
+    logoAr: '', nav_app: '📲 Get the app', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy',
     nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio', nav_tv: 'Live TV',
     tv_h: 'Live TV', tv_sub: 'Watch free, publicly available TV channels from Egypt, Saudi Arabia, the Arab world and beyond, direct from their original sources.',
     tv_pick: 'Pick a channel from the list to start watching.', tv_watch: 'Watch', tv_close: 'Stop', tv_full: 'Fullscreen',
@@ -239,13 +239,16 @@ function heroCard() {
   if (!last) return '';
   return `<div class="hero-card">${logoHTML(last)}<div class="grow"><span>${t('resume')}</span><b>${esc(last.name)}</b></div>${playBtn(last, last.stationuuid)}</div>`;
 }
+function appPromo() {
+  return `<section class="sec app-promo" id="app-dl" aria-labelledby="appH"><div class="app-in"><div class="app-txt"><h2 id="appH">${t('app_h')}</h2><p>${t('app_p')}</p><a class="btn" href="yusuf-live.apk">${t('app_and')}</a><small>${t('app_and_n')}</small></div><div class="app-ios"><h3>${t('app_ios')}</h3><ol><li>${t('app_ios1')}</li><li>${t('app_ios2')}</li><li>${t('app_ios3')}</li></ol></div></div></section>`;
+}
 async function pageHome() {
   app.innerHTML = `<section class="hero"><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p><div id="heroSlot">${heroCard()}</div></section>
+  ${appPromo()}
   ${recents.length ? `<section class="sec"><div class="sec-h"><h2>${t('sec_recent')}</h2></div><div class="grid" id="rec"></div></section>` : ''}
   <section class="sec"><div class="sec-h"><h2><span class="ccb">EG</span> ${t('sec_eg')}</h2><a href="#/country/EG">${t('view_all')}</a></div><div id="egH"></div></section>
   <section class="sec"><div class="sec-h"><h2><span class="ccb">SA</span> ${t('sec_sa')}</h2><a href="#/country/SA">${t('view_all')}</a></div><div id="saH"></div></section>
   <section class="sec"><div class="sec-h"><h2>${t('sec_cats')}</h2><a href="#/categories">${t('view_all')}</a></div><div class="chips" id="catH"></div></section>
-  <section class="sec app-promo" aria-labelledby="appH"><div class="app-in"><div class="app-txt"><h2 id="appH">${t('app_h')}</h2><p>${t('app_p')}</p><a class="btn" href="yusuf-live.apk" download>${t('app_and')}</a><small>${t('app_and_n')}</small></div><div class="app-ios"><h3>${t('app_ios')}</h3><ol><li>${t('app_ios1')}</li><li>${t('app_ios2')}</li><li>${t('app_ios3')}</li></ol></div></div></section>
   <section class="sec"><div class="sec-h"><h2>${t('sec_top')}</h2></div><div id="topH"></div></section>`;
   if (recents.length) { const r = $('#rec'); r.innerHTML = recents.slice(0, 6).map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join(''); }
   const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(4); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); const hp = l.find(secure) || l[0]; if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(hp)}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((hp.name||'').trim())}</b></div>${playBtn(hp, hp.stationuuid)}</div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
@@ -623,6 +626,7 @@ function route() {
   else if (r === 'search') pageSearch();
   else if (r === 'favorites') pageFavorites();
   else if (r === 'station') pageStation(seg[1]);
+  else if (r === 'app') app.innerHTML = pageHead(t('app_h'), '') + appPromo();
   else if (r === 'tv') pageTv();
   else if (r === 'about' || r === 'privacy') app.innerHTML = `<div class="prose">${STATIC[r]()}</div>`;
   else pageHome();
