@@ -608,18 +608,26 @@ function tvAttempt() {
   const isHls = /\.m3u8(\?|$)/i.test(u);
   v.removeAttribute('src');
   const doPlay = () => { const p = v.play(); if (p && p.catch) p.catch(e => { if (e && e.name === 'NotAllowedError') { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('stopped'), ''); tvUserPaused = true; $('#tvPlay').textContent = '▶'; } }); };
-  if (isHls && !v.canPlayType('application/vnd.apple.mpegurl')) {
+  if (isHls) {
     const mine = tvCur, myTry = tvTry;
     loadHls().then(() => {
       if (tvCur !== mine || tvTry !== myTry) return;
-      if (!window.Hls || !Hls.isSupported()) return tvNext();
-      tvHls = new Hls({ lowLatencyMode: false });
+      if (!window.Hls || !Hls.isSupported()) {
+        if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = u; doPlay(); }
+        else tvNext();
+        return;
+      }
+      tvHls = new Hls({ lowLatencyMode: false, capLevelToPlayerSize: true });
       tvHls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) tvNext(); });
+      tvHls.on(Hls.Events.MANIFEST_PARSED, doPlay);
       tvHls.loadSource(u); tvHls.attachMedia(v);
-    }).catch(() => tvNext());
+    }).catch(() => {
+      if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = u; doPlay(); }
+      else tvNext();
+    });
   } else v.src = u;
   tvStall = setTimeout(() => { if (v.readyState < 3 && !tvUserPaused) tvNext(); }, 25000);
-  doPlay();
+  if (!isHls) doPlay();
 }
 function tvNext() { tvCleanup(); if (tvTry < tvUrls.length - 1) { tvTry++; tvAttempt(); } else tvFail(); }
 function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; const pb = $('#tvPlay'); if (pb) pb.textContent = '▶'; }
