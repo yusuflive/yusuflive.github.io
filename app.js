@@ -560,10 +560,11 @@ function tvCardHTML(c) {
   const logo = c.logo && /^https?:/.test(c.logo) ? c.logo : '';
   const ch = esc((c.name || '?').trim().charAt(0).toUpperCase());
   const fav = isTvFav(c.id);
+  const regionNote = c.urls.every(u => /edgenextcdn\.net/.test(u)) ? `<span class="tag">${lang === 'ar' ? 'قد يتعذر حسب المنطقة أو الشبكة' : 'Region/network restrictions may apply'}</span>` : '';
   return `<article class="card" data-tvcard="${esc(c.id)}">
     <div class="c-top"><div class="logo-s">${logo ? `<img loading="lazy" src="${esc(logo)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span>${ch}</span></div>
     <div style="min-width:0"><span class="c-name">${esc(c.name)}</span>
-    <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(c.country, c.country))}</span>${c.cats.slice(0, 2).map(x => `<span class="tag">${esc(tvCatLabel(x))}</span>`).join('')}</div></div></div>
+    <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(c.country, c.country))}</span>${regionNote}${c.cats.slice(0, 2).map(x => `<span class="tag">${esc(tvCatLabel(x))}</span>`).join('')}</div></div></div>
     <div class="c-act"><button class="btn" data-tvplay="${esc(c.id)}">▶ ${t('tv_watch')}</button><button class="ib${fav ? ' on' : ''}" data-tvfav="${esc(c.id)}" aria-label="favorite">${fav ? '♥' : '♡'}</button></div></article>`;
 }
 function renderTvGrid() {
