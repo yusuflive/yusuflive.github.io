@@ -147,3 +147,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* hidden attribute must beat display:flex */
 .tv-idle[hidden],.tv-loading[hidden],.tv-bar[hidden]{display:none}
+
+/* entry gate */
+.gate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;max-width:640px;margin:10px auto 24px}
+.gate-card{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;background:var(--card);border:1px solid #ffffff12;border-radius:var(--r);padding:28px 18px;color:var(--tx);text-decoration:none;transition:border-color .15s,transform .15s}
+.gate-card:hover{border-color:var(--p);transform:translateY(-2px)}
+.gate-card b{font-size:1.15rem}
+.gate-card>span:last-child{color:var(--mut);font-size:.9rem}
+.gate-ic{font-size:2rem}
