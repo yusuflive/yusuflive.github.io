@@ -636,6 +636,7 @@ function bindTv() {
   const v = $('#tvVideo'); if (!v) return;
   v.addEventListener('playing', () => { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
   v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
+  v.addEventListener('timeupdate', () => { if (!v.paused && v.readyState >= 3) $('#tvLoad').hidden = true; });
   v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
   $('#tvPlay').onclick = () => {
     if (!tvCur) return;
