@@ -725,7 +725,7 @@ function playStation(s) {
   attempt();
   document.querySelectorAll('[data-card]').forEach(c => c.classList.toggle('now', c.dataset.card === s.stationuuid));
   syncFavUI();
-  if ('mediaSession' in navigator) { navigator.mediaSession.metadata = new MediaMetadata({ title: (s.name || '').trim(), artist: 'يوسف لايف' }); navigator.mediaSession.setActionHandler('play', () => audio.play()); navigator.mediaSession.setActionHandler('pause', () => audio.pause()); }
+  setMediaSession(s);
 }
 // Browser blocked play() (no user gesture): wait for a tap instead of reporting a network failure.
 function needTap() { clearTimeout(stallT); userPaused = true; setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); }
@@ -746,7 +746,7 @@ function attempt() {
       if (cur !== mine || tryIdx !== myTry) return;
       if (!window.Hls || !Hls.isSupported()) return next();
       hls = new Hls({ lowLatencyMode: false });
-      hls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) next(); });
+      let hn = 0; hls.on(Hls.Events.ERROR, (_, d) => { if (!d.fatal) return; if (d.type === Hls.ErrorTypes.NETWORK_ERROR && hn++ < 6) { setTimeout(() => { if (hls) hls.startLoad(); }, 1500); } else if (d.type === Hls.ErrorTypes.MEDIA_ERROR && hn++ < 6) hls.recoverMediaError(); else next(); });
       hls.loadSource(u); hls.attachMedia(audio);
       const p2 = audio.play(); if (p2 && p2.catch) p2.catch(e => { if (e && e.name === 'NotAllowedError') needTap(); });
     }).catch(() => next());
@@ -765,6 +765,32 @@ audio.addEventListener('playing', () => { clearTimeout(stallT); setStatus('live'
 audio.addEventListener('waiting', () => { if (cur && !userPaused) { setStatus('buffering', 'load'); player.classList.remove('playing'); setPst('loading'); } });
 audio.addEventListener('pause', () => { if (!audio.src && !hls) return; if (userPaused) { setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); } });
 audio.addEventListener('error', () => { if (cur && audio.getAttribute('src')) next(); });
+// Keep radio playing in the background: reconnect on stalls, resume after the OS pauses us.
+let waitT = null, recon = 0;
+const clearWatch = () => { clearTimeout(waitT); waitT = null; };
+const startWatch = () => { if (waitT || !cur || userPaused) return; waitT = setTimeout(() => { waitT = null; if (!cur || userPaused) return; if (audio.readyState >= 3 && !audio.paused) return; if (recon < 8) { recon++; attempt(); } else { recon = 0; next(); } }, 12000); };
+const msState = st => { try { if ('mediaSession' in navigator) navigator.mediaSession.playbackState = st; } catch {} };
+function setMediaSession(s) {
+  if (!('mediaSession' in navigator)) return;
+  const ms = navigator.mediaSession, icon = new URL('icon-512.png', location.href).href;
+  try { ms.metadata = new MediaMetadata({ title: (s.name || '').trim(), artist: 'يوسف لايف', album: 'Yusuf Live', artwork: [{ src: icon, sizes: '512x512', type: 'image/png' }] }); } catch {}
+  const resume = () => { userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); };
+  const halt = () => { userPaused = true; clearWatch(); audio.pause(); };
+  [['play', resume], ['pause', halt], ['stop', halt]].forEach(([a, f]) => { try { ms.setActionHandler(a, f); } catch {} });
+}
+audio.addEventListener('playing', () => { clearWatch(); recon = 0; msState('playing'); });
+audio.addEventListener('waiting', startWatch);
+audio.addEventListener('stalled', startWatch);
+audio.addEventListener('ended', () => { if (cur && !userPaused) { recon = 0; attempt(); } });
+audio.addEventListener('pause', () => {
+  msState('paused');
+  if (!cur || userPaused || (!audio.src && !hls)) return;
+  setTimeout(() => { if (cur && !userPaused && audio.paused) audio.play().catch(() => startWatch()); }, 400); // paused by the system, not by the user
+});
+const wake = () => { if (!cur || userPaused) return; if (audio.paused) audio.play().catch(() => attempt()); else if (audio.readyState < 3) startWatch(); };
+document.addEventListener('visibilitychange', wake);
+window.addEventListener('online', () => { if (cur && !userPaused) { recon = 0; attempt(); } });
+window.addEventListener('pageshow', wake);
 $('#pPlay').onclick = () => {
   if (!cur) return;
   if (!$('#pRetry').hidden) return attempt();
