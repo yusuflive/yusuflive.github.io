@@ -723,6 +723,7 @@ document.addEventListener('click', e => { if (!e.target.closest('#hsearch')) sg.
 $('#hsearch').onsubmit = e => { e.preventDefault(); const v = q.value.trim(); if (v) { sg.hidden = true; location.hash = '#/search?q=' + encodeURIComponent(v); } };
 
 /* init */
+try { localStorage.removeItem('rw_entry'); } catch {}
 applyLang();
 route();
 })();
