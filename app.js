@@ -18,7 +18,7 @@ const T = {
     tv_h: 'التلفزيون المباشر | Live TV', tv_sub: 'شاهد القنوات التلفزيونية المجانية المفتوحة من مصر والسعودية والعالم العربي والعالم، مباشرة من مصادرها الأصلية.',
     tv_pick: 'اختر قناة من القائمة لبدء المشاهدة.', tv_watch: 'مشاهدة', tv_close: 'إيقاف', tv_full: 'ملء الشاشة',
     tv_fail: 'تعذر تشغيل هذه القناة الآن. جرّب إعادة المحاولة أو اختر قناة أخرى.', tv_search_ph: 'ابحث عن قناة بالعربية أو الإنجليزية…',
-    tv_favs_only: 'المفضلة فقط', tv_mag: 'المغرب العربي', tv_allarab: 'كل الدول العربية', tv_world: 'قنوات عالمية', tv_pick_country: 'اختر الدولة',
+    tv_pop: 'الأشهر', tv_favs_only: 'المفضلة فقط', tv_mag: 'المغرب العربي', tv_allarab: 'كل الدول العربية', tv_world: 'قنوات عالمية', tv_pick_country: 'اختر الدولة',
     tv_none: 'لا توجد قنوات مطابقة هنا.', tv_src: 'مصدر القنوات: قوائم iptv.org العامة المفتوحة. تُشغَّل روابط البث الأصلية مباشرة من ناشريها، ولا يُعاد بثها أو تخزينها على هذا الموقع. لا يضمن الموقع عمل كل قناة.',
     cat_general: 'عامة', cat_kids: 'أطفال', cat_culture: 'ثقافية', cat_education: 'تعليمية', cat_movies: 'أفلام', cat_documentary: 'وثائقية', cat_series: 'مسلسلات', cat_family: 'عائلية', cat_lifestyle: 'نمط حياة', cat_animation: 'رسوم متحركة', cat_comedy: 'كوميديا', cat_business: 'أعمال', cat_travel: 'سفر', cat_weather: 'طقس', cat_science: 'علوم', cat_shop: 'تسوق', cat_classic: 'كلاسيك', cat_outdoor: 'خارجية', cat_relax: 'استرخاء', cat_legislative: 'برلمانية', cat_cooking: 'طبخ', cat_auto: 'سيارات', cat_faith: 'دينية',
     search_ph: 'ابحث عن إذاعة أو دولة أو لغة أو تصنيف…', hero_h: 'كل إذاعات العالم... في مكان واحد', hero_p: 'استمع إلى محطاتك المفضلة من مصر والسعودية والعالم، مباشرة عبر الإنترنت.',
@@ -45,7 +45,7 @@ const T = {
     tv_h: 'Live TV', tv_sub: 'Watch free, publicly available TV channels from Egypt, Saudi Arabia, the Arab world and beyond, direct from their original sources.',
     tv_pick: 'Pick a channel from the list to start watching.', tv_watch: 'Watch', tv_close: 'Stop', tv_full: 'Fullscreen',
     tv_fail: 'This channel could not be played right now. Try again or pick another channel.', tv_search_ph: 'Search channels in Arabic or English…',
-    tv_favs_only: 'Favorites only', tv_mag: 'Maghreb', tv_allarab: 'All Arab countries', tv_world: 'World channels', tv_pick_country: 'Pick a country',
+    tv_pop: 'Popular', tv_favs_only: 'Favorites only', tv_mag: 'Maghreb', tv_allarab: 'All Arab countries', tv_world: 'World channels', tv_pick_country: 'Pick a country',
     tv_none: 'No matching channels here.', tv_src: 'Channel source: iptv-org open public playlists. Streams play directly from their original publishers; nothing is restreamed or stored by this site. Availability of each channel is not guaranteed.',
     cat_general: 'General', cat_kids: 'Kids', cat_culture: 'Culture', cat_education: 'Education', cat_movies: 'Movies', cat_documentary: 'Documentary', cat_series: 'Series', cat_family: 'Family', cat_lifestyle: 'Lifestyle', cat_animation: 'Animation', cat_comedy: 'Comedy', cat_business: 'Business', cat_travel: 'Travel', cat_weather: 'Weather', cat_science: 'Science', cat_shop: 'Shopping', cat_classic: 'Classic', cat_outdoor: 'Outdoor', cat_relax: 'Relax', cat_legislative: 'Legislative', cat_cooking: 'Cooking', cat_auto: 'Auto', cat_faith: 'Faith',
     search_ph: 'Search station, country, language or genre…', hero_h: 'All the world\u2019s radio... in one place', hero_p: 'Listen live to your favorite stations from Egypt, Saudi Arabia and around the world.',
@@ -405,6 +405,20 @@ const STATIC = {
 /* ---------- Live TV: iptv-org public playlists, direct original streams only ---------- */
 const TV_CAT_MAP = { general: 'cat_general', news: 'cat_news', sports: 'cat_sports', kids: 'cat_kids', culture: 'cat_culture', education: 'cat_education', religious: 'cat_religious', faith: 'cat_faith', movies: 'cat_movies', documentary: 'cat_documentary', music: 'cat_music', entertainment: 'cat_entertainment', series: 'cat_series', family: 'cat_family', lifestyle: 'cat_lifestyle', animation: 'cat_animation', comedy: 'cat_comedy', business: 'cat_business', travel: 'cat_travel', weather: 'cat_weather', science: 'cat_science', shop: 'cat_shop', classic: 'cat_classic', outdoor: 'cat_outdoor', relax: 'cat_relax', legislative: 'cat_legislative', cooking: 'cat_cooking', auto: 'cat_auto' };
 const tvCatLabel = x => { const k = TV_CAT_MAP[x]; return (k && t(k) !== k) ? t(k) : x; };
+const TV_BLOCK = /mekameleen|mekamelin|مكملين/i;
+const TV_FEATURED = [
+  { id: 'feat:aja', name: 'الجزيرة | Al Jazeera Arabic', cats: ['news'], urls: ['https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8'], country: 'QA' },
+  { id: 'feat:ajm', name: 'الجزيرة مباشر | Al Jazeera Mubasher', cats: ['news'], urls: ['https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8'], country: 'QA' },
+  { id: 'feat:aje', name: 'Al Jazeera English', cats: ['news'], urls: ['https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8'], country: 'QA' },
+  { id: 'feat:arabiya', name: 'العربية | Al Arabiya', cats: ['news'], urls: ['https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8'], country: 'SA' },
+  { id: 'AlHadath.sa@SD', name: 'الحدث | Al Hadath', cats: ['news'], urls: ['https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8'], country: 'SA' },
+  { id: 'feat:sky', name: 'سكاي نيوز عربية | Sky News Arabia', cats: ['news'], urls: ['https://stream.skynewsarabia.com/hls/sna.m3u8'], country: 'AE' },
+  { id: 'AsharqNews.sa@SD', name: 'الشرق | Asharq News', cats: ['business', 'news'], urls: ['https://live-news.asharq.com/asharq.m3u8'], country: 'SA' },
+  { id: 'feat:dw', name: 'DW عربية | DW Arabic', cats: ['news'], urls: ['https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8'], country: 'DE' },
+  { id: 'feat:f24', name: 'فرانس 24 بالعربية | France 24 Arabic', cats: ['news'], urls: ['https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8'], country: 'FR' },
+  { id: 'CNBCArabiya.ae@SD', name: 'CNBC عربية | CNBC Arabiya', cats: ['business', 'news'], urls: ['https://cnbc-live.akamaized.net/cnbc/master.m3u8'], country: 'AE' },
+  { id: 'AlEkhbariya.sa@SD', name: 'الإخبارية | Al Ekhbariya', cats: ['news'], urls: ['https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8'], country: 'SA' },
+];
 const TV_MAGHREB = ['MA', 'DZ', 'TN', 'LY', 'MR'];
 const tvReg = new Map();
 let tvFavs = LS.get('tvfavs', []);
@@ -432,6 +446,7 @@ function tvParse(text, cc) {
     if (!L.startsWith('#EXTINF')) continue;
     const url = (lines[i + 1] || '').trim();
     if (!/^https?:\/\//.test(url)) continue;
+    if (TV_BLOCK.test(L) || TV_BLOCK.test(url)) continue;
     const name = (L.slice(L.lastIndexOf(',') + 1) || '').replace(/\s*\(\d+p\)/g, '').replace(/\s*\[[^\]]*\]\s*/g, ' ').replace(/\s+/g, ' ').trim() || '—';
     const id = attr(L, 'tvg-id') || (cc + ':' + name);
     const e = chans.get(id) || { id, name, logo: attr(L, 'tvg-logo'), cats: [], urls: [], country: cc };
@@ -553,7 +568,7 @@ function bindTv() {
 }
 async function pageTv() {
   const params = new URLSearchParams(location.hash.split('?')[1] || '');
-  const cc = (params.get('c') || 'EG').toUpperCase();
+  const cc = (params.get('c') || 'POP').toUpperCase();
   tvCat = ''; tvQ = ''; tvFavOnly = false; tvShown = 24; tvChans = [];
   const chips = ['EG', 'SA', 'AE', 'KW', 'QA', 'BH', 'OM', 'JO', 'PS', 'LB', 'SY', 'IQ'];
   app.innerHTML = pageHead(t('tv_h'), t('tv_sub'))
@@ -561,7 +576,7 @@ async function pageTv() {
     <div class="tv-bar" id="tvBar" hidden><img id="tvLogo" alt="" width="36" height="36"><div class="tv-meta"><b id="tvName"></b><span id="tvStatus" class="p-status" role="status"></span></div>
     <button id="tvPlay" class="pbtn big" aria-label="play">▶</button><button id="tvMute" class="pbtn" aria-label="mute">🔊</button><input id="tvVol" type="range" min="0" max="1" step="0.01" aria-label="volume">
     <button id="tvFull" class="pbtn" aria-label="${t('tv_full')}">⛶</button><button id="tvRetry" class="pbtn txt" hidden>${t('retry')}</button><button id="tvStop" class="pbtn txt">${t('tv_close')}</button></div></section>`
-    + `<div class="chips" id="tvCC">${chips.map(c => `<a class="chip${cc === c ? ' on' : ''}" href="#/tv?c=${c}">${esc(countryName(c, c))}</a>`).join('')}<a class="chip${cc === 'MAG' ? ' on' : ''}" href="#/tv?c=MAG">${t('tv_mag')}</a><a class="chip${cc === 'AR' ? ' on' : ''}" href="#/tv?c=AR">${t('tv_allarab')}</a><a class="chip${!chips.includes(cc) && cc !== 'MAG' && cc !== 'AR' ? ' on' : ''}" href="#/tv?c=W">${t('tv_world')}</a></div>`
+    + `<div class="chips" id="tvCC"><a class="chip${cc === 'POP' ? ' on' : ''}" href="#/tv?c=POP">★ ${t('tv_pop')}</a>${chips.map(c => `<a class="chip${cc === c ? ' on' : ''}" href="#/tv?c=${c}">${esc(countryName(c, c))}</a>`).join('')}<a class="chip${cc === 'MAG' ? ' on' : ''}" href="#/tv?c=MAG">${t('tv_mag')}</a><a class="chip${cc === 'AR' ? ' on' : ''}" href="#/tv?c=AR">${t('tv_allarab')}</a><a class="chip${!chips.includes(cc) && cc !== 'MAG' && cc !== 'AR' && cc !== 'POP' ? ' on' : ''}" href="#/tv?c=W">${t('tv_world')}</a></div>`
     + `<div class="tv-searchrow"><input class="field" id="tvSearch" placeholder="${t('tv_search_ph')}" aria-label="search"> <button class="chip" id="tvFavBtn" style="margin-top:8px">♡ ${t('tv_favs_only')}</button></div>`
     + `<div class="chips" id="tvCats"></div><div id="tvList"></div><p class="sub" style="margin-top:26px">${t('tv_src')}</p>`;
   bindTv();
@@ -579,7 +594,7 @@ async function pageTv() {
   else codes = ['EG'];
   listHost.innerHTML = skeleton(8);
   try {
-    tvChans = await tvLoad(codes);
+    tvChans = cc === 'POP' ? TV_FEATURED.map(c => ({ ...c, cats: c.cats.slice(), urls: c.urls.slice() })) : await tvLoad(codes);
     const cats = [...new Set(tvChans.flatMap(c => c.cats))].sort();
     $('#tvCats').innerHTML = `<a class="chip on" data-tvcat="">${t('f_all')}</a>` + cats.map(x => `<a class="chip" data-tvcat="${esc(x)}">${esc(tvCatLabel(x))}</a>`).join('');
     renderTvGrid();
