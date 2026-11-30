@@ -13,7 +13,13 @@ const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = se
 const T = {
   ar: {
     logoAr: 'راديو يوسف', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
-    nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية',
+    nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية', nav_tv: 'التلفزيون المباشر',
+    tv_h: 'التلفزيون المباشر | Live TV', tv_sub: 'شاهد القنوات التلفزيونية المجانية المفتوحة من مصر والسعودية والعالم العربي والعالم، مباشرة من مصادرها الأصلية.',
+    tv_pick: 'اختر قناة من القائمة لبدء المشاهدة.', tv_watch: 'مشاهدة', tv_close: 'إيقاف', tv_full: 'ملء الشاشة',
+    tv_fail: 'تعذر تشغيل هذه القناة الآن. جرّب إعادة المحاولة أو اختر قناة أخرى.', tv_search_ph: 'ابحث عن قناة بالعربية أو الإنجليزية…',
+    tv_favs_only: 'المفضلة فقط', tv_mag: 'المغرب العربي', tv_allarab: 'كل الدول العربية', tv_world: 'قنوات عالمية', tv_pick_country: 'اختر الدولة',
+    tv_none: 'لا توجد قنوات مطابقة هنا.', tv_src: 'مصدر القنوات: قوائم iptv.org العامة المفتوحة. تُشغَّل روابط البث الأصلية مباشرة من ناشريها، ولا يُعاد بثها أو تخزينها على هذا الموقع. لا يضمن الموقع عمل كل قناة.',
+    cat_general: 'عامة', cat_kids: 'أطفال', cat_culture: 'ثقافية', cat_education: 'تعليمية', cat_movies: 'أفلام', cat_documentary: 'وثائقية', cat_series: 'مسلسلات', cat_family: 'عائلية', cat_lifestyle: 'نمط حياة', cat_animation: 'رسوم متحركة', cat_comedy: 'كوميديا', cat_business: 'أعمال', cat_travel: 'سفر', cat_weather: 'طقس', cat_science: 'علوم', cat_shop: 'تسوق', cat_classic: 'كلاسيك', cat_outdoor: 'خارجية', cat_relax: 'استرخاء', cat_legislative: 'برلمانية', cat_cooking: 'طبخ', cat_auto: 'سيارات', cat_faith: 'دينية',
     search_ph: 'ابحث عن إذاعة أو دولة أو لغة أو تصنيف…', hero_h: 'كل إذاعات العالم... في مكان واحد', hero_p: 'استمع إلى محطاتك المفضلة من مصر والسعودية والعالم، مباشرة عبر الإنترنت.',
     footer_src: 'بيانات المحطات من Radio Browser (مجتمعية ومفتوحة). لا يضمن الموقع عمل كل بث.',
     follow: 'تابع يوسف:', play: 'تشغيل', pause: 'إيقاف مؤقت', retry: 'إعادة المحاولة', station_page: 'صفحة الإذاعة', fav_add: 'أضف للمفضلة', fav_rm: 'احذف من المفضلة',
@@ -32,7 +38,13 @@ const T = {
   },
   en: {
     logoAr: '', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy',
-    nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio',
+    nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio', nav_tv: 'Live TV',
+    tv_h: 'Live TV', tv_sub: 'Watch free, publicly available TV channels from Egypt, Saudi Arabia, the Arab world and beyond, direct from their original sources.',
+    tv_pick: 'Pick a channel from the list to start watching.', tv_watch: 'Watch', tv_close: 'Stop', tv_full: 'Fullscreen',
+    tv_fail: 'This channel could not be played right now. Try again or pick another channel.', tv_search_ph: 'Search channels in Arabic or English…',
+    tv_favs_only: 'Favorites only', tv_mag: 'Maghreb', tv_allarab: 'All Arab countries', tv_world: 'World channels', tv_pick_country: 'Pick a country',
+    tv_none: 'No matching channels here.', tv_src: 'Channel source: iptv-org open public playlists. Streams play directly from their original publishers; nothing is restreamed or stored by this site. Availability of each channel is not guaranteed.',
+    cat_general: 'General', cat_kids: 'Kids', cat_culture: 'Culture', cat_education: 'Education', cat_movies: 'Movies', cat_documentary: 'Documentary', cat_series: 'Series', cat_family: 'Family', cat_lifestyle: 'Lifestyle', cat_animation: 'Animation', cat_comedy: 'Comedy', cat_business: 'Business', cat_travel: 'Travel', cat_weather: 'Weather', cat_science: 'Science', cat_shop: 'Shopping', cat_classic: 'Classic', cat_outdoor: 'Outdoor', cat_relax: 'Relax', cat_legislative: 'Legislative', cat_cooking: 'Cooking', cat_auto: 'Auto', cat_faith: 'Faith',
     search_ph: 'Search station, country, language or genre…', hero_h: 'All the world\u2019s radio... in one place', hero_p: 'Listen live to your favorite stations from Egypt, Saudi Arabia and around the world.',
     footer_src: 'Station data from Radio Browser (open, community-maintained). Streams are not guaranteed to work.',
     follow: 'Follow Yusuf:', play: 'Play', pause: 'Pause', retry: 'Retry', station_page: 'Station page', fav_add: 'Add to favorites', fav_rm: 'Remove from favorites',
@@ -385,6 +397,193 @@ const STATIC = {
     : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls Radio Browser servers to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads or trackers today. This page will be updated if that changes.</p>`
 };
 
+/* ---------- Live TV: iptv-org public playlists, direct original streams only ---------- */
+const TV_CAT_MAP = { general: 'cat_general', news: 'cat_news', sports: 'cat_sports', kids: 'cat_kids', culture: 'cat_culture', education: 'cat_education', religious: 'cat_religious', faith: 'cat_faith', movies: 'cat_movies', documentary: 'cat_documentary', music: 'cat_music', entertainment: 'cat_entertainment', series: 'cat_series', family: 'cat_family', lifestyle: 'cat_lifestyle', animation: 'cat_animation', comedy: 'cat_comedy', business: 'cat_business', travel: 'cat_travel', weather: 'cat_weather', science: 'cat_science', shop: 'cat_shop', classic: 'cat_classic', outdoor: 'cat_outdoor', relax: 'cat_relax', legislative: 'cat_legislative', cooking: 'cat_cooking', auto: 'cat_auto' };
+const tvCatLabel = x => { const k = TV_CAT_MAP[x]; return (k && t(k) !== k) ? t(k) : x; };
+const TV_MAGHREB = ['MA', 'DZ', 'TN', 'LY', 'MR'];
+const tvReg = new Map();
+let tvFavs = LS.get('tvfavs', []);
+const isTvFav = id => tvFavs.some(c => c.id === id);
+function toggleTvFav(c) {
+  if (isTvFav(c.id)) tvFavs = tvFavs.filter(x => x.id !== c.id);
+  else tvFavs.unshift({ id: c.id, name: c.name, logo: c.logo, cats: c.cats, urls: c.urls, country: c.country });
+  LS.set('tvfavs', tvFavs);
+  toast(isTvFav(c.id) ? t('fav_add') + ' ✓' : t('fav_rm') + ' ✓');
+  renderTvGrid();
+}
+async function tvFetch(cc) {
+  try { const s = sessionStorage.getItem('rwtv_' + cc); if (s) { const o = JSON.parse(s); if (Date.now() - o.t < 3600e3) return o.d; } } catch {}
+  const r = await fetchTO('https://iptv-org.github.io/iptv/countries/' + cc.toLowerCase() + '.m3u', 12000);
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const d = await r.text();
+  try { sessionStorage.setItem('rwtv_' + cc, JSON.stringify({ t: Date.now(), d })); } catch {}
+  return d;
+}
+function tvParse(text, cc) {
+  const lines = text.split(/\r?\n/), chans = new Map();
+  const attr = (L, n) => { const m = L.match(new RegExp(n + '="([^"]*)"')); return m ? m[1] : ''; };
+  for (let i = 0; i < lines.length; i++) {
+    const L = lines[i];
+    if (!L.startsWith('#EXTINF')) continue;
+    const url = (lines[i + 1] || '').trim();
+    if (!/^https?:\/\//.test(url)) continue;
+    const name = (L.slice(L.lastIndexOf(',') + 1) || '').replace(/\s*\(\d+p\)/g, '').replace(/\s*\[[^\]]*\]\s*/g, ' ').replace(/\s+/g, ' ').trim() || '—';
+    const id = attr(L, 'tvg-id') || (cc + ':' + name);
+    const e = chans.get(id) || { id, name, logo: attr(L, 'tvg-logo'), cats: [], urls: [], country: cc };
+    if (!e.urls.includes(url)) e.urls.push(url);
+    attr(L, 'group-title').split(';').map(x => x.trim().toLowerCase()).filter(Boolean).forEach(x => { if (!e.cats.includes(x)) e.cats.push(x); });
+    chans.set(id, e);
+  }
+  return [...chans.values()];
+}
+async function tvLoad(codes) {
+  const parts = await Promise.allSettled(codes.map(cc => tvFetch(cc)));
+  if (parts.every(p => p.status === 'rejected')) throw new Error('api');
+  const m = new Map();
+  parts.forEach((p, i) => {
+    if (p.status !== 'fulfilled') return;
+    tvParse(p.value, codes[i]).forEach(c => {
+      const e = m.get(c.id);
+      if (e) { c.urls.forEach(u => { if (!e.urls.includes(u)) e.urls.push(u); }); c.cats.forEach(x => { if (!e.cats.includes(x)) e.cats.push(x); }); }
+      else m.set(c.id, c);
+    });
+  });
+  return [...m.values()].sort((a, b) => a.name.localeCompare(b.name, lang === 'ar' ? 'ar' : 'en'));
+}
+let tvChans = [], tvCat = '', tvQ = '', tvFavOnly = false, tvShown = 24;
+function tvFiltered() {
+  let l = tvChans;
+  if (tvFavOnly) l = l.filter(c => isTvFav(c.id));
+  if (tvCat) l = l.filter(c => c.cats.includes(tvCat));
+  if (tvQ) { const v = tvQ.toLowerCase(); l = l.filter(c => c.name.toLowerCase().includes(v)); }
+  return l;
+}
+function tvCardHTML(c) {
+  tvReg.set(c.id, c);
+  const logo = c.logo && /^https?:/.test(c.logo) ? c.logo : '';
+  const ch = esc((c.name || '?').trim().charAt(0).toUpperCase());
+  const fav = isTvFav(c.id);
+  return `<article class="card" data-tvcard="${esc(c.id)}">
+    <div class="c-top"><div class="logo-s">${logo ? `<img loading="lazy" src="${esc(logo)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span>${ch}</span></div>
+    <div style="min-width:0"><span class="c-name">${esc(c.name)}</span>
+    <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(c.country, c.country))}</span>${c.cats.slice(0, 2).map(x => `<span class="tag">${esc(tvCatLabel(x))}</span>`).join('')}</div></div></div>
+    <div class="c-act"><button class="btn" data-tvplay="${esc(c.id)}">▶ ${t('tv_watch')}</button><button class="ib${fav ? ' on' : ''}" data-tvfav="${esc(c.id)}" aria-label="favorite">${fav ? '♥' : '♡'}</button></div></article>`;
+}
+function renderTvGrid() {
+  const host = $('#tvList'); if (!host) return;
+  const l = tvFiltered();
+  const slice = l.slice(0, tvShown);
+  host.innerHTML = (l.length ? '<div class="grid">' + slice.map(tvCardHTML).join('') + '</div>' : `<div class="msg">${t('tv_none')}</div>`)
+    + (l.length > tvShown ? `<div class="more"><button class="btn ghost" id="tvMore">${t('load_more')}</button></div>` : '');
+  const mb = $('#tvMore'); if (mb) mb.onclick = () => { tvShown += 24; renderTvGrid(); };
+}
+/* TV player (separate from the radio's sticky audio player) */
+let tvCur = null, tvHls = null, tvTry = 0, tvUrls = [], tvStall = null, tvUserPaused = false;
+function tvSetStatus(txt, cls) { const e = $('#tvStatus'); if (e) { e.textContent = txt; e.className = 'p-status ' + (cls || ''); } }
+function tvCleanup() { clearTimeout(tvStall); if (tvHls) { tvHls.destroy(); tvHls = null; } }
+function tvStop() {
+  tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); }
+  tvCur = null;
+  const idle = $('#tvIdle'), bar = $('#tvBar'), ld = $('#tvLoad');
+  if (idle) idle.hidden = false; if (bar) bar.hidden = true; if (ld) ld.hidden = true;
+}
+function tvPlay(c) {
+  tvCur = c; tvReg.set(c.id, c); tvTry = 0; tvUserPaused = false;
+  tvUrls = location.protocol === 'https:' ? [...c.urls.filter(u => u.startsWith('https:')), ...c.urls.filter(u => !u.startsWith('https:'))] : c.urls.slice();
+  if (cur && !audio.paused) { userPaused = true; audio.pause(); }
+  $('#tvIdle').hidden = true; $('#tvBar').hidden = false;
+  $('#tvName').textContent = c.name;
+  const lg = $('#tvLogo'); lg.style.visibility = 'hidden';
+  if (c.logo && /^https?:/.test(c.logo)) { lg.referrerPolicy = 'no-referrer'; lg.onerror = () => { lg.style.visibility = 'hidden'; }; lg.src = c.logo; lg.style.visibility = 'visible'; }
+  $('#tvPlay').textContent = '⏳';
+  scrollTo({ top: 0, behavior: 'smooth' });
+  tvAttempt();
+}
+function tvAttempt() {
+  tvCleanup(); const v = $('#tvVideo'), rt = $('#tvRetry'); if (rt) rt.hidden = true;
+  const u = tvUrls[tvTry];
+  if (!u || !v) return tvFail();
+  if (location.protocol === 'https:' && u.startsWith('http:')) {
+    if (tvTry < tvUrls.length - 1) { tvTry++; return tvAttempt(); }
+    return tvFail('fail_mixed');
+  }
+  $('#tvLoad').hidden = false; tvSetStatus(tvTry ? t('fallback') : t('connecting'), 'load');
+  const isHls = /\.m3u8(\?|$)/i.test(u);
+  v.removeAttribute('src');
+  const doPlay = () => { const p = v.play(); if (p && p.catch) p.catch(e => { if (e && e.name === 'NotAllowedError') { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('stopped'), ''); tvUserPaused = true; $('#tvPlay').textContent = '▶'; } }); };
+  if (isHls && !v.canPlayType('application/vnd.apple.mpegurl')) {
+    const mine = tvCur, myTry = tvTry;
+    loadHls().then(() => {
+      if (tvCur !== mine || tvTry !== myTry) return;
+      if (!window.Hls || !Hls.isSupported()) return tvNext();
+      tvHls = new Hls({ lowLatencyMode: false });
+      tvHls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) tvNext(); });
+      tvHls.loadSource(u); tvHls.attachMedia(v);
+    }).catch(() => tvNext());
+  } else v.src = u;
+  tvStall = setTimeout(() => { if (v.readyState < 3 && !tvUserPaused) tvNext(); }, 25000);
+  doPlay();
+}
+function tvNext() { tvCleanup(); if (tvTry < tvUrls.length - 1) { tvTry++; tvAttempt(); } else tvFail(); }
+function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; const pb = $('#tvPlay'); if (pb) pb.textContent = '▶'; }
+function bindTv() {
+  const v = $('#tvVideo'); if (!v) return;
+  v.addEventListener('playing', () => { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
+  v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
+  v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
+  $('#tvPlay').onclick = () => {
+    if (!tvCur) return;
+    const rt = $('#tvRetry'); if (rt && !rt.hidden) return tvAttempt();
+    if (v.paused) { tvUserPaused = false; $('#tvPlay').textContent = '⏸'; if (!v.src && !tvHls) tvAttempt(); else v.play().catch(() => {}); }
+    else { tvUserPaused = true; v.pause(); $('#tvPlay').textContent = '▶'; tvSetStatus(t('stopped'), ''); }
+  };
+  $('#tvRetry').onclick = () => { tvTry = 0; tvAttempt(); };
+  $('#tvStop').onclick = () => tvStop();
+  const vol2 = $('#tvVol'); vol2.value = LS.get('vol', 0.8); v.volume = +vol2.value;
+  vol2.oninput = () => { v.volume = +vol2.value; v.muted = false; $('#tvMute').textContent = v.volume === 0 ? '🔇' : '🔊'; };
+  $('#tvMute').onclick = () => { v.muted = !v.muted; $('#tvMute').textContent = v.muted ? '🔇' : '🔊'; };
+  $('#tvFull').onclick = () => { const sc = $('#tvScreen'); if (document.fullscreenElement) document.exitFullscreen(); else if (sc.requestFullscreen) sc.requestFullscreen(); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); };
+  const si = $('#tvSearch'); if (si) si.addEventListener('input', debounce(() => { tvQ = si.value.trim(); tvShown = 24; renderTvGrid(); }, 250));
+  const fb = $('#tvFavBtn'); if (fb) fb.onclick = () => { tvFavOnly = !tvFavOnly; fb.classList.toggle('on', tvFavOnly); tvShown = 24; renderTvGrid(); };
+}
+async function pageTv() {
+  const params = new URLSearchParams(location.hash.split('?')[1] || '');
+  const cc = (params.get('c') || 'EG').toUpperCase();
+  tvCat = ''; tvQ = ''; tvFavOnly = false; tvShown = 24; tvChans = [];
+  const chips = ['EG', 'SA', 'AE', 'KW', 'QA', 'BH', 'OM', 'JO', 'PS', 'LB', 'SY', 'IQ'];
+  app.innerHTML = pageHead(t('tv_h'), t('tv_sub'))
+    + `<section class="tv-player"><div class="tv-screen" id="tvScreen"><video id="tvVideo" playsinline webkit-playsinline preload="none"></video><div class="tv-idle" id="tvIdle">📺<span>${t('tv_pick')}</span></div><div class="tv-loading" id="tvLoad" hidden><span class="spin"></span><span>${t('connecting')}</span></div></div>
+    <div class="tv-bar" id="tvBar" hidden><img id="tvLogo" alt="" width="36" height="36"><div class="tv-meta"><b id="tvName"></b><span id="tvStatus" class="p-status" role="status"></span></div>
+    <button id="tvPlay" class="pbtn big" aria-label="play">▶</button><button id="tvMute" class="pbtn" aria-label="mute">🔊</button><input id="tvVol" type="range" min="0" max="1" step="0.01" aria-label="volume">
+    <button id="tvFull" class="pbtn" aria-label="${t('tv_full')}">⛶</button><button id="tvRetry" class="pbtn txt" hidden>${t('retry')}</button><button id="tvStop" class="pbtn txt">${t('tv_close')}</button></div></section>`
+    + `<div class="chips" id="tvCC">${chips.map(c => `<a class="chip${cc === c ? ' on' : ''}" href="#/tv?c=${c}">${esc(countryName(c, c))}</a>`).join('')}<a class="chip${cc === 'MAG' ? ' on' : ''}" href="#/tv?c=MAG">${t('tv_mag')}</a><a class="chip${cc === 'AR' ? ' on' : ''}" href="#/tv?c=AR">${t('tv_allarab')}</a><a class="chip${!chips.includes(cc) && cc !== 'MAG' && cc !== 'AR' ? ' on' : ''}" href="#/tv?c=W">${t('tv_world')}</a></div>`
+    + `<div class="tv-searchrow"><input class="field" id="tvSearch" placeholder="${t('tv_search_ph')}" aria-label="search"> <button class="chip" id="tvFavBtn" style="margin-top:8px">♡ ${t('tv_favs_only')}</button></div>`
+    + `<div class="chips" id="tvCats"></div><div id="tvList"></div><p class="sub" style="margin-top:26px">${t('tv_src')}</p>`;
+  bindTv();
+  const listHost = $('#tvList');
+  let codes = null;
+  if (cc === 'W') {
+    $('#tvCats').innerHTML = `<select class="field" id="tvWorldSel" style="max-width:280px"><option value="">${t('tv_pick_country')}</option>${WORLD.map(c => `<option value="${c[0]}">${esc(lang === 'ar' ? c[1] : c[2])}</option>`).join('')}</select>`;
+    $('#tvWorldSel').onchange = e => { if (e.target.value) location.hash = '#/tv?c=' + e.target.value; };
+    listHost.innerHTML = '';
+    return;
+  }
+  if (cc === 'MAG') codes = TV_MAGHREB;
+  else if (cc === 'AR') codes = ['EG', 'SA', ...ARAB.map(c => c[0])];
+  else if (/^[A-Z]{2}$/.test(cc)) codes = [cc];
+  else codes = ['EG'];
+  listHost.innerHTML = skeleton(8);
+  try {
+    tvChans = await tvLoad(codes);
+    const cats = [...new Set(tvChans.flatMap(c => c.cats))].sort();
+    $('#tvCats').innerHTML = `<a class="chip on" data-tvcat="">${t('f_all')}</a>` + cats.map(x => `<a class="chip" data-tvcat="${esc(x)}">${esc(tvCatLabel(x))}</a>`).join('');
+    renderTvGrid();
+  } catch {
+    listHost.innerHTML = `<div class="msg err">${t('api_err')}<div style="margin-top:12px"><button class="btn" id="tvRetryLoad">${t('retry')}</button></div></div>`;
+    const rb = $('#tvRetryLoad'); if (rb) rb.onclick = () => pageTv();
+  }
+}
+
 /* ---------- router ---------- */
 function route() {
   const h = location.hash || '#/';
@@ -404,6 +603,7 @@ function route() {
   else if (r === 'search') pageSearch();
   else if (r === 'favorites') pageFavorites();
   else if (r === 'station') pageStation(seg[1]);
+  else if (r === 'tv') pageTv();
   else if (r === 'about' || r === 'privacy') app.innerHTML = `<div class="prose">${STATIC[r]()}</div>`;
   else pageHome();
 }
@@ -415,6 +615,7 @@ let cur = null, hls = null, tryIdx = 0, urls = [], stallT = null, userPaused = f
 const setStatus = (k, cls, raw) => { const e = $('#pStatus'); e.textContent = raw || t(k); e.className = 'p-status ' + (cls || ''); e.dataset.k = k; };
 function cleanup() { clearTimeout(stallT); if (hls) { hls.destroy(); hls = null; } }
 function playStation(s) {
+  tvStop();
   cur = s; reg.set(s.stationuuid, s); userPaused = false;
   player.hidden = false;
   $('#pName').textContent = (s.name || '').trim(); $('#pName').href = '#/station/' + s.stationuuid; $('#pPage').href = '#/station/' + s.stationuuid;
@@ -483,7 +684,10 @@ volIcon();
 /* ---------- global events ---------- */
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-play]'); if (p) { const s = reg.get(p.dataset.play); if (s) { if (cur && cur.stationuuid === s.stationuuid && !audio.paused) { userPaused = true; audio.pause(); } else playStation(s); } return; }
-  const f = e.target.closest('[data-fav]'); if (f) { const s = reg.get(f.dataset.fav); if (s) toggleFav(s); }
+  const f = e.target.closest('[data-fav]'); if (f) { const s = reg.get(f.dataset.fav); if (s) toggleFav(s); return; }
+  const tp = e.target.closest('[data-tvplay]'); if (tp) { const c = tvReg.get(tp.dataset.tvplay); if (c) tvPlay(c); return; }
+  const tf = e.target.closest('[data-tvfav]'); if (tf) { const c = tvReg.get(tf.dataset.tvfav); if (c) toggleTvFav(c); return; }
+  const tc = e.target.closest('[data-tvcat]'); if (tc) { tvCat = tc.dataset.tvcat; tvShown = 24; document.querySelectorAll('[data-tvcat]').forEach(x => x.classList.toggle('on', x === tc)); renderTvGrid(); }
 });
 $('#burger').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
 $('#langbtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; LS.set('lang', lang); applyLang(); if (cur) { $('#pPage').textContent = t('station_page'); if ($('#pStatus').dataset.k) setStatus($('#pStatus').dataset.k, $('#pStatus').className.replace('p-status', '').trim()); } route(); syncFavUI(); };
