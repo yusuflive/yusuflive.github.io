@@ -1031,6 +1031,7 @@ function playStation(s) {
 function needTap() { if (ylInt.active) { ylInt.blocked(); return; } clearTimeout(stallT); userPaused = true; setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); }
 function attempt() {
   cleanup(); $('#pRetry').hidden = true;
+  if (window.YLCast && window.YLCast.active) { userPaused = true; clearWatch(); clearTimeout(stallT); audio.removeAttribute('src'); try { audio.pause(); } catch (e) {} return window.YLCast.load(cur, urls); } // Cast: play on the Cast device, not locally
   const u = urls[tryIdx];
   if (!u) return fail();
   if (location.protocol === 'https:' && u.startsWith('http:')) { // blocked mixed content: skip to next url if any
@@ -1073,11 +1074,11 @@ const msState = st => { try { if ('mediaSession' in navigator) navigator.mediaSe
 let msKind = 'radio';
 function msResume() {
   if (msKind === 'tv') { const v = $('#tvVideo'); if (!v || !tvCur) return; tvUserPaused = false; $('#tvPlay').textContent = '⏸'; if (!v.src && !tvHls) tvAttempt(); else v.play().catch(() => tvAttempt()); }
-  else { userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); }
+  else { if (window.YLCast && window.YLCast.active) { window.YLCast.play(); return; } userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); }
 }
 function msHalt() {
   if (msKind === 'tv') { const v = $('#tvVideo'); tvUserPaused = true; if (v) v.pause(); const b = $('#tvPlay'); if (b) b.textContent = '▶'; }
-  else { userPaused = true; clearWatch(); audio.pause(); }
+  else { if (window.YLCast && window.YLCast.active) { window.YLCast.pause(); return; } userPaused = true; clearWatch(); audio.pause(); }
 }
 window.ylPlay = msResume; window.ylPause = msHalt; // called by the Android app notification buttons
 function setMediaSession(s, kind) {
@@ -1185,6 +1186,7 @@ const ylInt = (() => {
 })();
 $('#pPlay').onclick = () => {
   if (!cur) return;
+  if (window.YLCast && window.YLCast.active) { window.YLCast.toggle(); return; }
   if (!$('#pRetry').hidden) return attempt();
   if (audio.paused) { userPaused = false; if (!audio.src && !hls) attempt(); else audio.play().catch(() => attempt()); } else { userPaused = true; audio.pause(); }
 };
@@ -1192,9 +1194,21 @@ $('#pRetry').onclick = () => { tryIdx = 0; attempt(); };
 const vol = $('#pVol'); vol.value = LS.get('vol', 0.8); audio.volume = +vol.value;
 let muted = false;
 const volIcon = () => $('#pMute').textContent = (muted || audio.volume === 0) ? '🔇' : audio.volume < .5 ? '🔉' : '🔊';
-vol.oninput = () => { audio.volume = +vol.value; muted = false; audio.muted = false; LS.set('vol', +vol.value); volIcon(); };
-$('#pMute').onclick = () => { muted = !muted; audio.muted = muted; volIcon(); };
+vol.oninput = () => { if (window.YLCast && window.YLCast.active) window.YLCast.volume(+vol.value); audio.volume = +vol.value; muted = false; audio.muted = false; LS.set('vol', +vol.value); volIcon(); };
+$('#pMute').onclick = () => { muted = !muted; if (window.YLCast && window.YLCast.active) window.YLCast.mute(muted); audio.muted = muted; volIcon(); };
 $('#pFav').onclick = () => cur && toggleFav(cur);
+window.YLHost = { // used by cast.js
+  get cur() { return cur; }, urls: () => urls,
+  pauseLocal() { userPaused = true; clearWatch(); cleanup(); audio.removeAttribute('src'); try { audio.pause(); } catch (e) {} ylNotify(false); },
+  resumeLocal() { if (!cur) return; userPaused = false; tryIdx = 0; attempt(); },
+  ui(k, txt) {
+    if (!cur) return;
+    setStatus(k === 'failed' ? 'fail' : k === 'playing' ? 'live' : k === 'paused' ? 'stopped' : 'connecting', k === 'failed' ? 'err' : k === 'playing' ? 'ok' : k === 'paused' ? '' : 'load', txt);
+    player.classList.toggle('playing', k === 'playing');
+    $('#pPlay').textContent = k === 'playing' ? '⏸' : k === 'loading' ? '⏳' : '▶';
+    $('#pRetry').hidden = k !== 'failed'; setPst(k === 'paused' ? 'stopped' : k);
+  }
+};
 volIcon();
 
 /* ---------- global events ---------- */
