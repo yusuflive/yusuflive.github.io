@@ -57,6 +57,8 @@ def dur(s):
         return int(t)
     except Exception: return 0
 
+DENY = {'1768661838'}  # removed upstream (audio 404)
+EXTRA = [('1852573379', 'https://media.podeo.co/rss/MjI3NTY'), ('1854738274', 'https://media.podeo.co/rss/MjI3NDY'), ('1852589062', 'https://media.podeo.co/rss/MjI3NTI')]  # Yasser Al-Huzaimi official podcasts
 cands = {}  # collectionId -> info
 def add(cid, name, artist, art, feed, link, country=None, rank=None, topic=None):
     c = cands.setdefault(str(cid), {'id': str(cid), 'title': name, 'publisher': artist, 'image': art, 'feed': feed, 'link': link, 'charts': {}, 'topics': set()})
@@ -204,6 +206,9 @@ def main():
     for fn in (charts, searches, podcastindex, lookups):
         try: fn()
         except Exception as ex: print('source failed', fn.__name__, repr(ex)[:120])
+    for _d in DENY: cands.pop(_d, None)
+    for _id, _feed in EXTRA:
+        add(_id, None, 'ياسر الحزيمي', None, _feed, 'https://podcasts.apple.com/podcast/id' + _id, topic='education')
     todo = [c for c in cands.values() if c.get('feed') and str(c['feed']).startswith('http')]
     print('candidates', len(cands), 'with feed', len(todo))
     with ThreadPoolExecutor(10) as ex: res = list(ex.map(parse_feed, todo))
@@ -221,7 +226,7 @@ def main():
     have = {s_['id'] for s_ in shows} | {e['id'] for e in excluded}
     cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%SZ')
     for ps in prev.get('shows', []):
-        if ps['id'] in have: continue
+        if ps['id'] in have or ps['id'] in DENY: continue
         if ps.get('seen', prev.get('updated', '')) < cutoff: continue
         try: pe = json.load(open(os.path.join(OUT, f"ep-{ps['id']}.json"), encoding='utf-8'))
         except Exception: continue
