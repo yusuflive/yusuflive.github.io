@@ -92,7 +92,7 @@
   function savePos() { if (!cur || !isFinite(au.currentTime)) return; const p = poss(); p[key(cur)] = { t: Math.floor(au.currentTime), d: Math.floor(au.duration || 0), at: Date.now() }; const ks = Object.keys(p); if (ks.length > 200) { ks.sort((a, b) => p[a].at - p[b].at).slice(0, ks.length - 200).forEach(k => delete p[k]); } LS.set('yl_pod_pos', p); }
   function clearPos() { if (!cur) return; const p = poss(); delete p[key(cur)]; LS.set('yl_pod_pos', p); }
   function pauseOthers() {
-    try { if (typeof userPaused !== 'undefined') userPaused = true; if (typeof clearWatch === 'function') clearWatch(); } catch {}
+    try { if (window.ylPausePlayers) window.ylPausePlayers(); } catch {}
     const r = document.getElementById('audio'); if (r && !r.paused) r.pause();
     const v = document.getElementById('tvVideo'); if (v && !v.paused) { try { if (typeof tvUserPaused !== 'undefined') tvUserPaused = true; } catch {} v.pause(); }
   }
