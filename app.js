@@ -13,7 +13,7 @@ const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = se
 const T = {
   ar: {
     gate_h: 'ماذا تحب الآن؟', gate_p: 'استمع إلى الراديو أو شاهد التلفزيون المباشر، مجانًا ومن مصادرها الأصلية.', gate_radio: 'الراديو', gate_radio_p: 'محطات من مصر والسعودية والعالم', gate_tv: 'التلفزيون المباشر', gate_tv_p: 'قنوات مفتوحة من مصادرها الأصلية',
-    logoAr: 'يوسف لايف', nav_app: '📲 حمّل التطبيق', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية',
+    logoAr: 'يوسف لايف', nav_app: '📲 حمّل التطبيق', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية', nav_disclaimer: 'إخلاء المسؤولية',
     nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية', nav_tv: 'التلفزيون المباشر',
     tv_h: 'التلفزيون المباشر | Live TV', tv_sub: 'شاهد القنوات التلفزيونية المجانية المفتوحة من مصر والسعودية والعالم العربي والعالم، مباشرة من مصادرها الأصلية.',
     tv_pick: 'اختر قناة من القائمة لبدء المشاهدة.', tv_watch: 'مشاهدة', tv_close: 'إيقاف', tv_full: 'ملء الشاشة',
@@ -40,7 +40,7 @@ const T = {
   },
   en: {
     gate_h: 'What are you in the mood for?', gate_p: 'Listen to the radio or watch live TV, free, from their original sources.', gate_radio: 'Radio', gate_radio_p: 'Stations from Egypt, Saudi Arabia and the world', gate_tv: 'Live TV', gate_tv_p: 'Open channels from their original sources',
-    logoAr: '', nav_app: '📲 Get the app', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy',
+    logoAr: '', nav_app: '📲 Get the app', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy', nav_disclaimer: 'Disclaimer',
     nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio', nav_tv: 'Live TV',
     tv_h: 'Live TV', tv_sub: 'Watch free, publicly available TV channels from Egypt, Saudi Arabia, the Arab world and beyond, direct from their original sources.',
     tv_pick: 'Pick a channel from the list to start watching.', tv_watch: 'Watch', tv_close: 'Stop', tv_full: 'Fullscreen',
@@ -523,6 +523,7 @@ async function pageStation(uuid) {
 const STATIC = {
   about: () => lang === 'ar' ? `<h1>حول الموقع</h1><p>يوسف لايف موقع مجاني للاستماع إلى محطات الراديو ومشاهدة القنوات التلفزيونية المباشرة المتاحة علناً، مع تركيز على مصر والسعودية.</p><h2>حالة البث</h2><p>الوسم «يعمل (آخر فحص)» يعني أن Radio Browser فحص الرابط ونجح في وقت سابق، ولا يضمن نجاحه الآن أو على جهازك. بعض الروابط لا تعمل على بعض المتصفحات أو الشبكات.</p><h2>الصيغ المدعومة</h2><p>MP3 وAAC وAAC+ وOGG حسب دعم المتصفح، وHLS عبر المتصفح أو مكتبة hls.js.</p>`
     : `<h1>About</h1><p>يوسف لايف (Yusuf Live) is a free web player for internet radio and publicly available live TV channels, focused on Egypt and Saudi Arabia.</p><h2>Stream status</h2><p>"Working (last check)" means Radio Browser tested the link successfully at some earlier time. It does not guarantee playback now or on your device.</p><h2>Formats</h2><p>MP3, AAC, AAC+, OGG depending on browser support, and HLS natively or through hls.js.</p>`,
+  disclaimer: () => `<h1>إخلاء المسؤولية – YusufLive</h1><p>YusufLive هو دليل ومشغل مستقل للإذاعات عبر الإنترنت، يهدف إلى تسهيل الوصول إلى المحطات الإذاعية المتاحة للجمهور.</p><p>لا يمتلك الموقع المحطات الإذاعية المدرجة أو المحتوى الصوتي الذي تبثه، ولا يدعي تمثيل أي محطة أو جهة إعلامية رسمية.</p><p>يتم تشغيل البث من خلال روابط خارجية مقدمة من مصادر المحطات أو قواعد بيانات الإذاعات المتاحة. وتظل حقوق البث والمحتوى والشعارات والأسماء التجارية محفوظة لأصحابها.</p><p>لا يقوم الموقع بقصد تسجيل أو إعادة توزيع المحتوى الإذاعي أو الادعاء بملكيته.</p><p>إذا كنت ممثلًا لمحطة إذاعية وترغب في تعديل أو إزالة رابط أو شعار أو بيانات خاصة بمحطتك، يرجى التواصل معنا لاتخاذ الإجراء المناسب.</p>`,
   privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم Radio Browser لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات. نستخدم GoatCounter، أداة إحصاءات بسيطة تحترم الخصوصية، لعدّ الزوار وعدد تحميلات التطبيق ومعرفة الدولة فقط. لا تستخدم ملفات تعريف الارتباط ولا تتتبعك بين المواقع ولا تحفظ عنوان IP كاملًا. المزوّد: goatcounter.com.</p>`
     : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls Radio Browser servers to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads. We use GoatCounter, a simple privacy-friendly analytics service, only to count visitors and app downloads and to see the country. It uses no cookies, does not track you across sites and does not store your full IP address. Provider: goatcounter.com.</p>`
 };
@@ -805,7 +806,7 @@ function route() {
   else if (r === 'station') pageStation(seg[1]);
   else if (r === 'app') app.innerHTML = pageHead(t('app_h'), '') + appPromo();
   else if (r === 'tv') pageTv();
-  else if (r === 'about' || r === 'privacy') app.innerHTML = `<div class="prose">${STATIC[r]()}</div>`;
+  else if (r === 'about' || r === 'privacy' || r === 'disclaimer') app.innerHTML = `<div class="prose">${STATIC[r]()}</div>`;
   else pageHome();
 }
 addEventListener('hashchange', route);
