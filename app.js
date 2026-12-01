@@ -273,7 +273,7 @@ function heroCard() {
   return `<div class="hero-card">${logoHTML(last)}<div class="grow"><span>${t('resume')}</span><b>${esc(last.name)}</b></div>${playBtn(last, last.stationuuid)}</div>`;
 }
 function appPromo() {
-  return `<section class="sec app-promo" id="app-dl" aria-labelledby="appH"><div class="app-in"><div class="app-txt"><h2 id="appH">${t('app_h')}</h2><p>${t('app_p')}</p><a class="btn" href="yusuf-live.apk">${t('app_and')}</a><small>${t('app_and_n')}</small></div><div class="app-ios"><h3>${t('app_ios')}</h3><ol><li>${t('app_ios1')}</li><li>${t('app_ios2')}</li><li>${t('app_ios3')}</li></ol></div></div></section>`;
+  return `<section class="sec app-promo" id="app-dl" aria-labelledby="appH"><div class="app-in"><div class="app-txt"><h2 id="appH">${t('app_h')}</h2><p>${t('app_p')}</p><a class="btn" href="yusuf-live.apk">${t('app_and')}</a><small>${t('app_and_n')}</small><span class="stat" id="dlStat" hidden></span></div><div class="app-ios"><h3>${t('app_ios')}</h3><ol><li>${t('app_ios1')}</li><li>${t('app_ios2')}</li><li>${t('app_ios3')}</li></ol></div></div></section>`;
 }
 async function pageHome() {
   app.innerHTML = `<section class="hero"><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p><div id="heroSlot">${heroCard()}</div></section>
@@ -434,8 +434,8 @@ async function pageStation(uuid) {
 const STATIC = {
   about: () => lang === 'ar' ? `<h1>حول الموقع</h1><p>يوسف لايف موقع مجاني للاستماع إلى محطات الراديو ومشاهدة القنوات التلفزيونية المباشرة المتاحة علناً، مع تركيز على مصر والسعودية.</p><h2>حالة البث</h2><p>الوسم «يعمل (آخر فحص)» يعني أن Radio Browser فحص الرابط ونجح في وقت سابق، ولا يضمن نجاحه الآن أو على جهازك. بعض الروابط لا تعمل على بعض المتصفحات أو الشبكات.</p><h2>الصيغ المدعومة</h2><p>MP3 وAAC وAAC+ وOGG حسب دعم المتصفح، وHLS عبر المتصفح أو مكتبة hls.js.</p>`
     : `<h1>About</h1><p>يوسف لايف (Yusuf Live) is a free web player for internet radio and publicly available live TV channels, focused on Egypt and Saudi Arabia.</p><h2>Stream status</h2><p>"Working (last check)" means Radio Browser tested the link successfully at some earlier time. It does not guarantee playback now or on your device.</p><h2>Formats</h2><p>MP3, AAC, AAC+, OGG depending on browser support, and HLS natively or through hls.js.</p>`,
-  privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم Radio Browser لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات أو أدوات تتبع حاليًا. عند إضافتها مستقبلًا ستُحدَّث هذه الصفحة.</p>`
-    : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls Radio Browser servers to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads or trackers today. This page will be updated if that changes.</p>`
+  privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم Radio Browser لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات. نستخدم GoatCounter، أداة إحصاءات بسيطة تحترم الخصوصية، لعدّ الزوار وعدد تحميلات التطبيق ومعرفة الدولة فقط. لا تستخدم ملفات تعريف الارتباط ولا تتتبعك بين المواقع ولا تحفظ عنوان IP كاملًا. المزوّد: goatcounter.com.</p>`
+    : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls Radio Browser servers to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads. We use GoatCounter, a simple privacy-friendly analytics service, only to count visitors and app downloads and to see the country. It uses no cookies, does not track you across sites and does not store your full IP address. Provider: goatcounter.com.</p>`
 };
 
 /* ---------- Live TV: iptv-org public playlists, direct original streams only ---------- */
@@ -871,4 +871,30 @@ $('#hsearch').onsubmit = e => { e.preventDefault(); const v = q.value.trim(); if
 try { localStorage.removeItem('rw_entry'); } catch {}
 applyLang();
 route();
+})();
+
+/* ---------- visitor + download counters (GoatCounter, with display base) ---------- */
+(() => {
+  const GC = 'https://yusuflive.goatcounter.com/counter/';
+  const BASE = { vis: 2030, dl: 777 };
+  const val = {};
+  const num = j => parseInt(String((j && (j.count_unique || j.count)) || '0').replace(/\D/g, ''), 10) || 0;
+  const fmt = n => n.toLocaleString(lang === 'ar' ? 'ar-EG' : 'en-US');
+  function paint() {
+    const v = document.getElementById('visStat'), d = document.getElementById('dlStat');
+    if (v && val.vis != null) { v.hidden = false; v.textContent = (lang === 'ar' ? 'الزوار: ' : 'Visitors: ') + fmt(BASE.vis + val.vis); }
+    if (d && val.dl != null) { d.hidden = false; d.textContent = (lang === 'ar' ? 'التحميلات: ' : 'Downloads: ') + fmt(BASE.dl + val.dl); }
+  }
+  function load(key, path) {
+    fetch(GC + path + '.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { val[key] = num(j); paint(); } }).catch(() => {});
+  }
+  load('vis', 'TOTAL');
+  load('dl', 'download-apk');
+  new MutationObserver(paint).observe(document.body, { childList: true, subtree: true });
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href$="yusuf-live.apk"]');
+    if (!a) return;
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'download-apk', title: 'APK download', event: true });
+    if (val.dl != null) { val.dl++; paint(); }
+  });
 })();
