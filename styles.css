@@ -162,3 +162,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .app-ios{border-inline-start:1px solid #ffffff1a;padding-inline-start:22px}
 .app-ios h3{margin:0 0 8px;font-size:1rem}.app-ios ol{margin:0;padding-inline-start:20px;color:#d7d7ff;font-size:.92rem;line-height:1.8}
 @media(max-width:720px){.app-promo .app-in{grid-template-columns:1fr}.app-ios{border-inline-start:0;padding-inline-start:0;border-top:1px solid #ffffff1a;padding-top:14px}}
+
+.stat{color:var(--mut);font-size:.85rem;opacity:.9}
+.app-txt .stat{display:block;margin-top:10px}
