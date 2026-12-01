@@ -135,3 +135,7 @@ body.tv-page .tv-bar input[type=range]{accent-color:var(--gold)}
  body.tv-page .player:not([hidden]){bottom:66px}
  body.tv-page .toast{bottom:150px}
 }
+
+/* header: keep the search box usable on desktop */
+@media (min-width:861px){.langbtn{flex:none}.hsearch{flex:1 1 180px;min-width:150px;max-width:320px}}
+@media (min-width:861px) and (max-width:1799px){body:not(.tv-page) .hdr-in{flex-wrap:wrap;height:auto;padding-block:8px;row-gap:2px}body:not(.tv-page) .nav{order:9;flex:1 1 100%;margin:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0}body:not(.tv-page) .nav::-webkit-scrollbar{display:none}body:not(.tv-page) .nav a{white-space:nowrap;padding:8px 8px;font-size:.9rem;flex:none}}
