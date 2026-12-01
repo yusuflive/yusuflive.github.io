@@ -140,16 +140,42 @@ const okStation = s => secure(s) && !nonIslamicReligious(s.name, s.tags, s.homep
 const playBtn = (s, id) => `<button class="btn" data-play="${esc(id)}">▶ ${t('play')}</button>`;
 /* Server-side search cannot filter by https or religion, so scan raw pages in order, keep only allowed stations, and serve offset/limit over the kept list. */
 const ssCache = new Map();
+/* Official / state stations always sort first; the Quran Karim radio is pinned at the very top. */
+const QURAN_AR = /^\s*إذاعة\s+القرآن\s+الكريم/;
+const QURAN_OFFICIAL = /^\s*(إذاعة\s+)?القرآن\s+الكريم|^\s*radio\s+quran\b|holy\s+quran\s+radio|^\s*quran\s+(kareem|karim)\s+radio|^\s*quran\s+radio\b/i;
+const OFFICIAL_RE = /\bSBA\b|saudia\s+radio|aloula|\bertu\b|ماسبيرو|egyptian\s+radio|radio\s+misr|صوت\s+العرب|البرنامج\s+العام|الشرق\s+الأوسط|^\s*إذاعة\s+(القاهرة|الرياض|جدة|دبي|أبوظبي|الكويت|سلطنة عمان|قطر|البحرين|الأردن|فلسطين|سوريا|العراق|الجزائر|تونس|ليبيا|المغرب|السودان|اليمن|لبنان)\b/i;
+function officialRank(s) {
+  const n = (s && s.name) || '';
+  if (/^\s*radio\s+quran\s*$/i.test(n) && /^EG$/i.test(s.countrycode || '')) return -2;
+  if (QURAN_AR.test(n) && QURAN_OFFICIAL.test(n)) return -1;
+  if (QURAN_OFFICIAL.test(n)) return 0;
+  if (OFFICIAL_RE.test(n) || OFFICIAL_RE.test((s && s.homepage) || '')) return 1;
+  return 5;
+}
+const PIN_TERMS = { EG: ['القرآن الكريم', 'Radio Quran'], SA: ['القرآن الكريم', 'SBA', 'Saudia Radio'] };
+async function seedPins(st, rest, o) {
+  const cc = rest.countrycode;
+  if (!cc || rest.name || (rest.tag && !/^(quran|religious)$/.test(rest.tag))) return;
+  const terms = PIN_TERMS[cc] || (typeof ARAB !== 'undefined' && ARAB.some(c => c[0] === cc) ? ['القرآن الكريم'] : []);
+  if (!terms.length) return;
+  const res = await Promise.all(terms.map(name => api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, countrycode: cc, name, limit: 40 }, o).catch(() => [])));
+  const seen = new Set();
+  res.flat().filter(x => !seen.has(x.stationuuid) && seen.add(x.stationuuid) && okStation(x) && officialRank(x) <= 1)
+    .sort((a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes)
+    .forEach(x => { if (!st.seen.has(x.stationuuid)) { st.seen.add(x.stationuuid); st.items.push(x); } });
+}
 function stationsSearch(p, o) {
   const { limit = 24, offset = 0, ...rest } = p;
   const key = JSON.stringify(rest);
   let st = ssCache.get(key);
   if (!st) { st = { items: [], seen: new Set(), raw: 0, done: false, lock: Promise.resolve() }; ssCache.set(key, st); if (ssCache.size > 200) ssCache.delete(ssCache.keys().next().value); }
   const run = st.lock.then(async () => {
+    if (!st.pinned) { st.pinned = true; try { await seedPins(st, rest, o); } catch (e) {} }
     const CH = limit <= 12 ? 60 : 120;
     let rounds = 0;
     while (!st.done && st.items.length < offset + limit && rounds++ < 12) {
       const chunk = await api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, ...rest, limit: CH, offset: st.raw }, o);
+      if (st.raw === 0 && !rest.name && !rest.tag) chunk.sort((x, y) => officialRank(x) - officialRank(y));
       st.raw += chunk.length;
       if (chunk.length < CH) st.done = true;
       chunk.forEach(x => { if (!st.seen.has(x.stationuuid) && okStation(x)) { st.seen.add(x.stationuuid); st.items.push(x); } });
@@ -318,7 +344,7 @@ async function pageCountry(cc) {
   if (gulf) {
     pagedList($('#list'), {}, { fetcher: async (off, n) => {
       const per = await Promise.all(GULF.map(c => stationsSearch({ countrycode: c, tag, tagExact: tag ? true : undefined, limit: 12, offset: Math.floor(off / GULF.length) }).catch(() => [])));
-      return per.flat().sort((a, b) => b.votes - a.votes);
+      return per.flat().sort((a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes);
     }, pageSize: 60 });
     return;
   }
