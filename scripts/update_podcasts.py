@@ -6,7 +6,7 @@ Only Arabic-language shows (checked from the RSS <language>), https audio only. 
 import json, os, re, sys, time, hashlib, urllib.request, urllib.parse, html
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
@@ -185,17 +185,30 @@ def main():
     prev = {}
     try: prev = json.load(open(os.path.join(OUT, 'shows.json'), encoding='utf-8'))
     except Exception: pass
-    charts(); searches(); podcastindex(); lookups()
+    for fn in (charts, searches, podcastindex, lookups):
+        try: fn()
+        except Exception as ex: print('source failed', fn.__name__, repr(ex)[:120])
     todo = [c for c in cands.values() if c.get('feed') and str(c['feed']).startswith('http')]
     print('candidates', len(cands), 'with feed', len(todo))
     with ThreadPoolExecutor(10) as ex: res = list(ex.map(parse_feed, todo))
     shows, eps = [], {}
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     for r in res:
-        if r: shows.append(r[0]); eps[r[0]['id']] = r[1]
+        if r: r[0]['seen'] = now; shows.append(r[0]); eps[r[0]['id']] = r[1]
+    # carry over shows whose source failed this run (keep last good data for up to 14 days)
+    have = {s_['id'] for s_ in shows}
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    for ps in prev.get('shows', []):
+        if ps['id'] in have: continue
+        if ps.get('seen', prev.get('updated', '')) < cutoff: continue
+        try: pe = json.load(open(os.path.join(OUT, f"ep-{ps['id']}.json"), encoding='utf-8'))
+        except Exception: continue
+        ps.setdefault('seen', prev.get('updated', now)); shows.append(ps); eps[ps['id']] = pe
+    if prev.get('shows') and len(shows) < 0.6 * len(prev['shows']):
+        print('result much smaller than previous, keeping previous data'); return 0
     if len(shows) < 20 and prev.get('shows'):
         print('too few results, keeping previous data'); return 0
     shows.sort(key=lambda s: (min(s['charts'].values()) if s['charts'] else 999, -s['latest']))
-    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     for f in os.listdir(OUT):
         if f.startswith('ep-') and f[3:-5] not in eps: os.remove(os.path.join(OUT, f))
     for sid, e in eps.items():
