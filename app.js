@@ -204,7 +204,7 @@ function stationsSearch(p, o) {
     let rounds = 0;
     while (!st.done && st.items.length < offset + limit && rounds++ < 12) {
       const chunk = await api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, ...rest, limit: CH, offset: st.raw }, o);
-      if (st.raw === 0) chunk.sort((x, y) => officialRank(x) - officialRank(y));
+      chunk.sort((x, y) => officialRank(x) - officialRank(y));
       st.raw += chunk.length;
       if (chunk.length < CH) st.done = true;
       chunk.forEach(x => { if (!st.seen.has(x.stationuuid) && okStation(x)) { st.seen.add(x.stationuuid); st.items.push(x); } });
@@ -394,17 +394,17 @@ async function renderArabDirectory(host) {
     ['إذاعة القرآن الكريم – مصر والسعودية', 'Quran Radio – Egypt & Saudi Arabia', 1], ['الإذاعات الرسمية المصرية', 'Official Egyptian radio', 2], ['الإذاعات الرسمية السعودية', 'Official Saudi radio', 3],
     ['الإذاعات الرسمية العربية', 'Official Arab radio', 4], ['إذاعات القرآن الكريم من الدول العربية', 'Quran radio from Arab countries', 5], ['الإذاعات العربية الخاصة', 'Private Arab radio', 6], ['الإذاعات العالمية', 'World radio', 7]];
   host.innerHTML = secs.map(s => `<section class="sec" id="dsec${s[2]}"><div class="sec-h"><h2>${s[2]}. ${lang === 'ar' ? s[0] : s[1]}</h2></div><div class="grid">${'<div class="skel"></div>'.repeat(2)}</div></section>`).join('');
-  const put = (i, list, extra = '') => { const sn = new Set(); list = list.filter(x => { const k = (x.name || '').trim().toLowerCase(); return !sn.has(k) && sn.add(k); }); const g = $('#dsec' + i + ' .grid'); keep(list); g.innerHTML = extra + list.map(cardHTML).join('') || `<div class="msg">${t('none')}</div>`; syncFavUI(); };
+  const put = (i, list, extra = '') => { const sn = new Set(); list = list.filter(x => { const k = (x.name || '').trim().toLowerCase(); return !sn.has(k) && sn.add(k); }); if (!list.length) { const e = $('#dsec' + i); if (e) e.remove(); return; } const g = $('#dsec' + i + ' .grid'); keep(list); g.innerHTML = extra + list.map(cardHTML).join('') || `<div class="msg">${t('none')}</div>`; syncFavUI(); };
   let ver = [];
   try { ver = (await api('/json/stations/byuuid', { uuids: OFFICIAL_UUIDS.join(',') })).filter(x => isVerifiedOfficial(x) && okStation(x)); } catch {}
   const bt = (a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes;
   const tier = n => ver.filter(x => stationTier(x) === n).sort(bt);
   const q1 = [...tier(1)];
   try { const eg = await stationsSearch({ countrycode: 'EG', tag: 'quran', tagExact: true, limit: 4 }); q1.push(...eg.filter(x => officialRank(x) < 0)); } catch {}
-  put(1, q1, linkCards(OFFICIAL_LINKS.qr));
-  put(2, tier(2).filter(x => (x.countrycode || '') === 'EG'), linkCards(OFFICIAL_LINKS.eg));
-  put(3, [...tier(2), ...tier(3)].filter(x => (x.countrycode || '') === 'SA').sort(bt), linkCards(OFFICIAL_LINKS.sa));
-  put(4, tier(4), linkCards(OFFICIAL_LINKS.ar));
+  put(1, q1);
+  put(2, tier(2).filter(x => (x.countrycode || '') === 'EG'));
+  put(3, [...tier(2), ...tier(3)].filter(x => (x.countrycode || '') === 'SA').sort(bt));
+  put(4, tier(4));
   try {
     const rows = (await api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, tag: 'quran', tagExact: true, limit: 300 })).filter(x => ARAB.some(c => c[0] === (x.countrycode || '').toUpperCase()) && okStation(x) && stationTier(x) === 5);
     put(5, rows.slice(0, 12));
@@ -613,6 +613,8 @@ function tvParse(text, cc) {
   }
   return [...chans.values()];
 }
+const tvRank = c => { const k = ((c && c.country) || String(c.id || '').split('@')[1] || '').toUpperCase(); return k === 'EG' ? 0 : k === 'SA' ? 1 : ARAB.some(x => x[0] === k) ? 2 : 3; };
+const tvSortFn = lg => (a, b) => tvRank(a) - tvRank(b) || a.name.localeCompare(b.name, lg === 'ar' ? 'ar' : 'en');
 async function tvLoad(codes) {
   const parts = await Promise.allSettled(codes.map(cc => tvFetch(cc)));
   if (parts.every(p => p.status === 'rejected')) throw new Error('api');
@@ -634,7 +636,7 @@ async function tvLoad(codes) {
     else if (!x.urls.some(u => allUrls.has(u))) { const c = { id: x.id, name: x.name, logo: '', cats: x.cats.slice(), urls: x.urls.slice(), country: x.country }; m.set(c.id, c); base.set(x.id, c); }
   });
   // secure streams only: drop plain-HTTP URLs, then drop channels left with none, and blocked (non-Islamic religious etc.) channels
-  return [...m.values()].map(c => ({ ...c, urls: c.urls.filter(isHttps) })).filter(c => c.urls.length && !tvBlocked(c)).sort((a, b) => a.name.localeCompare(b.name, lang === 'ar' ? 'ar' : 'en'));
+  return [...m.values()].map(c => ({ ...c, urls: c.urls.filter(isHttps) })).filter(c => c.urls.length && !tvBlocked(c)).sort(tvSortFn(lang));
 }
 let tvChans = [], tvCat = '', tvQ = '', tvFavOnly = false, tvShown = 24;
 function tvFiltered() {
@@ -772,7 +774,7 @@ async function pageTv() {
   else codes = ['EG'];
   listHost.innerHTML = skeleton(8);
   try {
-    tvChans = cc === 'POP' ? TV_FEATURED.map(c => ({ ...c, cats: c.cats.slice(), urls: c.urls.slice() })) : await tvLoad(codes);
+    tvChans = cc === 'POP' ? TV_FEATURED.map((c, i) => ({ ...c, _i: i, cats: c.cats.slice(), urls: c.urls.slice() })).sort((a, b) => tvRank(a) - tvRank(b) || a._i - b._i) : await tvLoad(codes);
     const cats = [...new Set(tvChans.flatMap(c => c.cats))].sort();
     $('#tvCats').innerHTML = `<a class="chip on" data-tvcat="">${t('f_all')}</a>` + cats.map(x => `<a class="chip" data-tvcat="${esc(x)}">${esc(tvCatLabel(x))}</a>`).join('');
     renderTvGrid();
