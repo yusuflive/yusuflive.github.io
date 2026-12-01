@@ -332,16 +332,123 @@ function heroCard() {
 function appPromo() {
   return `<section class="sec app-promo" id="app-dl" aria-labelledby="appH"><div class="app-in"><div class="app-txt"><h2 id="appH">${t('app_h')}</h2><p>${t('app_p')}</p><a class="btn" href="yusuf-live.apk">${t('app_and')}</a><small>${t('app_and_n')}</small><span class="stat" id="dlStat" hidden></span></div><div class="app-ios"><h3>${t('app_ios')}</h3><ol><li>${t('app_ios1')}</li><li>${t('app_ios2')}</li><li>${t('app_ios3')}</li></ol></div></div></section>`;
 }
+/* ---------- smart location (city only, nothing stored but a city name) ---------- */
+const GEO_CITIES = [
+['Cairo','القاهرة','EG',30.04,31.24],['Alexandria','الإسكندرية','EG',31.2,29.92],['Giza','الجيزة','EG',30.01,31.21],['Mansoura','المنصورة','EG',31.04,31.38],['Tanta','طنطا','EG',30.79,31.0],['Luxor','الأقصر','EG',25.7,32.64],['Aswan','أسوان','EG',24.09,32.9],['Port Said','بورسعيد','EG',31.27,32.3],['Suez','السويس','EG',29.97,32.55],['Hurghada','الغردقة','EG',27.26,33.81],
+['Riyadh','الرياض','SA',24.71,46.68],['Jeddah','جدة','SA',21.54,39.17],['Makkah','مكة','SA',21.42,39.83],['Madinah','المدينة','SA',24.47,39.61],['Dammam','الدمام','SA',26.43,50.1],['Abha','أبها','SA',18.22,42.5],['Tabuk','تبوك','SA',28.38,36.57],['Qassim','القصيم','SA',26.33,43.97],
+['Dubai','دبي','AE',25.2,55.27],['Abu Dhabi','أبوظبي','AE',24.45,54.38],['Kuwait City','مدينة الكويت','KW',29.38,47.99],['Doha','الدوحة','QA',25.29,51.53],['Manama','المنامة','BH',26.22,50.59],['Muscat','مسقط','OM',23.59,58.41],['Amman','عمّان','JO',31.95,35.93],['Beirut','بيروت','LB',33.89,35.5],['Baghdad','بغداد','IQ',33.31,44.37],['Damascus','دمشق','SY',33.51,36.28],['Sanaa','صنعاء','YE',15.37,44.19],['Khartoum','الخرطوم','SD',15.5,32.56],['Tripoli','طرابلس','LY',32.89,13.19],['Tunis','تونس','TN',36.81,10.18],['Algiers','الجزائر','DZ',36.75,3.06],['Casablanca','الدار البيضاء','MA',33.57,-7.59],['Rabat','الرباط','MA',34.02,-6.84],['Jerusalem','القدس','PS',31.77,35.21]
+];
+const geoName = c => lang === 'ar' ? c[1] : c[0];
+const geoLabel = c => `${geoName(c)} (${countryName(c[2])})`;
+const GT = {
+  ar: { h: 'اكتشف المحتوى القريب منك', p: 'شارك موقعك لنعرض لك إذاعات بلدك ومدينتك أسرع. اختياري تمامًا، وتقدر تختار مدينتك يدويًا.', btn: 'تحديد موقعي', man: 'اختيار المدينة يدويًا', how: 'كيف نستخدم موقعك؟', howT: 'نستخدم موقعك مرة واحدة فقط وعلى جهازك أنت، لنحدد أقرب مدينة. لا نرسل الإحداثيات لأي خادم ولا نحفظها، ونحفظ اسم المدينة فقط على جهازك لتخصيص الإذاعات. لا نستخدمه للإعلانات أو التتبع، وتقدر تغيّره أو تمسحه في أي وقت.', pre: 'سيطلب المتصفح الإذن الآن. نستخدم موقعك لمرة واحدة فقط لتحديد المدينة.', ing: 'جارٍ تحديد موقعك...', your: 'مدينتك', chg: 'تغيير الموقع', clr: 'مسح', go: 'إذاعات مدينتك', den: 'يمكنك اختيار مدينتك يدويًا للاستفادة من المحتوى المحلي دون مشاركة موقعك الجغرافي.', err: 'تعذر تحديد موقعك حاليًا، يمكنك اختيار مدينتك يدويًا.', ph: 'ابحث عن مدينة', ok: 'تأكيد', close: 'إغلاق' },
+  en: { h: 'Discover content near you', p: 'Share your location to find radio for your country and city faster. Fully optional, and you can pick a city manually.', btn: 'Find my location', man: 'Choose a city manually', how: 'How do we use your location?', howT: 'We use your location once, on your own device, to find the nearest city. Coordinates are never sent to any server and never saved. Only the city name is kept on your device to tailor stations. Not used for ads or tracking, and you can change or clear it any time.', pre: 'Your browser will ask for permission now. We use your location once, only to find your city.', ing: 'Finding your location...', your: 'Your city', chg: 'Change location', clr: 'Clear', go: 'Radio for your city', den: 'You can choose your city manually to get local content without sharing your location.', err: 'We could not find your location right now. You can choose your city manually.', ph: 'Search for a city', ok: 'Confirm', close: 'Close' }
+};
+const gt = k => GT[lang][k];
+function geoNearest(lat, lon) {
+  const R = Math.PI / 180; let best = null, bd = 1e9;
+  for (const c of GEO_CITIES) {
+    const dl = (c[3] - lat) * R, dn = (c[4] - lon) * R;
+    const a = Math.sin(dl / 2) ** 2 + Math.cos(lat * R) * Math.cos(c[3] * R) * Math.sin(dn / 2) ** 2;
+    const d = 12742 * Math.asin(Math.sqrt(a));
+    if (d < bd) { bd = d; best = c; }
+  }
+  return bd <= 400 ? best : null;
+}
+function geoSaved() { const s = LS.get('city', null); return s && GEO_CITIES.find(c => c[0] === s) || null; }
+function geoHref(c) { return '#/country/' + c[2] + (c[2] === 'SA' && SA_CITIES.some(x => x[0] === c[0]) ? '?city=' + encodeURIComponent(c[0]) : ''); }
+function locCard() {
+  if (!geoSaved() && LS.get('locHide', false)) return '<div id="locCard" class="loc" hidden></div>';
+  return '<section id="locCard" class="loc sec" aria-labelledby="locH"></section>';
+}
+function locInit() {
+  const box = $('#locCard'); if (!box || box.hidden) return;
+  let busy = false;
+  const view = (state, extra) => {
+    const c = geoSaved();
+    const manual = `<div class="loc-man"><input id="locQ" type="search" list="locList" placeholder="${esc(gt('ph'))}" aria-label="${esc(gt('ph'))}" autocomplete="off"><datalist id="locList">${GEO_CITIES.map(x => `<option value="${esc(geoLabel(x))}"></option>`).join('')}</datalist><button class="btn" id="locSet" type="button">${gt('ok')}</button></div>`;
+    let body;
+    if (state === 'busy') body = `<p role="status">⏳ ${gt('ing')}</p>`;
+    else if (state === 'pre') body = `<p>${gt('pre')}</p>`;
+    else if (c && state !== 'manual') body = `<p role="status">📍 ${gt('your')}: <b>${esc(geoLabel(c))}</b></p><div class="loc-act"><a class="btn" href="${geoHref(c)}">${gt('go')}</a><button class="btn ghost" id="locChg" type="button">${gt('chg')}</button><button class="btn ghost" id="locClr" type="button">${gt('clr')}</button></div>`;
+    else if (state === 'denied') body = `<p role="status">${gt('den')}</p>${manual}`;
+    else if (state === 'error') body = `<p role="status">${gt('err')}</p>${manual}`;
+    else if (state === 'manual') body = manual;
+    else body = `<p>${gt('p')}</p><div class="loc-act"><button class="btn" id="locBtn" type="button">📍 ${gt('btn')}</button><button class="btn ghost" id="locMan" type="button">${gt('man')}</button></div>`;
+    box.innerHTML = `<div class="loc-in"><div class="loc-t"><h2 id="locH">📍 ${gt('h')}</h2><button class="loc-x" id="locX" type="button" aria-label="${esc(gt('close'))}">×</button></div>${body}<details class="loc-how"><summary>${gt('how')}</summary><p>${gt('howT')}</p></details></div>`;
+    const on = (id, fn) => { const e = $(id, box); if (e) e.onclick = fn; };
+    on('#locX', () => { LS.set('locHide', true); box.hidden = true; box.innerHTML = ''; });
+    on('#locMan', () => view('manual'));
+    on('#locChg', () => view('manual'));
+    on('#locClr', () => { LS.set('city', null); view('idle'); });
+    on('#locBtn', () => { view('pre'); setTimeout(ask, 0); });
+    on('#locSet', () => { const q = ($('#locQ', box).value || '').trim().toLowerCase(); const m = GEO_CITIES.find(x => geoLabel(x).toLowerCase() === q) || GEO_CITIES.find(x => x[0].toLowerCase() === q || x[1] === q); if (m) { LS.set('city', m[0]); view('done'); } else $('#locQ', box).focus(); });
+  };
+  const ask = () => {
+    if (busy) return; busy = true;
+    if (!navigator.geolocation) { busy = false; view('error'); return; }
+    view('busy');
+    navigator.geolocation.getCurrentPosition(p => {
+      busy = false;
+      const c = geoNearest(p.coords.latitude, p.coords.longitude);
+      if (c) { LS.set('city', c[0]); view('done'); } else view('error');
+    }, e => { busy = false; view(e && e.code === 1 ? 'denied' : 'error'); }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
+  };
+  view('idle');
+}
+/* ---------- website sharing ---------- */
+const SHARE_URL = 'https://yusuflive.github.io/';
+const ST = {
+  ar: { h: 'انشر الموقع وساعدنا نوصل لناس أكتر', p: 'لو الموقع عجبك، شاركه مع أصحابك وساعدنا نوصل لكل الناس.', btn: 'شارك YusufLive مع أصحابك', copy: 'نسخ رابط الموقع', copied: 'تم نسخ الرابط بنجاح', manual: 'انسخ الرابط يدويًا', title: 'YusufLive – عالمك من مكان واحد', text: 'اكتشف موقع YusufLive، واستمتع بإذاعات عربية وعالمية مباشرة في مكان واحد. شارك الموقع مع أصدقائك.', wa: 'واتساب', fb: 'فيسبوك', x: 'X', tg: 'تيليجرام', nav: '📤 شارك الموقع' },
+  en: { h: 'Spread the word and help us reach more people', p: 'If you like the site, share it with your friends and help us reach everyone.', btn: 'Share YusufLive with friends', copy: 'Copy site link', copied: 'Link copied', manual: 'Copy the link manually', title: 'YusufLive - Your world in one place', text: 'Discover YusufLive: live Arab and world radio in one place. Share it with your friends.', wa: 'WhatsApp', fb: 'Facebook', x: 'X', tg: 'Telegram', nav: '📤 Share the site' }
+};
+const stt = k => ST[lang][k];
+function shareCount(name) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch {} }
+function shareLinks() {
+  const u = encodeURIComponent(SHARE_URL), tx = encodeURIComponent(stt('text'));
+  return [['wa', `https://wa.me/?text=${tx}%20${u}`], ['fb', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['x', `https://twitter.com/intent/tweet?text=${tx}&url=${u}`], ['tg', `https://t.me/share/url?url=${u}&text=${tx}`]];
+}
+function shareCard() {
+  return `<section class="sec share" id="shareCard" aria-labelledby="shH"><div class="share-in"><h2 id="shH">📤 ${stt('h')}</h2><p>${stt('p')}</p><div class="share-act"><button class="btn" id="shBtn" type="button">${stt('btn')}</button><button class="btn ghost" id="shCopy" type="button">🔗 ${stt('copy')}</button></div><div class="share-alt" id="shAlt" hidden>${shareLinks().map(([k, h]) => `<a class="btn ghost" data-sh="${k}" href="${h}" target="_blank" rel="noopener noreferrer">${stt(k)}</a>`).join('')}</div><div class="share-man" id="shMan" hidden><input id="shInp" type="text" readonly value="${SHARE_URL}" aria-label="${esc(stt('manual'))}"></div></div></section>`;
+}
+async function shareSite() {
+  shareCount('share-click');
+  const data = { title: stt('title'), text: stt('text'), url: SHARE_URL };
+  if (navigator.share) {
+    try { await navigator.share(data); shareCount('share-native'); } catch (e) { if (e && e.name !== 'AbortError') $('#shAlt') && ($('#shAlt').hidden = false); }
+  } else { const a = $('#shAlt'); if (a) { a.hidden = false; const f = a.querySelector('a'); if (f) f.focus(); } }
+}
+async function shareCopy() {
+  shareCount('share-copy');
+  try { await navigator.clipboard.writeText(SHARE_URL); toast(stt('copied') + ' ✓'); }
+  catch { const m = $('#shMan'); if (m) { m.hidden = false; const i = $('#shInp'); i.focus(); i.select(); } }
+}
+function shareInit() {
+  const b = $('#shBtn'); if (!b) return;
+  b.onclick = shareSite; $('#shCopy').onclick = shareCopy;
+  $('#shAlt').onclick = e => { const a = e.target.closest('a[data-sh]'); if (a) shareCount('share-' + a.dataset.sh); };
+}
+function navShareInit() {
+  const nav = $('#nav'); if (!nav || $('#navShare')) return;
+  const b = document.createElement('a'); b.id = 'navShare'; b.href = '#/'; b.textContent = stt('nav');
+  b.onclick = e => { e.preventDefault(); shareSite(); };
+  nav.appendChild(b);
+}
 async function pageHome() {
   app.innerHTML = `<section class="hero"><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p><div id="heroSlot">${heroCard()}</div></section>
+  ${locCard()}
   ${appPromo()}
   ${recents.length ? `<section class="sec"><div class="sec-h"><h2>${t('sec_recent')}</h2></div><div class="grid" id="rec"></div></section>` : ''}
   <section class="sec"><div class="sec-h"><h2><span class="ccb">EG</span> ${t('sec_eg')}</h2><a href="#/country/EG">${t('view_all')}</a></div><div id="egH"></div></section>
   <section class="sec"><div class="sec-h"><h2><span class="ccb">SA</span> ${t('sec_sa')}</h2><a href="#/country/SA">${t('view_all')}</a></div><div id="saH"></div></section>
   <section class="sec"><div class="sec-h"><h2>${t('sec_cats')}</h2><a href="#/categories">${t('view_all')}</a></div><div class="chips" id="catH"></div></section>
-  <section class="sec"><div class="sec-h"><h2>${t('sec_top')}</h2></div><div id="topH"></div></section>`;
+  <section class="sec"><div class="sec-h"><h2>${t('sec_top')}</h2></div><div id="topH"></div></section>
+  ${shareCard()}`;
   if (recents.length) { const r = $('#rec'); r.innerHTML = recents.slice(0, 6).map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join(''); }
-  const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(4); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); const hp = l.find(secure) || l[0]; if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(hp)}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((hp.name||'').trim())}</b></div>${playBtn(hp, hp.stationuuid)}</div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
+  const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(8); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); const hp = l.find(secure) || l[0]; if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(hp)}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((hp.name||'').trim())}</b></div>${playBtn(hp, hp.stationuuid)}</div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
+  locInit();
+  shareInit();
+  navShareInit(); { const nb = $('#navShare'); if (nb) nb.textContent = stt('nav'); }
   mini('#egH', { countrycode: 'EG' }); mini('#saH', { countrycode: 'SA' }); mini('#topH', {});
   renderCatChips($('#catH'), 10);
   syncFavUI();
@@ -525,8 +632,8 @@ const STATIC = {
   about: () => lang === 'ar' ? `<h1>حول الموقع</h1><p>يوسف لايف موقع مجاني للاستماع إلى محطات الراديو ومشاهدة القنوات التلفزيونية المباشرة المتاحة علناً، مع تركيز على مصر والسعودية.</p><h2>حالة البث</h2><p>الوسم «يعمل (آخر فحص)» يعني أن دليل المحطات فحص الرابط ونجح في وقت سابق، ولا يضمن نجاحه الآن أو على جهازك. بعض الروابط لا تعمل على بعض المتصفحات أو الشبكات.</p><h2>الصيغ المدعومة</h2><p>MP3 وAAC وAAC+ وOGG حسب دعم المتصفح، وHLS عبر المتصفح أو مكتبة hls.js.</p>`
     : `<h1>About</h1><p>يوسف لايف (Yusuf Live) is a free web player for internet radio and publicly available live TV channels, focused on Egypt and Saudi Arabia.</p><h2>Stream status</h2><p>"Working (last check)" means the station directory tested the link successfully at some earlier time. It does not guarantee playback now or on your device.</p><h2>Formats</h2><p>MP3, AAC, AAC+, OGG depending on browser support, and HLS natively or through hls.js.</p>`,
   disclaimer: () => `<h1>إخلاء المسؤولية – YusufLive</h1><p>YusufLive هو دليل ومشغل مستقل للإذاعات عبر الإنترنت، يهدف إلى تسهيل الوصول إلى المحطات الإذاعية المتاحة للجمهور.</p><p>لا يمتلك الموقع المحطات الإذاعية المدرجة أو المحتوى الصوتي الذي تبثه، ولا يدعي تمثيل أي محطة أو جهة إعلامية رسمية.</p><p>يتم تشغيل البث من خلال روابط خارجية مقدمة من مصادر المحطات أو قواعد بيانات الإذاعات المتاحة. وتظل حقوق البث والمحتوى والشعارات والأسماء التجارية محفوظة لأصحابها.</p><p>لا يقوم الموقع بقصد تسجيل أو إعادة توزيع المحتوى الإذاعي أو الادعاء بملكيته.</p><p>إذا كنت ممثلًا لمحطة إذاعية وترغب في تعديل أو إزالة رابط أو شعار أو بيانات خاصة بمحطتك، يرجى التواصل معنا لاتخاذ الإجراء المناسب.</p><p>للتواصل: <a href="https://www.instagram.com/Yusuffezzat.g" target="_blank" rel="noopener noreferrer me">Instagram</a> · <a href="https://www.threads.com/@yusuffezzat.g" target="_blank" rel="noopener noreferrer me">Threads</a> · <a href="https://www.facebook.com/yusuffezzat.g" target="_blank" rel="noopener noreferrer me">Facebook</a> · <a href="https://www.youtube.com/@yusuffezzat.g" target="_blank" rel="noopener noreferrer me">YouTube</a> · <a href="https://www.tiktok.com/@yusuffezzat.g" target="_blank" rel="noopener noreferrer me">TikTok</a> · <a href="https://x.com/yusuffezzat_g" target="_blank" rel="noopener noreferrer me">X</a> · <a href="https://www.snapchat.com/@yusufezzat.g" target="_blank" rel="noopener noreferrer me">Snapchat</a> · <a href="https://linktr.ee/yusufezzat" target="_blank" rel="noopener noreferrer me">Linktree</a></p>`,
-  privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم دليل محطات مجتمعي مفتوح لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات. نستخدم GoatCounter، أداة إحصاءات بسيطة تحترم الخصوصية، لعدّ الزوار وعدد تحميلات التطبيق ومعرفة الدولة فقط. لا تستخدم ملفات تعريف الارتباط ولا تتتبعك بين المواقع ولا تحفظ عنوان IP كاملًا. المزوّد: goatcounter.com.</p>`
-    : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume and language, in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls the servers of an open community station directory to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads. We use GoatCounter, a simple privacy-friendly analytics service, only to count visitors and app downloads and to see the country. It uses no cookies, does not track you across sites and does not store your full IP address. Provider: goatcounter.com.</p>`
+  privacy: () => lang === 'ar' ? `<h1>سياسة الخصوصية</h1><p>لا يتطلب الموقع حسابًا ولا يجمع بيانات شخصية على خادم خاص به.</p><h2>ما يُخزَّن على جهازك</h2><ul><li>المفضلة وآخر المحطات ومستوى الصوت واللغة واسم المدينة التي تختارها (بدون إحداثيات)، في التخزين المحلي للمتصفح (LocalStorage). يمكنك حذفها من إعدادات المتصفح.</li><li>نسخة مؤقتة من ردود API في الجلسة لتقليل الطلبات.</li></ul><h2>الأطراف الخارجية</h2><ul><li>طلبات المتصفح إلى خوادم دليل محطات مجتمعي مفتوح لجلب بيانات المحطات (تصلها عنوان IP الخاص بك كأي طلب ويب).</li><li>عند التشغيل يتصل متصفحك مباشرة بخادم بث المحطة، ولها سياسة خصوصيتها.</li><li>شعارات المحطات تُحمَّل من مواقعها.</li></ul><p>لا توجد إعلانات. نستخدم GoatCounter، أداة إحصاءات بسيطة تحترم الخصوصية، لعدّ الزوار وعدد تحميلات التطبيق ومعرفة الدولة فقط. لا تستخدم ملفات تعريف الارتباط ولا تتتبعك بين المواقع ولا تحفظ عنوان IP كاملًا. المزوّد: goatcounter.com.</p>`
+    : `<h1>Privacy Policy</h1><p>The site needs no account and collects no personal data on a server of its own.</p><h2>Stored on your device</h2><ul><li>Favorites, recent stations, volume, language and the city name you choose (never coordinates), in browser LocalStorage. You can clear them in browser settings.</li><li>A temporary session copy of API responses to reduce requests.</li></ul><h2>Third parties</h2><ul><li>Your browser calls the servers of an open community station directory to fetch station data (they see your IP address as any web request does).</li><li>When you play, your browser connects directly to the station's stream server, which has its own privacy policy.</li><li>Station logos load from their own sites.</li></ul><p>There are no ads. We use GoatCounter, a simple privacy-friendly analytics service, only to count visitors and app downloads and to see the country. It uses no cookies, does not track you across sites and does not store your full IP address. Provider: goatcounter.com.</p>`
 };
 
 /* ---------- Live TV: iptv-org public playlists, direct original streams only ---------- */
