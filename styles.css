@@ -170,3 +170,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bdg.qr{background:#c9a22733;color:#ffd978;border:1px solid #c9a227}
 .bdg.unv{background:#ffffff0d;color:#a9a9c4;font-weight:500}
 .bdg.bad{background:#b0303033;color:#ff9a9a;border:1px solid #b03030}
+
+.skip{position:absolute;inset-inline-start:8px;top:-60px;background:#7c3aed;color:#fff;padding:8px 14px;border-radius:8px;z-index:100}.skip:focus{top:8px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+.seo-links{display:block;margin-top:10px;font-size:.85rem;line-height:2}.seo-links a{color:var(--mut)}
