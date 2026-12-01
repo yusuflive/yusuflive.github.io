@@ -989,7 +989,7 @@ function playStation(s) {
   setMediaSession(s, 'radio');
 }
 // Browser blocked play() (no user gesture): wait for a tap instead of reporting a network failure.
-function needTap() { clearTimeout(stallT); userPaused = true; setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); }
+function needTap() { if (ylInt.active) { ylInt.blocked(); return; } clearTimeout(stallT); userPaused = true; setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused'); }
 function attempt() {
   cleanup(); $('#pRetry').hidden = true;
   const u = urls[tryIdx];
@@ -1057,13 +1057,93 @@ audio.addEventListener('pause', () => {
   msState('paused');
   if (cur && userPaused) ylNotify(false);
   if (!cur || userPaused || (!audio.src && !hls)) return;
-  setTimeout(() => { if (cur && !userPaused && audio.paused) audio.play().catch(() => startWatch()); }, 400); // paused by the system, not by the user
+  setTimeout(() => { if (cur && !userPaused && audio.paused && !ylInt.active) audio.play().catch(() => startWatch()); }, 400); // paused by the system, not by the user
 });
 window.ylPausePlayers = () => { try { if (cur && !audio.paused) { userPaused = true; clearWatch(); audio.pause(); } } catch (e) {} try { const v = document.getElementById('tvVideo'); if (v && !v.paused) { if (typeof tvUserPaused !== 'undefined') tvUserPaused = true; v.pause(); } } catch (e) {} };
-const wake = () => { if (!cur || userPaused) return; if (audio.paused) audio.play().catch(() => attempt()); else if (audio.readyState < 3) startWatch(); };
+const wake = () => { if (!cur || userPaused || ylInt.active) return; if (audio.paused) audio.play().catch(() => attempt()); else if (audio.readyState < 3) startWatch(); };
 document.addEventListener('visibilitychange', wake);
 window.addEventListener('online', () => { if (cur && !userPaused) { recon = 0; attempt(); } });
 window.addEventListener('pageshow', wake);
+/* ---- Audio interruption (phone calls, system pauses) and automatic recovery ---- */
+const ylInt = (() => {
+  const S = { active: false, hold: false, blockedUi: false, why: '', station: null, url: '', at: 0, resuming: false, timer: null, tries: 0, btn: null, hid: null };
+  const ui = () => {
+    if (S.btn) return S.btn;
+    const b = document.createElement('button'); b.id = 'ylResume'; b.type = 'button'; b.hidden = true; b.textContent = 'اضغط لاستئناف الاستماع';
+    b.setAttribute('style', 'position:fixed;left:50%;transform:translateX(-50%);bottom:92px;z-index:70;padding:10px 18px;border-radius:999px;border:1px solid #a78bfa88;background:#1b1740f2;color:#fff;font-weight:600;font-size:.95rem;cursor:pointer;box-shadow:0 6px 20px #0008');
+    b.onclick = () => { if (!cur) return clear(); userPaused = false; S.blockedUi = false; hide(); resumeNow(true); };
+    document.body.appendChild(b); return S.btn = b;
+  };
+  const show = () => { ui().hidden = false; };
+  const hide = () => { if (S.btn) S.btn.hidden = true; };
+  const stopT = () => { clearTimeout(S.timer); S.timer = null; };
+  function clear() { S.active = false; S.hold = false; S.blockedUi = false; S.resuming = false; S.tries = 0; stopT(); hide(); try { sessionStorage.removeItem('yl_int'); } catch (e) {} }
+  function begin(why) {
+    if (S.active || !cur || userPaused) return false;
+    if (!audio.src && !hls) return false;
+    S.active = true; S.why = why; S.station = cur.stationuuid; S.url = audio.currentSrc || urls[tryIdx] || ''; S.at = Date.now(); S.tries = 0;
+    try { sessionStorage.setItem('yl_int', JSON.stringify({ s: S.station, u: S.url, at: S.at, why })); } catch (e) {}
+    clearWatch(); clearTimeout(stallT);
+    if (!audio.paused) { try { audio.pause(); } catch (e) {} }
+    return true;
+  }
+  function blocked() { // autoplay policy refused the resume: ask for one tap
+    if (!S.active) return; S.resuming = false; S.blockedUi = true; stopT();
+    setStatus('stopped', ''); player.classList.remove('playing'); $('#pPlay').textContent = '▶'; $('#pPlay').setAttribute('aria-label', t('play')); setPst('paused');
+    show();
+  }
+  function resumeNow(manual) {
+    if (S.resuming || !cur) return;
+    if (!manual && (userPaused || cur.stationuuid !== S.station)) return clear();
+    if (!audio.paused && audio.readyState >= 2) return clear();
+    S.resuming = true; setTimeout(() => { S.resuming = false; }, 8000);
+    const gap = Date.now() - S.at;
+    if (gap > 20000 || (!audio.src && !hls)) { userPaused = false; attempt(); return; } // live stream: reconnect the same stream instead of playing a stale buffer
+    userPaused = false;
+    const p = audio.play();
+    if (p && p.catch) p.catch(e => { S.resuming = false; if (e && e.name === 'NotAllowedError') blocked(); });
+  }
+  function schedule(ms) {
+    stopT(); if (!S.active || S.hold || S.blockedUi) return;
+    S.timer = setTimeout(() => {
+      S.timer = null;
+      if (!S.active) return;
+      if (userPaused || !cur || cur.stationuuid !== S.station) return clear();
+      if (!audio.paused && audio.readyState >= 2) return clear();
+      if (S.hold) return;
+      if (S.tries++ >= 7) return blocked(); // about 4 minutes of quiet retries, then ask for a tap
+      resumeNow(false); schedule(Math.min(30000, 3000 * Math.pow(2, S.tries - 1)));
+    }, ms);
+  }
+  function end(why) { // interruption is over: resume once
+    if (!S.active) return;
+    S.hold = false; if (S.blockedUi) return;
+    resumeNow(false); schedule(4000);
+  }
+  // 1) Audio Session API (feature-detected, experimental)
+  try {
+    const as = navigator.audioSession;
+    if (as && as.addEventListener) as.addEventListener('statechange', () => {
+      const st = as.state;
+      if (st === 'interrupted') { if (!S.active) begin('audiosession'); S.hold = true; stopT(); }
+      else if (st === 'active') end('audiosession');
+    });
+  } catch (e) {}
+  // 2) A pause the user did not ask for (call banner, other app took audio focus)
+  audio.addEventListener('pause', () => {
+    if (S.active || userPaused || !cur || audio.ended || audio.readyState < 2 || (!audio.src && !hls)) return;
+    if (begin('pause')) schedule(3000);
+  });
+  audio.addEventListener('playing', () => { if (S.active) clear(); });
+  // 3) Visibility fallback: remember what was playing; never pause just because the app is backgrounded (radio keeps playing in the background)
+  const hidden = () => { if (cur && !userPaused && !audio.paused) S.hid = { s: cur.stationuuid, at: Date.now() }; };
+  const shown = () => { S.hid = null; if (S.active && !S.hold && !S.blockedUi) { resumeNow(false); schedule(4000); } };
+  document.addEventListener('visibilitychange', () => { document.visibilityState === 'hidden' ? hidden() : shown(); });
+  window.addEventListener('pagehide', hidden);
+  window.addEventListener('pageshow', shown);
+  window.addEventListener('focus', shown);
+  return { begin, end, blocked, clear, get active() { return S.active; }, get hold() { return S.hold; }, get state() { return { active: S.active, hold: S.hold, blockedUi: S.blockedUi, why: S.why, station: S.station, tries: S.tries }; } };
+})();
 $('#pPlay').onclick = () => {
   if (!cur) return;
   if (!$('#pRetry').hidden) return attempt();
