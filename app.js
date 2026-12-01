@@ -21,7 +21,7 @@ const T = {
     tv_pop: 'الأشهر', tv_favs_only: 'المفضلة فقط', tv_mag: 'المغرب العربي', tv_allarab: 'كل الدول العربية', tv_world: 'قنوات عالمية', tv_pick_country: 'اختر الدولة',
     tv_none: 'لا توجد قنوات مطابقة هنا.', tv_src: 'مصدر القنوات: قوائم iptv.org العامة المفتوحة. تُشغَّل روابط البث الأصلية مباشرة من ناشريها، ولا يُعاد بثها أو تخزينها على هذا الموقع. لا يضمن الموقع عمل كل قناة.',
     cat_general: 'عامة', cat_kids: 'أطفال', cat_culture: 'ثقافية', cat_education: 'تعليمية', cat_movies: 'أفلام', cat_documentary: 'وثائقية', cat_series: 'مسلسلات', cat_family: 'عائلية', cat_lifestyle: 'نمط حياة', cat_animation: 'رسوم متحركة', cat_comedy: 'كوميديا', cat_business: 'أعمال', cat_travel: 'سفر', cat_weather: 'طقس', cat_science: 'علوم', cat_shop: 'تسوق', cat_classic: 'كلاسيك', cat_outdoor: 'خارجية', cat_relax: 'استرخاء', cat_legislative: 'برلمانية', cat_cooking: 'طبخ', cat_auto: 'سيارات', cat_faith: 'دينية',
-    search_ph: 'ابحث عن إذاعة أو دولة أو لغة أو تصنيف…', hero_h: 'كل إذاعات العالم... في مكان واحد', hero_p: 'استمع إلى محطاتك المفضلة من مصر والسعودية والعالم، مباشرة عبر الإنترنت.',
+    search_ph: 'ابحث عن إذاعة أو دولة أو لغة أو تصنيف…', hero_h: 'استمع إلى الإذاعات العربية مباشرة – Yusuf Live', hero_p: 'استمع إلى محطاتك المفضلة من مصر والسعودية والعالم، مباشرة عبر الإنترنت.',
     footer_src: 'بيانات المحطات من Radio Browser (مجتمعية ومفتوحة). لا يضمن الموقع عمل كل بث.',
     app_h: 'حمّل تطبيق يوسف لايف', app_p: 'استمع إلى إذاعاتك المفضلة من شاشة هاتفك الرئيسية، بنقرة واحدة.', app_and: 'تحميل لأندرويد (APK)', app_and_n: 'الإصدار 2.1 · ملف APK · يتطلب أندرويد 5.0 فأعلى · تشغيل مستمر في الخلفية. لو عندك نسخة قديمة احذفها أولاً ثم ثبّت هذه. بعد التحميل افتح الملف واسمح بالتثبيت من هذا المصدر.', app_ios: 'على آيفون', app_ios1: 'افتح الموقع من متصفح Safari.', app_ios2: 'اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».', app_ios3: 'اضغط «إضافة» وستجد أيقونة يوسف لايف على شاشتك.',
     follow: 'تابع يوسف:', play: 'تشغيل', pause: 'إيقاف مؤقت', retry: 'إعادة المحاولة', station_page: 'صفحة الإذاعة', fav_add: 'أضف للمفضلة', fav_rm: 'احذف من المفضلة',
@@ -73,7 +73,7 @@ function applyLang() {
   document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = t(e.dataset.i18n));
   document.querySelectorAll('[data-i18n-ph]').forEach(e => e.placeholder = t(e.dataset.i18nPh));
   $('#langbtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
-  document.title = 'يوسف لايف';
+  document.title = lang === 'ar' ? 'Yusuf Live | استمع إلى الإذاعات العربية مباشرة' : 'Yusuf Live | Listen to Arabic Radio Live';
 }
 
 /* ---------- content filters: secure (HTTPS) streams only, no non-Islamic religious content ---------- */
