@@ -180,6 +180,22 @@ def parse_feed(c):
             'image': image, 'lang': lang, 'link': c.get('link') or txt(ch, 'link'), 'feed': c['feed'], 'charts': c['charts'], 'topics': sorted(topics),
             'latest': out[0]['ts'], 'n': len(out)}, out
 
+def audio_ok(r):
+    """Return (ok, status). Only definite failures (404/410/403/401) exclude a show; timeouts keep it."""
+    if not r or not r[1]: return False, 'no-episodes'
+    u = r[1][0]['u']
+    rq = urllib.request.Request(u, headers={'Range': 'bytes=0-1023', 'User-Agent': 'Mozilla/5.0'})
+    for i in range(2):
+        try:
+            with urllib.request.urlopen(rq, timeout=15) as x:
+                return (x.status in (200, 206)), x.status
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410, 403, 401): return False, e.code
+            if i: return True, e.code
+        except Exception:
+            if i: return True, 'unreachable-kept'
+    return True, 'unknown'
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     prev = {}
@@ -191,12 +207,18 @@ def main():
     todo = [c for c in cands.values() if c.get('feed') and str(c['feed']).startswith('http')]
     print('candidates', len(cands), 'with feed', len(todo))
     with ThreadPoolExecutor(10) as ex: res = list(ex.map(parse_feed, todo))
+    with ThreadPoolExecutor(16) as ex: chk = list(ex.map(audio_ok, res))
+    excluded = []
+    for r, (ok, st) in zip(res, chk):
+        if r and not ok: excluded.append({'id': r[0]['id'], 'title': r[0]['title'], 'status': st})
+    res = [r if (r is None or ok) else None for r, (ok, st) in zip(res, chk)]
+    print('excluded (audio unreachable):', len(excluded))
     shows, eps = [], {}
     now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     for r in res:
         if r: r[0]['seen'] = now; shows.append(r[0]); eps[r[0]['id']] = r[1]
     # carry over shows whose source failed this run (keep last good data for up to 14 days)
-    have = {s_['id'] for s_ in shows}
+    have = {s_['id'] for s_ in shows} | {e['id'] for e in excluded}
     cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%SZ')
     for ps in prev.get('shows', []):
         if ps['id'] in have: continue
@@ -213,6 +235,7 @@ def main():
         if f.startswith('ep-') and f[3:-5] not in eps: os.remove(os.path.join(OUT, f))
     for sid, e in eps.items():
         json.dump(e, open(os.path.join(OUT, f'ep-{sid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'updated': now, 'items': excluded}, open(os.path.join(OUT, 'excluded.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump({'updated': now, 'shows': shows}, open(os.path.join(OUT, 'shows.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     latest = sorted(({'s': sid, 'i': i, **{k: e[k] for k in ('t', 'ts', 'dur')}} for sid, es in eps.items() for i, e in enumerate(es[:3])), key=lambda x: -x['ts'])[:80]
     json.dump({'updated': now, 'items': latest}, open(os.path.join(OUT, 'latest.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
