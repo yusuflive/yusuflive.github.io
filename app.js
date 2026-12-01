@@ -887,7 +887,7 @@ route();
     if (d && val.dl != null) { const s = (L() === 'ar' ? 'التحميلات: ' : 'Downloads: ') + fmt(BASE.dl + val.dl); if (d.textContent !== s) d.textContent = s; d.hidden = false; }
   }
   function load(key, path) {
-    fetch(GC + path + '.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { val[key] = num(j); paint(); } }).catch(() => {});
+    fetch(GC + path + '.json').then(r => r.ok ? r.json() : { count: '0' }).then(j => { val[key] = num(j); paint(); }).catch(() => {});
   }
   load('vis', 'TOTAL');
   load('dl', 'download-apk');
