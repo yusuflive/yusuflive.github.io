@@ -883,8 +883,8 @@ route();
   const fmt = n => n.toLocaleString(L() === 'ar' ? 'ar-EG' : 'en-US');
   function paint() {
     const v = document.getElementById('visStat'), d = document.getElementById('dlStat');
-    if (v && val.vis != null) { v.hidden = false; v.textContent = (L() === 'ar' ? 'الزوار: ' : 'Visitors: ') + fmt(BASE.vis + val.vis); }
-    if (d && val.dl != null) { d.hidden = false; d.textContent = (L() === 'ar' ? 'التحميلات: ' : 'Downloads: ') + fmt(BASE.dl + val.dl); }
+    if (v && val.vis != null) { const s = (L() === 'ar' ? 'الزوار: ' : 'Visitors: ') + fmt(BASE.vis + val.vis); if (v.textContent !== s) v.textContent = s; v.hidden = false; }
+    if (d && val.dl != null) { const s = (L() === 'ar' ? 'التحميلات: ' : 'Downloads: ') + fmt(BASE.dl + val.dl); if (d.textContent !== s) d.textContent = s; d.hidden = false; }
   }
   function load(key, path) {
     fetch(GC + path + '.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { val[key] = num(j); paint(); } }).catch(() => {});
