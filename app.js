@@ -141,28 +141,57 @@ const playBtn = (s, id) => `<button class="btn" data-play="${esc(id)}">▶ ${t('
 /* Server-side search cannot filter by https or religion, so scan raw pages in order, keep only allowed stations, and serve offset/limit over the kept list. */
 const ssCache = new Map();
 /* Official / state stations always sort first; the Quran Karim radio is pinned at the very top. */
-const QURAN_AR = /^\s*إذاعة\s+القرآن\s+الكريم/;
-const QURAN_OFFICIAL = /^\s*(إذاعة\s+)?القرآن\s+الكريم|^\s*radio\s+quran\b|holy\s+quran\s+radio|^\s*quran\s+(kareem|karim)\s+radio|^\s*quran\s+radio\b/i;
-const OFFICIAL_RE = /\bSBA\b|saudia\s+radio|aloula|\bertu\b|ماسبيرو|egyptian\s+radio|radio\s+misr|صوت\s+العرب|البرنامج\s+العام|الشرق\s+الأوسط|^\s*إذاعة\s+(القاهرة|الرياض|جدة|دبي|أبوظبي|الكويت|سلطنة عمان|قطر|البحرين|الأردن|فلسطين|سوريا|العراق|الجزائر|تونس|ليبيا|المغرب|السودان|اليمن|لبنان)\b/i;
+/* ---------- verified official registry ----------
+ A station is "official" ONLY if its homepage (or stream host) belongs to the national broadcaster's own domain.
+ Names are never used to decide official status. Sources checked 2026-12-01:
+ SA: sba.sa/en/our-radio-channels, aloula.sba.sa/en/live/quranradio | BH: mia.gov.bh | JO: jrtv.gov.jo | DZ: radioalgerie.dz
+ LB: radioliban.gov.lb | AE: admn.ae | EG (ERTU): maspero.eg/stream/7, misrquran.gov.eg (their streams are not in Radio Browser) */
+const OFFICIAL_DOMAINS = /(^|\.)(sba\.sa|aloula\.sa|mia\.gov\.bh|jrtv\.gov\.jo|radioalgerie\.dz|radioliban\.gov\.lb|admn\.ae|maspero\.eg|misrquran\.gov\.eg|ertu\.org)$/i;
+const OFFICIAL_STREAM_HOSTS = /^jrtv-live\.ercdn\.net$/i;
+const OFFICIAL_UUIDS = ['807f5b26-6035-4803-812e-3199fc97b7e9', '7fcb9e0d-803e-4c4a-8c50-a7679084546d', '255e6ef4-a862-4aaa-82e3-16a8ee1da265', '7e3de353-191f-4604-be62-bd9e890345b2', 'da6b5bfa-64c3-47bf-89df-4a7e18082302', '7f20b1bf-091a-4f2e-a1fc-4a1f87227ee3', '48976256-27d8-4364-81fe-68757078dce2', '24718db6-7ced-4a28-a7de-e0c09eeb0095', '7bcabdad-dc4e-4a92-a935-30289f8ce368', '0b300680-fb8d-4a73-a05b-76f669cd8881', '3e1a2014-d426-4f74-b237-8c109054911e', '96498d97-63cc-472d-b1b2-16af81082d8b', '74bf8976-5e4b-4f55-8483-f94161c48fca', '06e1ce15-a839-4bd6-9d77-6c4c32eb75cc', 'eec68cdb-9fde-4a44-81d1-4e752f05fdf5', '22f064ab-be27-4e6e-8f34-8d6509c97007', '3a2be197-6831-4db2-9e4e-0208b714e738', '29e75334-77df-4a21-bce3-258197bfbb18', 'f07420b2-244c-45fd-aa5a-321f4dbf8df6', '05fb8b90-3826-4719-b309-0ea5112a4921', 'ed186ea7-ac3e-47f5-bf33-99fbb15ffc86'];
+const host_ = u => { try { return new URL(u).hostname; } catch { return ''; } };
+const ARAB_CC = () => ['EG', 'SA', ...ARAB.map(c => c[0])];
+function isVerifiedOfficial(s) {
+  if (!s) return false;
+  return OFFICIAL_DOMAINS.test(host_(s.homepage)) || OFFICIAL_STREAM_HOSTS.test(host_(s.url_resolved || s.url));
+}
+const isQuranStation = s => /(^|,)\s*(quran|holy quran|quran radio)\s*(,|$)/i.test(s.tags || '') || /القرآن|القران|quran|coran|koran/i.test(s.name || '');
+const REGIONAL_RE = /riyadh|jeddah|khuzama|الرياض|جدة|خزامى/i;
+function stationTier(s) {
+  const cc = (s.countrycode || '').toUpperCase(), v = isVerifiedOfficial(s), q = isQuranStation(s), arab = ARAB_CC().includes(cc);
+  if (v && q && (cc === 'EG' || cc === 'SA')) return 1;
+  if (v && (cc === 'EG' || cc === 'SA')) return REGIONAL_RE.test(s.name || '') ? 3 : 2;
+  if (v) return 4;
+  if (arab && q) return 5;
+  if (arab) return 6;
+  return 7;
+}
+/* sort key: verified tiers first. Only the user's own request keeps two Egyptian Quran stations at the very top of the Egypt list */
 function officialRank(s) {
   const n = (s && s.name) || '';
-  if (/^\s*radio\s+quran\s*$/i.test(n) && /^EG$/i.test(s.countrycode || '')) return -2;
-  if (QURAN_AR.test(n) && QURAN_OFFICIAL.test(n)) return -1;
-  if (QURAN_OFFICIAL.test(n)) return 0;
-  if (OFFICIAL_RE.test(n) || OFFICIAL_RE.test((s && s.homepage) || '')) return 1;
-  return 5;
+  if (/^EG$/i.test(s.countrycode || '') && stationTier(s) > 4) {
+    if (/^\s*radio\s+quran\s*$/i.test(n)) return -2;
+    if (/^\s*إذاعة\s+القرآن\s+الكريم\s*$/.test(n)) return -1;
+  }
+  return stationTier(s);
 }
-const PIN_TERMS = { EG: ['القرآن الكريم', 'Radio Quran'], SA: ['القرآن الكريم', 'SBA', 'Saudia Radio'] };
+function badgesHTML(s) {
+  const tier = stationTier(s), cc = (s.countrycode || '').toUpperCase();
+  if (tier <= 4) return (s.lastcheckok === 0 ? `<span class="bdg bad">${lang === 'ar' ? 'غير متاحة حاليًا' : 'Currently unavailable'}</span>` : '') + `<span class="bdg off">${lang === 'ar' ? 'إذاعة رسمية' : 'Official radio'}</span>` + (isQuranStation(s) ? `<span class="bdg qr">${lang === 'ar' ? 'إذاعة القرآن الكريم' : 'Quran radio'}</span>` : '');
+  if (false) return '';
+  return ARAB_CC().includes(cc) ? `<span class="bdg unv">${lang === 'ar' ? 'الحالة الرسمية غير مؤكدة' : 'Official status not verified'}</span>` : '';
+}
 async function seedPins(st, rest, o) {
   const cc = rest.countrycode;
   if (!cc || rest.name || (rest.tag && !/^(quran|religious)$/.test(rest.tag))) return;
-  const terms = PIN_TERMS[cc] || (typeof ARAB !== 'undefined' && ARAB.some(c => c[0] === cc) ? ['القرآن الكريم'] : []);
-  if (!terms.length) return;
-  const res = await Promise.all(terms.map(name => api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, countrycode: cc, name, limit: 40 }, o).catch(() => [])));
+  const add = x => { if (!st.seen.has(x.stationuuid) && okStation(x)) { st.seen.add(x.stationuuid); st.items.push(x); } };
+  const reqs = [];
+  const ids = OFFICIAL_UUIDS;
+  reqs.push(api('/json/stations/byuuid', { uuids: ids.join(',') }, o).then(l => l.filter(x => (x.countrycode || '').toUpperCase() === cc && isVerifiedOfficial(x) && (!rest.tag || isQuranStation(x)))).catch(() => []));
+  if (cc === 'EG') ['Radio Quran', 'القرآن الكريم'].forEach(name => reqs.push(api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, countrycode: 'EG', name, limit: 40 }, o).then(l => l.filter(x => officialRank(x) < 0)).catch(() => [])));
   const seen = new Set();
-  res.flat().filter(x => !seen.has(x.stationuuid) && seen.add(x.stationuuid) && okStation(x) && officialRank(x) <= 1)
-    .sort((a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes)
-    .forEach(x => { if (!st.seen.has(x.stationuuid)) { st.seen.add(x.stationuuid); st.items.push(x); } });
+  (await Promise.all(reqs)).flat().filter(x => !seen.has(x.stationuuid) && seen.add(x.stationuuid))
+    .sort((a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes).forEach(add);
 }
 function stationsSearch(p, o) {
   const { limit = 24, offset = 0, ...rest } = p;
@@ -258,6 +287,7 @@ function cardHTML(s) {
     <div class="c-top">${logoHTML(s)}<div style="min-width:0"><a class="c-name" href="#/station/${esc(s.stationuuid)}">${esc((s.name || '').trim() || '—')}</a>
     <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(s.countrycode, s.country))}</span>${s.language ? `<span class="tag">${esc(s.language)}</span>` : ''}</div></div></div>
     <div class="meta">${tags}${statusTag(s)}</div>
+    <div class="meta">${badgesHTML(s)}</div>
     <div class="c-act">${playBtn(s, s.stationuuid)}<button class="ib" data-fav="${esc(s.stationuuid)}" aria-label="favorite">♡</button></div></article>`;
 }
 const skeleton = n => `<div class="grid">${'<div class="skel"></div>'.repeat(n)}</div>`;
@@ -351,9 +381,41 @@ async function pageCountry(cc) {
   pagedList($('#list'), { countrycode: cc, ...(tag ? { tag, tagExact: true } : {}), ...(city ? { name: city } : {}) });
 }
 
+
+const OFFICIAL_LINKS = {
+  qr: [['القرآن الكريم من القاهرة', 'Quran Kareem from Cairo', 'https://www.maspero.eg/stream/7'], ['القرآن الكريم من الرياض', 'Quran Kareem from Riyadh', 'https://aloula.sba.sa/en/live/quranradio']],
+  eg: [['البرنامج العام', 'General Programme', 'https://www.maspero.eg/stream/10'], ['الشرق الأوسط', 'Middle East Radio', 'https://www.maspero.eg/stream/16'], ['صوت العرب', 'Voice of the Arabs', 'https://www.maspero.eg/stream/9'], ['راديو مصر', 'Radio Masr', 'https://www.maspero.eg/stream/8']],
+  sa: [['البرنامج العام', 'General Programme', 'https://www.sba.sa/en/our-radio-channels'], ['نداء الإسلام', 'Nida Al-Islam', 'https://www.sba.sa/en/our-radio-channels']]
+};
+const linkCards = arr => arr.map(x => `<article class="card"><div class="c-top"><div style="min-width:0"><span class="c-name">${esc(lang === 'ar' ? x[0] : x[1])}</span></div></div><div class="meta"><span class="bdg off">${lang === 'ar' ? 'إذاعة رسمية' : 'Official radio'}</span><span class="bdg bad">${lang === 'ar' ? 'غير متاحة هنا' : 'Not available here'}</span></div><div class="c-act"><a class="btn" href="${x[2]}" target="_blank" rel="noopener">${lang === 'ar' ? 'افتح من الموقع الرسمي' : 'Open on official site'}</a></div></article>`).join('');
+async function renderArabDirectory(host) {
+  const secs = [
+    ['إذاعة القرآن الكريم – مصر والسعودية', 'Quran Radio – Egypt & Saudi Arabia', 1], ['الإذاعات الرسمية المصرية', 'Official Egyptian radio', 2], ['الإذاعات الرسمية السعودية', 'Official Saudi radio', 3],
+    ['الإذاعات الرسمية العربية', 'Official Arab radio', 4], ['إذاعات القرآن الكريم من الدول العربية', 'Quran radio from Arab countries', 5], ['الإذاعات العربية الخاصة', 'Private Arab radio', 6], ['الإذاعات العالمية', 'World radio', 7]];
+  host.innerHTML = secs.map(s => `<section class="sec" id="dsec${s[2]}"><div class="sec-h"><h2>${s[2]}. ${lang === 'ar' ? s[0] : s[1]}</h2></div><div class="grid">${'<div class="skel"></div>'.repeat(2)}</div></section>`).join('');
+  const put = (i, list, extra = '') => { const g = $('#dsec' + i + ' .grid'); keep(list); g.innerHTML = extra + list.map(cardHTML).join('') || `<div class="msg">${t('none')}</div>`; syncFavUI(); };
+  let ver = [];
+  try { ver = (await api('/json/stations/byuuid', { uuids: OFFICIAL_UUIDS.join(',') })).filter(x => isVerifiedOfficial(x) && okStation(x)); } catch {}
+  const bt = (a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes;
+  const tier = n => ver.filter(x => stationTier(x) === n).sort(bt);
+  const q1 = [...tier(1)];
+  try { const eg = await stationsSearch({ countrycode: 'EG', tag: 'quran', tagExact: true, limit: 4 }); q1.push(...eg.filter(x => stationTier(x) > 4)); } catch {}
+  put(1, q1, linkCards(OFFICIAL_LINKS.qr));
+  put(2, tier(2).filter(x => (x.countrycode || '') === 'EG'), linkCards(OFFICIAL_LINKS.eg));
+  put(3, [...tier(2), ...tier(3)].filter(x => (x.countrycode || '') === 'SA').sort(bt), linkCards(OFFICIAL_LINKS.sa));
+  put(4, tier(4));
+  try {
+    const rows = (await api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, tag: 'quran', tagExact: true, limit: 300 })).filter(x => ARAB.some(c => c[0] === (x.countrycode || '').toUpperCase()) && okStation(x) && stationTier(x) === 5);
+    put(5, rows.slice(0, 12));
+  } catch { $('#dsec5 .grid').innerHTML = errBox(); }
+  $('#dsec6 .grid').outerHTML = '<div id="cc">' + skeleton(2) + '</div>';
+  $('#dsec7 .grid').outerHTML = `<div class="chips"><a class="chip" href="#/world">${lang === 'ar' ? 'تصفّح الإذاعات العالمية' : 'Browse world radio'}</a></div>`;
+}
+
 async function pageGroup(kind) {
   const list = kind === 'arab' ? ARAB : WORLD;
-  app.innerHTML = pageHead(t(kind === 'arab' ? 'arab_h' : 'world_h'), '') + (kind === 'arab' ? `<div class="chips"><a class="chip on" href="#/gulf">${lang === 'ar' ? 'إذاعات الخليج العربي' : 'Gulf Arab Radio'}</a><a class="chip" href="#/country/EG">${countryName('EG')}</a><a class="chip" href="#/country/SA">${countryName('SA')}</a></div>` : '') + `<div id="cc">${skeleton(6)}</div>`;
+  app.innerHTML = pageHead(t(kind === 'arab' ? 'arab_h' : 'world_h'), '') + (kind === 'arab' ? `<div class="chips"><a class="chip on" href="#/gulf">${lang === 'ar' ? 'إذاعات الخليج العربي' : 'Gulf Arab Radio'}</a><a class="chip" href="#/country/EG">${countryName('EG')}</a><a class="chip" href="#/country/SA">${countryName('SA')}</a></div>` : '') + (kind === 'arab' ? '<div id="dir"></div>' : `<div id="cc">${skeleton(6)}</div>`);
+  if (kind === 'arab') { try { await renderArabDirectory($('#dir')); } catch (e) {} }
   try {
     const counts = await countryCounts();
     const avail = list.filter(c => counts[c[0]] > 0);
