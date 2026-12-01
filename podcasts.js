@@ -27,9 +27,17 @@
   const cover = (src, name) => `<div class="cv"><span aria-hidden="true">${esc((name || '?').trim().charAt(0))}</span>${src ? `<img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="${esc(src)}" onerror="this.remove()">` : ''}</div>`;
 
   async function jf(url) {
-    const r = await fetch(url, { cache: 'default' });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r.json();
+    let last;
+    for (let i = 0; i < 3; i++) {
+      try {
+        const r = await fetch(url, { cache: i ? 'reload' : 'default' });
+        if (r.ok) return await r.json();
+        last = new Error('HTTP ' + r.status);
+        if (r.status < 500 && r.status !== 429) break;
+      } catch (e) { last = e; }
+      await new Promise(z => setTimeout(z, 700 * (i + 1)));
+    }
+    throw last;
   }
   async function loadShows() {
     if (shows) return true;
