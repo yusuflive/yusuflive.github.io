@@ -106,6 +106,7 @@
   }
   function play(show, ep, list, i) {
     ensureBar(); pauseOthers();
+    try { const rp = document.getElementById('player'); if (rp) rp.hidden = true; } catch (e) {}
     if (cur) savePos();
     cur = { show, ep }; queue = list || [{ show, ep }]; qi = i == null ? 0 : i;
     document.body.classList.add('pod-on'); bar.hidden = false; bar.classList.remove('mini');
@@ -335,5 +336,5 @@
     if (seg[1] === 'show' && seg[2]) return showPage(decodeURIComponent(seg[2]));
     return home(getQ());
   }
-  window.YLPod = { render, pause() { if (cur && !au.paused) au.pause(); } };
+  window.YLPod = { render, pause() { if (cur && !au.paused) au.pause(); }, close() { if (cur) closeBar(); } };
 })();
