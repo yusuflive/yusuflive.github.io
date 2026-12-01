@@ -784,12 +784,15 @@ async function tvLoad(codes) {
   // secure streams only: drop plain-HTTP URLs, then drop channels left with none, and blocked (non-Islamic religious etc.) channels
   return [...m.values()].map(c => ({ ...c, urls: c.urls.filter(isHttps) })).filter(c => c.urls.length && !tvBlocked(c)).sort(tvSortFn(lang));
 }
-let tvChans = [], tvCat = '', tvQ = '', tvFavOnly = false, tvShown = 24;
+let tvChans = [], tvCat = '', tvQ = '', tvFavOnly = false, tvShown = 40;
+const tvNorm = s => String(s || '').toLowerCase().replace(/[\u064B-\u065F\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+const TV_CAT_ORD = ['news', 'general', 'sports', 'religious', 'faith', 'movies', 'series', 'entertainment', 'kids', 'family', 'documentary', 'culture', 'education', 'music', 'lifestyle', 'animation'];
+const tvCatOrd = (a, b) => { const i = TV_CAT_ORD.indexOf(a), j = TV_CAT_ORD.indexOf(b); return (i < 0 ? 99 : i) - (j < 0 ? 99 : j) || a.localeCompare(b); };
 function tvFiltered() {
   let l = tvChans.filter(c => !tvBlocked(c));
   if (tvFavOnly) l = l.filter(c => isTvFav(c.id));
   if (tvCat) l = l.filter(c => c.cats.includes(tvCat));
-  if (tvQ) { const v = tvQ.toLowerCase(); l = l.filter(c => c.name.toLowerCase().includes(v)); }
+  if (tvQ) { const v = tvNorm(tvQ); l = l.filter(c => tvNorm(c.name).includes(v)); }
   return l;
 }
 function tvCardHTML(c) {
@@ -797,30 +800,36 @@ function tvCardHTML(c) {
   const logo = c.logo && /^https?:/.test(c.logo) ? c.logo : '';
   const ch = esc((c.name || '?').trim().charAt(0).toUpperCase());
   const fav = isTvFav(c.id);
-  const regionNote = c.urls.every(u => /edgenextcdn\.net/.test(u)) ? `<span class="tag">${lang === 'ar' ? 'قد يتعذر حسب المنطقة أو الشبكة' : 'Region/network restrictions may apply'}</span>` : '';
-  return `<article class="card" data-tvcard="${esc(c.id)}">
-    <div class="c-top"><div class="logo-s">${logo ? `<img loading="lazy" src="${esc(logo)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span>${ch}</span></div>
-    <div style="min-width:0"><span class="c-name">${esc(c.name)}</span>
-    <div class="meta" style="margin-top:4px"><span class="tag">${esc(countryName(c.country, c.country))}</span>${regionNote}${c.cats.slice(0, 2).map(x => `<span class="tag">${esc(tvCatLabel(x))}</span>`).join('')}</div></div></div>
-    <div class="c-act"><button class="btn" data-tvplay="${esc(c.id)}">▶ ${t('tv_watch')}</button><button class="ib${fav ? ' on' : ''}" data-tvfav="${esc(c.id)}" aria-label="favorite">${fav ? '♥' : '♡'}</button></div></article>`;
+  const now = !!(tvCur && tvCur.id === c.id);
+  const regionNote = c.urls.every(u => /edgenextcdn\.net/.test(u)) ? `<em>${lang === 'ar' ? 'قد يتعذر حسب المنطقة' : 'May be region-limited'}</em>` : '';
+  const sub = [countryName(c.country, c.country), ...c.cats.slice(0, 2).map(tvCatLabel)].filter(Boolean).map(esc).join(' · ');
+  return `<article class="tvr${now ? ' now' : ''}" data-tvcard="${esc(c.id)}" data-tvplay="${esc(c.id)}" role="button" tabindex="0" aria-label="${esc(c.name)}">
+    <div class="tvr-logo">${logo ? `<img loading="lazy" src="${esc(logo)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span>${ch}</span></div>
+    <div class="tvr-info"><b>${esc(c.name)}</b><small>${sub}${regionNote}</small></div>
+    <button class="tvr-fav${fav ? ' on' : ''}" data-tvfav="${esc(c.id)}" aria-label="favorite">${fav ? '♥' : '♡'}</button></article>`;
 }
 function renderTvGrid() {
   const host = $('#tvList'); if (!host) return;
   const l = tvFiltered();
   const slice = l.slice(0, tvShown);
-  host.innerHTML = (l.length ? '<div class="grid">' + slice.map(tvCardHTML).join('') + '</div>' : `<div class="msg">${t('tv_none')}</div>`)
+  const sc = host.closest('.tvx-panel'), y = sc ? sc.scrollTop : 0;
+  const cnt = $('#tvCount'); if (cnt) cnt.textContent = l.length ? String(l.length) : '';
+  const empty = (tvFavOnly && !tvQ && !tvCat) ? (lang === 'ar' ? 'لا توجد قنوات مفضلة بعد. اضغط ♡ بجانب أي قناة لإضافتها.' : 'No favorite channels yet. Tap ♡ next to a channel to add it.') : t('tv_none');
+  host.innerHTML = (l.length ? '<div class="tvlist">' + slice.map(tvCardHTML).join('') + '</div>' : `<div class="msg">${empty}</div>`)
     + (l.length > tvShown ? `<div class="more"><button class="btn ghost" id="tvMore">${t('load_more')}</button></div>` : '');
-  const mb = $('#tvMore'); if (mb) mb.onclick = () => { tvShown += 24; renderTvGrid(); };
+  const mb = $('#tvMore'); if (mb) mb.onclick = () => { tvShown += 40; renderTvGrid(); };
+  if (sc && y) sc.scrollTop = y;
 }
 /* TV player (separate from the radio's sticky audio player) */
 let tvCur = null, tvHls = null, tvTry = 0, tvUrls = [], tvStall = null, tvUserPaused = false;
-function tvSetStatus(txt, cls) { const e = $('#tvStatus'); if (e) { e.textContent = txt; e.className = 'p-status ' + (cls || ''); } }
+function tvSetStatus(txt, cls) { const e = $('#tvStatus'); if (e) { e.textContent = txt; e.className = 'p-status ' + (cls || ''); } const sc = $('#tvScreen'); if (sc) sc.dataset.st = cls === 'ok' ? 'live' : cls === 'err' ? 'err' : cls === 'load' ? 'load' : 'idle'; }
 function tvCleanup() { clearTimeout(tvStall); if (tvHls) { tvHls.destroy(); tvHls = null; } }
 function tvStop() {
   tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); }
   tvCur = null; try { if (window.YLAndroid) YLAndroid.state(2, ''); } catch {}
   const idle = $('#tvIdle'), bar = $('#tvBar'), ld = $('#tvLoad');
   if (idle) idle.hidden = false; if (bar) bar.hidden = true; if (ld) ld.hidden = true;
+  { const er = $('#tvErr'); if (er) er.hidden = true; const sc = $('#tvScreen'); if (sc) sc.dataset.st = 'idle'; document.querySelectorAll('.tvr.now').forEach(x => x.classList.remove('now')); }
 }
 function tvPlay(c) {
   tvCur = c; tvReg.set(c.id, c); tvTry = 0; tvUserPaused = false;
@@ -832,7 +841,8 @@ function tvPlay(c) {
   if (c.logo && /^https?:/.test(c.logo)) { lg.referrerPolicy = 'no-referrer'; lg.onerror = () => { lg.style.visibility = 'hidden'; }; lg.src = c.logo; lg.style.visibility = 'visible'; }
   $('#tvPlay').textContent = '⏳';
   setMediaSession(c, 'tv');
-  scrollTo({ top: 0, behavior: 'smooth' });
+  document.querySelectorAll('[data-tvcard]').forEach(x => x.classList.toggle('now', x.dataset.tvcard === c.id));
+  { const r = $('#tvScreen').getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) scrollTo({ top: 0, behavior: 'smooth' }); }
   tvAttempt();
 }
 function tvAttempt() {
@@ -843,6 +853,7 @@ function tvAttempt() {
     if (tvTry < tvUrls.length - 1) { tvTry++; return tvAttempt(); }
     return tvFail('fail_mixed');
   }
+  { const er = $('#tvErr'); if (er) er.hidden = true; }
   $('#tvLoad').hidden = false; tvSetStatus(tvTry ? t('fallback') : t('connecting'), 'load');
   const isHls = /\.m3u8(\?|$)/i.test(u);
   v.removeAttribute('src');
@@ -869,14 +880,20 @@ function tvAttempt() {
   if (!isHls) doPlay();
 }
 function tvNext() { tvCleanup(); if (tvTry < tvUrls.length - 1) { tvTry++; tvAttempt(); } else tvFail(); }
-function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; const pb = $('#tvPlay'); if (pb) pb.textContent = '▶'; }
+function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; const pb = $('#tvPlay'); if (pb) pb.textContent = '▶'; tvShowErr(); }
+function tvShowErr() {
+  const e = $('#tvErr'); if (!e) return; const off = navigator.onLine === false, ar = lang === 'ar';
+  $('#tvErrT').textContent = off ? (ar ? 'لا يوجد اتصال بالإنترنت' : 'No internet connection') : (ar ? 'هذه القناة غير متاحة الآن' : 'This channel is unavailable right now');
+  $('#tvErrS').textContent = off ? (ar ? 'تأكد من الشبكة ثم أعد المحاولة.' : 'Check your connection and try again.') : (ar ? 'جرّب إعادة المحاولة أو اختر قناة أخرى.' : 'Try again or pick another channel.');
+  e.hidden = false;
+}
 function bindTv() {
-  const v = $('#tvVideo'); if (!v) return;
-  v.addEventListener('playing', () => { msState('playing'); ylNotify(true, tvCur && tvCur.name); clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
-  v.addEventListener('pause', () => { if (!tvCur) return; msState('paused'); if (tvUserPaused) ylNotify(false, tvCur.name); });
-  v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
-  v.addEventListener('timeupdate', () => { if (!v.paused && v.readyState >= 3) $('#tvLoad').hidden = true; });
-  v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
+  const v = $('#tvVideo'); if (!v) return; const fresh = !v.__tvb; v.__tvb = 1;
+  if (fresh) v.addEventListener('playing', () => { msState('playing'); ylNotify(true, tvCur && tvCur.name); clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
+  if (fresh) v.addEventListener('pause', () => { if (!tvCur) return; msState('paused'); if (tvUserPaused) ylNotify(false, tvCur.name); });
+  if (fresh) v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
+  if (fresh) v.addEventListener('timeupdate', () => { if (!v.paused && v.readyState >= 3) $('#tvLoad').hidden = true; });
+  if (fresh) v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
   $('#tvPlay').onclick = () => {
     if (!tvCur) return;
     const rt = $('#tvRetry'); if (rt && !rt.hidden) return tvAttempt();
@@ -884,27 +901,48 @@ function bindTv() {
     else { tvUserPaused = true; v.pause(); $('#tvPlay').textContent = '▶'; tvSetStatus(t('stopped'), ''); }
   };
   $('#tvRetry').onclick = () => { tvTry = 0; tvAttempt(); };
+  { const er = $('#tvErrRetry'); if (er) er.onclick = () => { tvTry = 0; tvAttempt(); }; }
   $('#tvStop').onclick = () => tvStop();
   const vol2 = $('#tvVol'); vol2.value = LS.get('vol', 0.8); v.volume = +vol2.value;
   vol2.oninput = () => { v.volume = +vol2.value; v.muted = false; $('#tvMute').textContent = v.volume === 0 ? '🔇' : '🔊'; };
   $('#tvMute').onclick = () => { v.muted = !v.muted; $('#tvMute').textContent = v.muted ? '🔇' : '🔊'; };
   $('#tvFull').onclick = () => { const sc = $('#tvScreen'); if (document.fullscreenElement) document.exitFullscreen(); else if (sc.requestFullscreen) sc.requestFullscreen(); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); };
-  const si = $('#tvSearch'); if (si) si.addEventListener('input', debounce(() => { tvQ = si.value.trim(); tvShown = 24; renderTvGrid(); }, 250));
-  const fb = $('#tvFavBtn'); if (fb) fb.onclick = () => { tvFavOnly = !tvFavOnly; fb.classList.toggle('on', tvFavOnly); tvShown = 24; renderTvGrid(); };
+  const si = $('#tvSearch'); if (si) { const clr = $('#tvClr'); const go = debounce(() => { tvQ = si.value.trim(); tvShown = 40; renderTvGrid(); }, 120); si.addEventListener('input', () => { if (clr) clr.hidden = !si.value; go(); }); if (clr) clr.onclick = () => { si.value = ''; clr.hidden = true; tvQ = ''; tvShown = 40; renderTvGrid(); si.focus(); }; }
+  const lh = $('#tvList'); if (lh) lh.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-tvplay]')) { e.preventDefault(); e.target.click(); } });
+  const fb = $('#tvFavBtn'); if (fb) fb.onclick = () => { tvFavOnly = !tvFavOnly; fb.classList.toggle('on', tvFavOnly); fb.textContent = (tvFavOnly ? '♥ ' : '♡ ') + t('tv_favs_only'); tvShown = 40; renderTvGrid(); };
+}
+function tvChrome() {
+  const L = lang === 'ar';
+  if (!document.getElementById('tvBN')) {
+    const n = document.createElement('nav'); n.id = 'tvBN'; n.className = 'tvbn'; n.setAttribute('aria-label', 'main');
+    const it = [['#/home', '🏠', L ? 'الرئيسية' : 'Home'], ['#/tv', '📺', L ? 'التلفزيون' : 'TV'], ['#/arab', '📻', L ? 'الراديو' : 'Radio'], ['#/podcasts', '🎙', L ? 'بودكاست' : 'Podcasts'], ['#/favorites', '♥', L ? 'المفضلة' : 'Favorites']];
+    n.innerHTML = it.map(x => `<a href="${x[0]}"${x[0] === '#/tv' ? ' class="on"' : ''}><i>${x[1]}</i><span>${x[2]}</span></a>`).join('');
+    document.body.appendChild(n);
+  }
+  if (!document.getElementById('tvRailBtn')) {
+    const hi = document.querySelector('.hdr-in');
+    if (hi) { const b = document.createElement('button'); b.id = 'tvRailBtn'; b.type = 'button'; b.className = 'railbtn'; b.setAttribute('aria-label', L ? 'طي أو فتح القائمة' : 'Collapse or expand menu'); b.textContent = '⇆'; b.onclick = () => { const m = document.body.classList.toggle('tv-rail-min'); LS.set('tvrail', m ? 1 : 0); }; hi.appendChild(b); }
+  }
+  const pref = LS.get('tvrail', null); document.body.classList.toggle('tv-rail-min', pref === null ? innerWidth < 1280 : !!pref);
 }
 async function pageTv() {
   const params = new URLSearchParams(location.hash.split('?')[1] || '');
   const cc = (params.get('c') || 'POP').toUpperCase();
-  tvCat = ''; tvQ = ''; tvFavOnly = false; tvShown = 24; tvChans = [];
+  const keep = (window.__wasTv && tvCur && $('#tvScreen')) ? $('.tv-player') : null; if (keep) keep.remove(); // same page, other tab: keep the video playing
+  tvCat = ''; tvQ = ''; tvFavOnly = false; tvShown = 40; tvChans = [];
   const chips = ['EG', 'SA', 'AE', 'KW', 'QA', 'BH', 'OM', 'JO', 'PS', 'LB', 'SY', 'IQ'];
-  app.innerHTML = pageHead(t('tv_h'), t('tv_sub'))
-    + `<section class="tv-player"><div class="tv-screen" id="tvScreen"><video id="tvVideo" playsinline webkit-playsinline preload="none"></video><div class="tv-idle" id="tvIdle">📺<span>${t('tv_pick')}</span></div><div class="tv-loading" id="tvLoad" hidden><span class="spin"></span><span>${t('connecting')}</span></div></div>
-    <div class="tv-bar" id="tvBar" hidden><img id="tvLogo" alt="" width="36" height="36"><div class="tv-meta"><b id="tvName"></b><span id="tvStatus" class="p-status" role="status"></span></div>
+  document.body.classList.add('tv-page'); tvChrome();
+  const ar = lang === 'ar';
+  app.innerHTML = `<div class="tvx"><div class="tvx-head"><div class="tvx-top"><h1 class="tvx-title">${ar ? 'التلفزيون المباشر' : 'Live TV'}</h1><div class="tvx-search"><input class="field" id="tvSearch" type="search" placeholder="${t('tv_search_ph')}" aria-label="search" autocomplete="off"><button class="tvx-clr" id="tvClr" type="button" aria-label="clear" hidden>✕</button></div><button class="chip tvx-fav" id="tvFavBtn" type="button">♡ ${t('tv_favs_only')}</button></div>`
+    + `<div class="chips tvx-tabs" id="tvCC"><a class="chip${cc === 'POP' ? ' on' : ''}" href="#/tv?c=POP">★ ${t('tv_pop')}</a>${chips.map(c => `<a class="chip${cc === c ? ' on' : ''}" href="#/tv?c=${c}">${esc(countryName(c, c))}</a>`).join('')}<a class="chip${cc === 'MAG' ? ' on' : ''}" href="#/tv?c=MAG">${t('tv_mag')}</a><a class="chip${cc === 'AR' ? ' on' : ''}" href="#/tv?c=AR">${t('tv_allarab')}</a><a class="chip${!chips.includes(cc) && cc !== 'MAG' && cc !== 'AR' && cc !== 'POP' ? ' on' : ''}" href="#/tv?c=W">${t('tv_world')}</a></div>`
+    + `<div class="chips tvx-tabs" id="tvCats"></div></div>`
+    + `<div class="tvx-main"><section class="tv-player" id="tvSlot"><div class="tv-screen" id="tvScreen" data-st="idle"><video id="tvVideo" playsinline webkit-playsinline preload="none"></video><div class="tv-live" aria-hidden="true">LIVE</div><div class="tv-idle" id="tvIdle">📺<span>${t('tv_pick')}</span></div><div class="tv-loading" id="tvLoad" hidden><span class="spin"></span><span>${t('connecting')}</span></div><div class="tv-error" id="tvErr" hidden role="alert"><div class="te-ic">📡</div><b id="tvErrT"></b><span id="tvErrS"></span><button class="btn" id="tvErrRetry" type="button">${t('retry')}</button></div></div>
+    <div class="tv-bar" id="tvBar" hidden><img id="tvLogo" alt="" width="40" height="40"><div class="tv-meta"><b id="tvName"></b><span id="tvStatus" class="p-status" role="status"></span></div>
     <button id="tvPlay" class="pbtn big" aria-label="play">▶</button><button id="tvMute" class="pbtn" aria-label="mute">🔊</button><input id="tvVol" type="range" min="0" max="1" step="0.01" aria-label="volume">
     <button id="tvFull" class="pbtn" aria-label="${t('tv_full')}">⛶</button><button id="tvRetry" class="pbtn txt" hidden>${t('retry')}</button><button id="tvStop" class="pbtn txt">${t('tv_close')}</button></div></section>`
-    + `<div class="chips" id="tvCC"><a class="chip${cc === 'POP' ? ' on' : ''}" href="#/tv?c=POP">★ ${t('tv_pop')}</a>${chips.map(c => `<a class="chip${cc === c ? ' on' : ''}" href="#/tv?c=${c}">${esc(countryName(c, c))}</a>`).join('')}<a class="chip${cc === 'MAG' ? ' on' : ''}" href="#/tv?c=MAG">${t('tv_mag')}</a><a class="chip${cc === 'AR' ? ' on' : ''}" href="#/tv?c=AR">${t('tv_allarab')}</a><a class="chip${!chips.includes(cc) && cc !== 'MAG' && cc !== 'AR' && cc !== 'POP' ? ' on' : ''}" href="#/tv?c=W">${t('tv_world')}</a></div>`
-    + `<div class="tv-searchrow"><input class="field" id="tvSearch" placeholder="${t('tv_search_ph')}" aria-label="search"> <button class="chip" id="tvFavBtn" style="margin-top:8px">♡ ${t('tv_favs_only')}</button></div>`
-    + `<div class="chips" id="tvCats"></div><div id="tvList"></div><p class="sub" style="margin-top:26px">${t('tv_src')}</p>`;
+    + `<aside class="tvx-panel"><div class="tvx-ph"><b>${ar ? 'القنوات' : 'Channels'}</b><span id="tvCount"></span></div><div id="tvList"></div></aside></div>`
+    + `<p class="sub tvx-src">${t('tv_src')}</p></div>`;
+  if (keep) { const slot = $('#tvSlot'); if (slot) slot.replaceWith(keep); }
   bindTv();
   const listHost = $('#tvList');
   let codes = null;
@@ -921,7 +959,7 @@ async function pageTv() {
   listHost.innerHTML = skeleton(8);
   try {
     tvChans = cc === 'POP' ? TV_FEATURED.map((c, i) => ({ ...c, _i: i, cats: c.cats.slice(), urls: c.urls.slice() })).sort((a, b) => tvRank(a) - tvRank(b) || a._i - b._i) : await tvLoad(codes);
-    const cats = [...new Set(tvChans.flatMap(c => c.cats))].sort();
+    const cats = [...new Set(tvChans.flatMap(c => c.cats))].sort(tvCatOrd);
     $('#tvCats').innerHTML = `<a class="chip on" data-tvcat="">${t('f_all')}</a>` + cats.map(x => `<a class="chip" data-tvcat="${esc(x)}">${esc(tvCatLabel(x))}</a>`).join('');
     renderTvGrid();
   } catch {
@@ -942,6 +980,7 @@ function loadPodcasts(seg) {
     .catch(() => { app.innerHTML = '<div class="wrap" style="padding:60px 0;text-align:center;color:var(--mut)">تعذر تحميل قسم البودكاست الآن. حاول مرة أخرى.</div>'; });
 }
 function route() {
+  window.__wasTv = document.body.classList.contains('tv-page'); document.body.classList.remove('tv-page'); ['tvBN', 'tvRailBtn'].forEach(i => { const x = document.getElementById(i); if (x) x.remove(); });
   const h = location.hash || '#/';
   const path = h.slice(1).split('?')[0];
   const seg = path.split('/').filter(Boolean);
@@ -1162,9 +1201,9 @@ volIcon();
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-play]'); if (p) { const s = reg.get(p.dataset.play); if (s) { if (cur && cur.stationuuid === s.stationuuid && !audio.paused) { userPaused = true; audio.pause(); } else playStation(s); } return; }
   const f = e.target.closest('[data-fav]'); if (f) { const s = reg.get(f.dataset.fav); if (s) toggleFav(s); return; }
-  const tp = e.target.closest('[data-tvplay]'); if (tp) { const c = tvReg.get(tp.dataset.tvplay); if (c) tvPlay(c); return; }
   const tf = e.target.closest('[data-tvfav]'); if (tf) { const c = tvReg.get(tf.dataset.tvfav); if (c) toggleTvFav(c); return; }
-  const tc = e.target.closest('[data-tvcat]'); if (tc) { tvCat = tc.dataset.tvcat; tvShown = 24; document.querySelectorAll('[data-tvcat]').forEach(x => x.classList.toggle('on', x === tc)); renderTvGrid(); }
+  const tp = e.target.closest('[data-tvplay]'); if (tp) { const c = tvReg.get(tp.dataset.tvplay); if (c) tvPlay(c); return; }
+  const tc = e.target.closest('[data-tvcat]'); if (tc) { tvCat = tc.dataset.tvcat; tvShown = 40; document.querySelectorAll('[data-tvcat]').forEach(x => x.classList.toggle('on', x === tc)); renderTvGrid(); }
 });
 $('#burger').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
 $('#langbtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; LS.set('lang', lang); applyLang(); if (cur) { $('#pPage').textContent = t('station_page'); if ($('#pStatus').dataset.k) setStatus($('#pStatus').dataset.k, $('#pStatus').className.replace('p-status', '').trim()); } route(); syncFavUI(); };
