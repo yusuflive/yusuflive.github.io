@@ -20,6 +20,9 @@ const M = {
   loadFail: ['تعذر تحميل خدمة الكاست. أعد المحاولة.', 'Could not load the Cast service. Try again.'],
   casting: ['يُبث على ', 'Casting to '],
   pick: ['اختر محطة لتبدأ البث على ', 'Pick a station to cast to '],
+  wv: ['الكاست لا يعمل داخل التطبيق أو المتصفح المدمج. افتح الموقع في متصفح Chrome لتستخدمه.', 'Cast does not work inside an app or embedded browser. Open the site in Chrome to use it.'],
+  other: ['هذا المتصفح لا يدعم الكاست. استخدم متصفح Chrome على الأندرويد أو الكمبيوتر.', 'This browser does not support Cast. Use Chrome on Android or desktop.'],
+  openc: ['فتح في Chrome', 'Open in Chrome'],
   retry: ['إعادة المحاولة', 'Retry'],
   disc: ['قطع الاتصال', 'Disconnect'],
   title: ['بث إلى التلفزيون (Cast)', 'Cast to TV']
@@ -53,6 +56,7 @@ function say(msg, opts) {
   opts = opts || {}; clearTimeout(tT); toast.innerHTML = '';
   const s = document.createElement('span'); s.textContent = msg; toast.appendChild(s);
   if (opts.retry) { const b = document.createElement('button'); b.className = 'pri'; b.type = 'button'; b.textContent = tr('retry'); b.onclick = () => { toast.hidden = true; opts.retry(); }; toast.appendChild(b); }
+  if (opts.chrome) { const b = document.createElement('button'); b.className = 'pri'; b.type = 'button'; b.textContent = tr('openc'); b.onclick = () => { location.href = 'intent://' + location.host + location.pathname + location.search + location.hash + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end'; }; toast.appendChild(b); }
   if (opts.disc) { const b = document.createElement('button'); b.type = 'button'; b.textContent = tr('disc'); b.onclick = () => { toast.hidden = true; endSession(); }; toast.appendChild(b); }
   const x = document.createElement('button'); x.type = 'button'; x.textContent = '✕'; x.setAttribute('aria-label', 'close'); x.onclick = () => { toast.hidden = true; }; toast.appendChild(x);
   toast.hidden = false; tT = setTimeout(() => { toast.hidden = true; }, opts.sticky ? 20000 : 6000);
@@ -154,8 +158,12 @@ function connect() {
   }).catch(e => {
     setState('error');
     const ios = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-    const m = e && e.message === 'unsupported' ? (ios ? tr('ios') : tr('unsupported')) : tr('loadFail');
-    say(m, e && e.message === 'unsupported' ? { sticky: true } : { retry: connect, sticky: true });
+    const ua = navigator.userAgent, android = /Android/i.test(ua);
+    const wv = android && (/; wv\)/.test(ua) || !!window.YLAndroid);
+    const notChrome = android && /SamsungBrowser|EdgA|OPR\/|Firefox|UCBrowser|MiuiBrowser|DuckDuckGo/i.test(ua);
+    const uns = e && e.message === 'unsupported';
+    const m = uns ? (ios ? tr('ios') : wv ? tr('wv') : notChrome ? tr('other') : tr('unsupported')) : tr('loadFail');
+    say(m, uns ? { sticky: true, chrome: android && (wv || notChrome) } : { retry: connect, sticky: true });
     setTimeout(() => state === 'error' && setState('idle'), 4000);
   });
 }
