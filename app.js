@@ -879,11 +879,12 @@ route();
   const BASE = { vis: 2030, dl: 777 };
   const val = {};
   const num = j => parseInt(String((j && (j.count_unique || j.count)) || '0').replace(/\D/g, ''), 10) || 0;
-  const fmt = n => n.toLocaleString(lang === 'ar' ? 'ar-EG' : 'en-US');
+  const L = () => (document.documentElement.lang || 'ar').slice(0, 2);
+  const fmt = n => n.toLocaleString(L() === 'ar' ? 'ar-EG' : 'en-US');
   function paint() {
     const v = document.getElementById('visStat'), d = document.getElementById('dlStat');
-    if (v && val.vis != null) { v.hidden = false; v.textContent = (lang === 'ar' ? 'الزوار: ' : 'Visitors: ') + fmt(BASE.vis + val.vis); }
-    if (d && val.dl != null) { d.hidden = false; d.textContent = (lang === 'ar' ? 'التحميلات: ' : 'Downloads: ') + fmt(BASE.dl + val.dl); }
+    if (v && val.vis != null) { v.hidden = false; v.textContent = (L() === 'ar' ? 'الزوار: ' : 'Visitors: ') + fmt(BASE.vis + val.vis); }
+    if (d && val.dl != null) { d.hidden = false; d.textContent = (L() === 'ar' ? 'التحميلات: ' : 'Downloads: ') + fmt(BASE.dl + val.dl); }
   }
   function load(key, path) {
     fetch(GC + path + '.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { val[key] = num(j); paint(); } }).catch(() => {});
