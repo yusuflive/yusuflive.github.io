@@ -393,13 +393,13 @@ async function renderArabDirectory(host) {
     ['إذاعة القرآن الكريم – مصر والسعودية', 'Quran Radio – Egypt & Saudi Arabia', 1], ['الإذاعات الرسمية المصرية', 'Official Egyptian radio', 2], ['الإذاعات الرسمية السعودية', 'Official Saudi radio', 3],
     ['الإذاعات الرسمية العربية', 'Official Arab radio', 4], ['إذاعات القرآن الكريم من الدول العربية', 'Quran radio from Arab countries', 5], ['الإذاعات العربية الخاصة', 'Private Arab radio', 6], ['الإذاعات العالمية', 'World radio', 7]];
   host.innerHTML = secs.map(s => `<section class="sec" id="dsec${s[2]}"><div class="sec-h"><h2>${s[2]}. ${lang === 'ar' ? s[0] : s[1]}</h2></div><div class="grid">${'<div class="skel"></div>'.repeat(2)}</div></section>`).join('');
-  const put = (i, list, extra = '') => { const g = $('#dsec' + i + ' .grid'); keep(list); g.innerHTML = extra + list.map(cardHTML).join('') || `<div class="msg">${t('none')}</div>`; syncFavUI(); };
+  const put = (i, list, extra = '') => { const sn = new Set(); list = list.filter(x => { const k = (x.name || '').trim().toLowerCase(); return !sn.has(k) && sn.add(k); }); const g = $('#dsec' + i + ' .grid'); keep(list); g.innerHTML = extra + list.map(cardHTML).join('') || `<div class="msg">${t('none')}</div>`; syncFavUI(); };
   let ver = [];
   try { ver = (await api('/json/stations/byuuid', { uuids: OFFICIAL_UUIDS.join(',') })).filter(x => isVerifiedOfficial(x) && okStation(x)); } catch {}
   const bt = (a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes;
   const tier = n => ver.filter(x => stationTier(x) === n).sort(bt);
   const q1 = [...tier(1)];
-  try { const eg = await stationsSearch({ countrycode: 'EG', tag: 'quran', tagExact: true, limit: 4 }); q1.push(...eg.filter(x => stationTier(x) > 4)); } catch {}
+  try { const eg = await stationsSearch({ countrycode: 'EG', tag: 'quran', tagExact: true, limit: 4 }); q1.push(...eg.filter(x => officialRank(x) < 0)); } catch {}
   put(1, q1, linkCards(OFFICIAL_LINKS.qr));
   put(2, tier(2).filter(x => (x.countrycode || '') === 'EG'), linkCards(OFFICIAL_LINKS.eg));
   put(3, [...tier(2), ...tier(3)].filter(x => (x.countrycode || '') === 'SA').sort(bt), linkCards(OFFICIAL_LINKS.sa));
@@ -426,7 +426,7 @@ async function pageGroup(kind) {
       const sec = document.createElement('section'); sec.className = 'sec';
       sec.innerHTML = `<div class="sec-h"><h2>${lang === 'ar' ? c[1] : c[2]}</h2><a href="#/country/${c[0]}">${t('view_all')}</a></div><div class="grid">${'<div class="skel"></div>'.repeat(4)}</div>`;
       wrap.appendChild(sec);
-      stationsSearch({ countrycode: c[0], limit: 4 }).then(l => { keep(l); $('.grid', sec).innerHTML = l.map(cardHTML).join(''); syncFavUI(); }).catch(() => $('.grid', sec).innerHTML = errBox());
+      stationsSearch({ countrycode: c[0], limit: kind === 'arab' ? 12 : 4 }).then(l => { if (kind === 'arab') l = l.filter(x => stationTier(x) === 6).slice(0, 4); keep(l); $('.grid', sec).innerHTML = l.map(cardHTML).join(''); syncFavUI(); }).catch(() => $('.grid', sec).innerHTML = errBox());
     }
   } catch { $('#cc').innerHTML = errBox(); }
 }
