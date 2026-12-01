@@ -175,7 +175,7 @@ function stationsSearch(p, o) {
     let rounds = 0;
     while (!st.done && st.items.length < offset + limit && rounds++ < 12) {
       const chunk = await api('/json/stations/search', { hidebroken: true, order: 'votes', reverse: true, ...rest, limit: CH, offset: st.raw }, o);
-      if (st.raw === 0 && !rest.name && !rest.tag) chunk.sort((x, y) => officialRank(x) - officialRank(y));
+      if (st.raw === 0) chunk.sort((x, y) => officialRank(x) - officialRank(y));
       st.raw += chunk.length;
       if (chunk.length < CH) st.done = true;
       chunk.forEach(x => { if (!st.seen.has(x.stationuuid) && okStation(x)) { st.seen.add(x.stationuuid); st.items.push(x); } });
@@ -415,7 +415,7 @@ async function pageSearch() {
       if (rs.every(r => r.status === 'rejected')) throw new Error('api');
       const seen = new Set(), out = [];
       rs.forEach(r => r.status === 'fulfilled' && r.value.forEach(x => { if (seen.has(x.stationuuid)) return; seen.add(x.stationuuid); const hay = [x.name, x.tags, x.country, x.state, x.language, x.countrycode].join(' ').toLowerCase(); if (words.every(w => hay.includes(w))) out.push(x); }));
-      return out.sort((a, b) => b.votes - a.votes);
+      return out.sort((a, b) => officialRank(a) - officialRank(b) || b.votes - a.votes);
     };
   } else if (v.q) {
     // name + tag + language + country-name searches merged and de-duplicated
@@ -425,7 +425,7 @@ async function pageSearch() {
       if (rs.every(r => r.status === 'rejected')) throw new Error('api');
       const seen = new Set(), out = [];
       rs.forEach(r => r.status === 'fulfilled' && r.value.forEach(s => { if (!seen.has(s.stationuuid)) { seen.add(s.stationuuid); out.push(s); } }));
-      return out.sort((a, b) => (order === 'name' ? a.name.localeCompare(b.name) : b.votes - a.votes));
+      return out.sort((a, b) => officialRank(a) - officialRank(b) || (order === 'name' ? a.name.localeCompare(b.name) : b.votes - a.votes));
     };
   } else fetcher = (off, n) => stationsSearch({ ...common, tag: v.tag, limit: n, offset: off });
   pagedList($('#list'), {}, { fetcher, pageSize: words.length > 1 ? 1000 : 24 });
