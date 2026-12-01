@@ -197,3 +197,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .share .btn:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
 .share-man{margin-top:10px}.share-man input{width:100%;max-width:420px;background:var(--bg2);color:var(--tx);border:1px solid #ffffff22;border-radius:12px;padding:10px 12px;font:inherit;direction:ltr;text-align:center}
 .share[hidden],.share-alt[hidden],.share-man[hidden]{display:none}
+.shsheet{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center}
+.shsheet-bg{position:absolute;inset:0;background:#000a}
+.shsheet-box{position:relative;width:100%;max-width:520px;background:var(--card);border:1px solid #ffffff1f;border-radius:20px 20px 0 0;padding:18px 18px 26px;box-shadow:0 -10px 40px #000a}
+@media(min-width:600px){.shsheet{align-items:center}.shsheet-box{border-radius:20px}}
+.shsheet-t{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.shsheet-t h2{margin:0;font-size:1.1rem}
+.shsheet-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shsheet .btn.ghost{background:transparent;border:1px solid #ffffff33;color:var(--tx);text-decoration:none}
+.shsheet .btn:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+.shsheet-msg{min-height:1.4em;margin:12px 0 0;text-align:center;color:var(--mut)}.shsheet-msg.ok{color:var(--ok);font-weight:700}
+.shsheet-inp{width:100%;margin-top:8px;background:var(--bg2);color:var(--tx);border:1px solid #ffffff22;border-radius:12px;padding:10px 12px;font:inherit;direction:ltr;text-align:center}
+.shsheet-inp[hidden]{display:none}
