@@ -14,7 +14,7 @@ const T = {
   ar: {
     gate_h: 'ماذا تحب الآن؟', gate_p: 'استمع إلى الراديو أو شاهد التلفزيون المباشر، مجانًا ومن مصادرها الأصلية.', gate_radio: 'الراديو', gate_radio_p: 'محطات من مصر والسعودية والعالم', gate_tv: 'التلفزيون المباشر', gate_tv_p: 'قنوات مفتوحة من مصادرها الأصلية',
     logoAr: 'يوسف لايف', nav_app: '📲 حمّل التطبيق', nav_home: 'الرئيسية', nav_arab: 'الإذاعات العربية', nav_world: 'الإذاعات العالمية', nav_cats: 'التصنيفات', nav_favs: 'المفضلة', nav_search: 'البحث', nav_about: 'حول الموقع', nav_privacy: 'سياسة الخصوصية', nav_disclaimer: 'إخلاء المسؤولية',
-    nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية', nav_tv: 'التلفزيون المباشر',
+    nav_eg: 'إذاعات مصر', nav_sa: 'إذاعات السعودية', nav_tv: 'التلفزيون المباشر', nav_pod: '🎙 بودكاست عربي',
     tv_h: 'التلفزيون المباشر | Live TV', tv_sub: 'شاهد القنوات التلفزيونية المجانية المفتوحة من مصر والسعودية والعالم العربي والعالم، مباشرة من مصادرها الأصلية.',
     tv_pick: 'اختر قناة من القائمة لبدء المشاهدة.', tv_watch: 'مشاهدة', tv_close: 'إيقاف', tv_full: 'ملء الشاشة',
     tv_fail: 'تعذر تشغيل هذه القناة الآن. جرّب إعادة المحاولة أو اختر قناة أخرى.', tv_search_ph: 'ابحث عن قناة بالعربية أو الإنجليزية…',
@@ -41,7 +41,7 @@ const T = {
   en: {
     gate_h: 'What are you in the mood for?', gate_p: 'Listen to the radio or watch live TV, free, from their original sources.', gate_radio: 'Radio', gate_radio_p: 'Stations from Egypt, Saudi Arabia and the world', gate_tv: 'Live TV', gate_tv_p: 'Open channels from their original sources',
     logoAr: '', nav_app: '📲 Get the app', nav_home: 'Home', nav_arab: 'Arab Radio', nav_world: 'World Radio', nav_cats: 'Categories', nav_favs: 'Favorites', nav_search: 'Search', nav_about: 'About', nav_privacy: 'Privacy Policy', nav_disclaimer: 'Disclaimer',
-    nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio', nav_tv: 'Live TV',
+    nav_eg: 'Egypt Radio', nav_sa: 'Saudi Radio', nav_tv: 'Live TV', nav_pod: '🎙 Podcasts',
     tv_h: 'Live TV', tv_sub: 'Watch free, publicly available TV channels from Egypt, Saudi Arabia, the Arab world and beyond, direct from their original sources.',
     tv_pick: 'Pick a channel from the list to start watching.', tv_watch: 'Watch', tv_close: 'Stop', tv_full: 'Fullscreen',
     tv_fail: 'This channel could not be played right now. Try again or pick another channel.', tv_search_ph: 'Search channels in Arabic or English…',
@@ -786,6 +786,16 @@ async function pageTv() {
 }
 
 /* ---------- router ---------- */
+let podLoading = null;
+function loadPodcasts(seg) {
+  app.innerHTML = '<div class="wrap" style="padding:60px 0;text-align:center;color:var(--mut)">…</div>';
+  if (!podLoading) podLoading = new Promise((ok, no) => {
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'podcasts.css?v=20261201a'; document.head.appendChild(l);
+    const s = document.createElement('script'); s.src = 'podcasts.js?v=20261201a'; s.onload = ok; s.onerror = () => { podLoading = null; no(); }; document.head.appendChild(s);
+  });
+  podLoading.then(() => { if ((location.hash || '').replace(/^#\/?/, '').startsWith('podcasts')) window.YLPod.render(seg); })
+    .catch(() => { app.innerHTML = '<div class="wrap" style="padding:60px 0;text-align:center;color:var(--mut)">تعذر تحميل قسم البودكاست الآن. حاول مرة أخرى.</div>'; });
+}
 function route() {
   const h = location.hash || '#/';
   const path = h.slice(1).split('?')[0];
@@ -806,6 +816,7 @@ function route() {
   else if (r === 'station') pageStation(seg[1]);
   else if (r === 'app') app.innerHTML = pageHead(t('app_h'), '') + appPromo();
   else if (r === 'tv') pageTv();
+  else if (r === 'podcasts') loadPodcasts(seg);
   else if (r === 'about' || r === 'privacy' || r === 'disclaimer') app.innerHTML = `<div class="prose">${STATIC[r]()}</div>`;
   else pageHome();
 }
