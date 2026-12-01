@@ -1,0 +1,27 @@
+name: Update podcasts data
+on:
+  schedule:
+    - cron: '17 3,15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: podcasts-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build podcast data
+        env:
+          PODCASTINDEX_KEY: ${{ secrets.PODCASTINDEX_KEY }}
+          PODCASTINDEX_SECRET: ${{ secrets.PODCASTINDEX_SECRET }}
+        run: python3 -u scripts/update_podcasts.py
+      - name: Commit changes
+        run: |
+          git config user.name "yusuf-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "Update podcasts data"; git push; fi
