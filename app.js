@@ -531,7 +531,7 @@ const STATIC = {
 /* ---------- Live TV: iptv-org public playlists, direct original streams only ---------- */
 const TV_CAT_MAP = { general: 'cat_general', news: 'cat_news', sports: 'cat_sports', kids: 'cat_kids', culture: 'cat_culture', education: 'cat_education', religious: 'cat_religious', faith: 'cat_faith', movies: 'cat_movies', documentary: 'cat_documentary', music: 'cat_music', entertainment: 'cat_entertainment', series: 'cat_series', family: 'cat_family', lifestyle: 'cat_lifestyle', animation: 'cat_animation', comedy: 'cat_comedy', business: 'cat_business', travel: 'cat_travel', weather: 'cat_weather', science: 'cat_science', shop: 'cat_shop', classic: 'cat_classic', outdoor: 'cat_outdoor', relax: 'cat_relax', legislative: 'cat_legislative', cooking: 'cat_cooking', auto: 'cat_auto' };
 const tvCatLabel = x => { const k = TV_CAT_MAP[x]; return (k && t(k) !== k) ? t(k) : x; };
-const TV_BLOCK = /mekameleen|mekamelin|مكملين/i;
+const TV_BLOCK = /mekameleen|mekamelin|مكملين|watantv\.eg|watantv_source|^EG:Watan TV$/i;
 const tvBlocked = c => TV_BLOCK.test(c.name || '') || TV_BLOCK.test(c.id || '') || (c.urls || []).some(u => TV_BLOCK.test(u))
   || REL_URL_BLOCK.test((c.urls || []).join(' ')) || nonIslamicReligious(c.name, c.id)
   || ((c.cats || []).some(x => /^(religious|religion|faith)$/.test(x)) && !ISLAMIC_OK.test((c.name || '') + ' ' + (c.id || '')));
