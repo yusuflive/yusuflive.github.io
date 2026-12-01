@@ -411,17 +411,52 @@ function shareLinks() {
 function shareCard() {
   return `<section class="sec share" id="shareCard" aria-labelledby="shH"><div class="share-in"><h2 id="shH">📤 ${stt('h')}</h2><p>${stt('p')}</p><div class="share-act"><button class="btn" id="shBtn" type="button">${stt('btn')}</button><button class="btn ghost" id="shCopy" type="button">🔗 ${stt('copy')}</button></div><div class="share-alt" id="shAlt" hidden>${shareLinks().map(([k, h]) => `<a class="btn ghost" data-sh="${k}" href="${h}" target="_blank" rel="noopener noreferrer">${stt(k)}</a>`).join('')}</div><div class="share-man" id="shMan" hidden><input id="shInp" type="text" readonly value="${SHARE_URL}" aria-label="${esc(stt('manual'))}"></div></div></section>`;
 }
+function copyLinkText(text) {
+  return new Promise(res => {
+    const legacy = () => {
+      try {
+        const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+        document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+        const ok = document.execCommand('copy'); ta.remove(); res(!!ok);
+      } catch { res(false); }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => res(true), legacy); else legacy();
+  });
+}
+function closeShareSheet() { const s = $('#shSheet'); if (s) { s.remove(); document.removeEventListener('keydown', closeShareSheet.k); } }
+function openShareSheet() {
+  closeShareSheet();
+  const d = document.createElement('div'); d.id = 'shSheet'; d.className = 'shsheet';
+  d.innerHTML = `<div class="shsheet-bg" data-x="1"></div><div class="shsheet-box" role="dialog" aria-modal="true" aria-labelledby="shsH"><div class="shsheet-t"><h2 id="shsH">📤 ${stt('btn')}</h2><button type="button" class="loc-x" data-x="1" aria-label="${esc(gt('close'))}">×</button></div><div class="shsheet-grid">${shareLinks().map(([k, h]) => `<a class="btn ghost" data-sh="${k}" href="${h}" target="_blank" rel="noopener noreferrer">${stt(k)}</a>`).join('')}<button type="button" class="btn" id="shsCopy">🔗 ${stt('copy')}</button></div><p id="shsMsg" class="shsheet-msg" role="status" aria-live="polite"></p><input id="shsInp" class="shsheet-inp" type="text" readonly value="${SHARE_URL}" aria-label="${esc(stt('manual'))}" hidden></div>`;
+  document.body.appendChild(d);
+  d.onclick = e => {
+    if (e.target.closest('[data-x]')) { closeShareSheet(); return; }
+    const a = e.target.closest('a[data-sh]'); if (a) shareCount('share-' + a.dataset.sh);
+  };
+  $('#shsCopy', d).onclick = async () => {
+    shareCount('share-copy');
+    const ok = await copyLinkText(SHARE_URL), m = $('#shsMsg', d), i = $('#shsInp', d);
+    if (ok) { m.textContent = '✓ ' + stt('copied'); m.className = 'shsheet-msg ok'; toast(stt('copied') + ' ✓'); }
+    else { m.textContent = stt('manual'); m.className = 'shsheet-msg'; i.hidden = false; i.focus(); i.select(); }
+  };
+  closeShareSheet.k = e => { if (e.key === 'Escape') closeShareSheet(); };
+  document.addEventListener('keydown', closeShareSheet.k);
+  const f = $('a[data-sh]', d); if (f) f.focus();
+}
 async function shareSite() {
   shareCount('share-click');
   const data = { title: stt('title'), text: stt('text'), url: SHARE_URL };
-  if (navigator.share) {
-    try { await navigator.share(data); shareCount('share-native'); } catch (e) { if (e && e.name !== 'AbortError') $('#shAlt') && ($('#shAlt').hidden = false); }
-  } else { const a = $('#shAlt'); if (a) { a.hidden = false; const f = a.querySelector('a'); if (f) f.focus(); } }
+  if (navigator.share && (!navigator.canShare || navigator.canShare(data))) {
+    try { await navigator.share(data); shareCount('share-native'); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  openShareSheet();
 }
 async function shareCopy() {
   shareCount('share-copy');
-  try { await navigator.clipboard.writeText(SHARE_URL); toast(stt('copied') + ' ✓'); }
-  catch { const m = $('#shMan'); if (m) { m.hidden = false; const i = $('#shInp'); i.focus(); i.select(); } }
+  const ok = await copyLinkText(SHARE_URL);
+  if (ok) toast(stt('copied') + ' ✓');
+  else { const m = $('#shMan'); if (m) { m.hidden = false; const i = $('#shInp'); i.focus(); i.select(); } else openShareSheet(); }
 }
 function shareInit() {
   const b = $('#shBtn'); if (!b) return;
