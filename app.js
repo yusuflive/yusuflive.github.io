@@ -936,7 +936,7 @@ function loadPodcasts(seg) {
   app.innerHTML = '<div class="wrap" style="padding:60px 0;text-align:center;color:var(--mut)">…</div>';
   if (!podLoading) podLoading = new Promise((ok, no) => {
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'podcasts.css?v=20261201b'; document.head.appendChild(l);
-    const s = document.createElement('script'); s.src = 'podcasts.js?v=20261201c'; s.onload = ok; s.onerror = () => { podLoading = null; no(); }; document.head.appendChild(s);
+    const s = document.createElement('script'); s.src = 'podcasts.js?v=20261201d'; s.onload = ok; s.onerror = () => { podLoading = null; no(); }; document.head.appendChild(s);
   });
   podLoading.then(() => { if ((location.hash || '').replace(/^#\/?/, '').startsWith('podcasts')) window.YLPod.render(seg); })
     .catch(() => { app.innerHTML = '<div class="wrap" style="padding:60px 0;text-align:center;color:var(--mut)">تعذر تحميل قسم البودكاست الآن. حاول مرة أخرى.</div>'; });
@@ -973,6 +973,7 @@ let cur = null, hls = null, tryIdx = 0, urls = [], stallT = null, userPaused = f
 const setStatus = (k, cls, raw) => { const e = $('#pStatus'); e.textContent = raw || t(k); e.className = 'p-status ' + (cls || ''); e.dataset.k = k; };
 function cleanup() { clearTimeout(stallT); if (hls) { hls.destroy(); hls = null; } }
 function playStation(s) {
+  try { if (window.YLPod && window.YLPod.close) window.YLPod.close(); } catch (e) {}
   tvStop();
   cur = s; reg.set(s.stationuuid, s); userPaused = false;
   player.hidden = false;
