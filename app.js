@@ -136,7 +136,8 @@ async function api(path, params = {}, { ttl = 600e3 } = {}) {
   throw new Error('api');
 }
 const secure = s => location.protocol !== 'https:' || isHttps(s.url_resolved) || isHttps(s.url);
-const okStation = s => secure(s) && !nonIslamicReligious(s.name, s.tags, s.homepage, s.url_resolved, s.url) && !REL_URL_BLOCK.test((s.url_resolved || '') + ' ' + (s.url || ''));
+const DEAD_URL = /alifalifjobs\.com/i; // confirmed dead (HTTP 404, 2026-12-01)
+const okStation = s => secure(s) && !DEAD_URL.test((s.url_resolved || '') + ' ' + (s.url || '')) && !nonIslamicReligious(s.name, s.tags, s.homepage, s.url_resolved, s.url) && !REL_URL_BLOCK.test((s.url_resolved || '') + ' ' + (s.url || ''));
 const playBtn = (s, id) => `<button class="btn" data-play="${esc(id)}">▶ ${t('play')}</button>`;
 /* Server-side search cannot filter by https or religion, so scan raw pages in order, keep only allowed stations, and serve offset/limit over the kept list. */
 const ssCache = new Map();
