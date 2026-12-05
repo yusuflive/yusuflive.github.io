@@ -839,7 +839,7 @@ function tvPlay(c) {
   $('#tvName').textContent = c.name;
   const lg = $('#tvLogo'); lg.style.visibility = 'hidden';
   if (c.logo && /^https?:/.test(c.logo)) { lg.referrerPolicy = 'no-referrer'; lg.onerror = () => { lg.style.visibility = 'hidden'; }; lg.src = c.logo; lg.style.visibility = 'visible'; }
-  $('#tvPlay').textContent = '⏳';
+  tvPI('load');
   setMediaSession(c, 'tv');
   document.querySelectorAll('[data-tvcard]').forEach(x => x.classList.toggle('now', x.dataset.tvcard === c.id));
   { const r = $('#tvScreen').getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) scrollTo({ top: 0, behavior: 'smooth' }); }
@@ -857,7 +857,7 @@ function tvAttempt() {
   $('#tvLoad').hidden = false; tvSetStatus(tvTry ? t('fallback') : t('connecting'), 'load');
   const isHls = /\.m3u8(\?|$)/i.test(u);
   v.removeAttribute('src');
-  const doPlay = () => { const p = v.play(); if (p && p.catch) p.catch(e => { if (e && e.name === 'NotAllowedError') { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('stopped'), ''); tvUserPaused = true; $('#tvPlay').textContent = '▶'; } }); };
+  const doPlay = () => { const p = v.play(); if (p && p.catch) p.catch(e => { if (e && e.name === 'NotAllowedError') { clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('stopped'), ''); tvUserPaused = true; tvPI('play'); } }); };
   if (isHls) {
     const mine = tvCur, myTry = tvTry;
     loadHls().then(() => {
@@ -880,33 +880,128 @@ function tvAttempt() {
   if (!isHls) doPlay();
 }
 function tvNext() { tvCleanup(); if (tvTry < tvUrls.length - 1) { tvTry++; tvAttempt(); } else tvFail(); }
-function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; const pb = $('#tvPlay'); if (pb) pb.textContent = '▶'; tvShowErr(); }
+function tvFail(k) { tvCleanup(); const v = $('#tvVideo'); if (v) { v.removeAttribute('src'); v.load(); } const ld = $('#tvLoad'); if (ld) ld.hidden = true; tvSetStatus(t(k || 'tv_fail'), 'err'); const rt = $('#tvRetry'); if (rt) rt.hidden = false; tvPI('play'); tvShowErr(); }
 function tvShowErr() {
   const e = $('#tvErr'); if (!e) return; const off = navigator.onLine === false, ar = lang === 'ar';
   $('#tvErrT').textContent = off ? (ar ? 'لا يوجد اتصال بالإنترنت' : 'No internet connection') : (ar ? 'هذه القناة غير متاحة الآن' : 'This channel is unavailable right now');
   $('#tvErrS').textContent = off ? (ar ? 'تأكد من الشبكة ثم أعد المحاولة.' : 'Check your connection and try again.') : (ar ? 'جرّب إعادة المحاولة أو اختر قناة أخرى.' : 'Try again or pick another channel.');
   e.hidden = false;
 }
+const TVI = {
+  play: '<path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/>',
+  pause: '<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" stroke="none"/>',
+  load: '<path d="M12 3a9 9 0 1 0 9 9" class="tvspinic"/>',
+  vol: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
+  vol0: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5"/>',
+  full: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+  exitfull: '<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>',
+  theater: '<rect x="2.5" y="6.5" width="19" height="11" rx="1.5"/>',
+  fit: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 10V8h2M16 10V8h-2M8 14v2h2M16 14v2h-2"/>',
+  refresh: '<path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/>',
+  prev: '<path d="M18 5v14L8 12z" fill="currentColor"/><path d="M6 5v14"/>',
+  next: '<path d="M6 5v14l10-7z" fill="currentColor"/><path d="M18 5v14"/>',
+  side: '<rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M15 4.5v15"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>'
+};
+const tvSvg = n => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TVI[n]}</svg>`;
+const tvIc = (id, n) => { const b = typeof id === 'string' ? $(id) : id; if (b) { b.innerHTML = tvSvg(n); b.dataset.ic = n; } };
+const tvPI = s => tvIc('#tvPlay', s === 'pause' ? 'pause' : s === 'load' ? 'load' : 'play');
+function tvMuteUi() { const v = $('#tvVideo'); if (!v) return; const off = v.muted || v.volume === 0; tvIc('#tvMute', off ? 'vol0' : 'vol'); const m = $('#tvMute'); if (m) m.setAttribute('aria-pressed', off ? 'true' : 'false'); }
+const TV_FITS = ['contain', 'cover', 'fill'];
+function tvFitUi() { const v = $('#tvVideo'); if (!v) return; const f = LS.get('tvfit', 'contain'); v.style.objectFit = f; const b = $('#tvFit'); if (b) b.title = (lang === 'ar' ? 'حجم الفيديو: ' : 'Video fit: ') + ({ contain: lang === 'ar' ? 'ملائم' : 'Fit', cover: lang === 'ar' ? 'ملء' : 'Fill', fill: lang === 'ar' ? 'تمديد' : 'Stretch' })[f]; }
+function tvIsFull() { return document.fullscreenElement || document.webkitFullscreenElement; }
+function tvToggleFull() {
+  const sc = $('#tvScreen'), v = $('#tvVideo'); if (!sc) return;
+  if (tvIsFull()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+  if (sc.requestFullscreen) sc.requestFullscreen().catch(() => {});
+  else if (sc.webkitRequestFullscreen) sc.webkitRequestFullscreen();
+  else if (v && v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+  else toast(lang === 'ar' ? 'ملء الشاشة غير مدعوم هنا' : 'Fullscreen is not supported here');
+}
+function tvSetTheater(on) {
+  document.body.classList.toggle('tv-theater', !!on); document.body.classList.remove('tv-side-open');
+  tvIc('#tvTheater', 'theater'); const b = $('#tvTheater'); if (b) b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  const bk = $('#tvTheaterBack'); if (bk) bk.hidden = !on;
+  if (on) { const r = $('#tvScreen'); if (r) r.scrollIntoView({ block: 'start' }); }
+}
+function tvSideUi() { const b = document.body; const open = b.classList.contains('tv-theater') ? b.classList.contains('tv-side-open') : !b.classList.contains('tv-side-hidden'); const sb = $('#tvSide'); if (sb) sb.setAttribute('aria-pressed', open ? 'true' : 'false'); }
+function tvToggleSide() {
+  const b = document.body;
+  if (b.classList.contains('tv-theater')) b.classList.toggle('tv-side-open');
+  else { const h = b.classList.toggle('tv-side-hidden'); LS.set('tvside', h ? 1 : 0); }
+  tvSideUi();
+}
+function tvStep(d) {
+  const l = tvFiltered(); if (!l.length) return;
+  let i = tvCur ? l.findIndex(c => c.id === tvCur.id) : -1;
+  i = i < 0 ? (d > 0 ? 0 : l.length - 1) : (i + d + l.length) % l.length;
+  if (i >= tvShown) { tvShown = i + 20; renderTvGrid(); }
+  tvPlay(l[i]);
+  const row = document.querySelector('.tvr.now'); if (row && row.scrollIntoView) row.scrollIntoView({ block: 'nearest' });
+}
+function tvTogglePlay() {
+  const v = $('#tvVideo'); if (!v || !tvCur) return;
+  const rt = $('#tvRetry'); if (rt && !rt.hidden) return tvAttempt();
+  if (v.paused) { tvUserPaused = false; tvPI('pause'); if (!v.src && !tvHls) tvAttempt(); else v.play().catch(() => {}); }
+  else { tvUserPaused = true; v.pause(); tvPI('play'); tvSetStatus(t('stopped'), ''); }
+}
+function tvWake() {
+  const sc = $('#tvScreen'); if (!sc) return;
+  sc.classList.add('ctl-on'); clearTimeout(tvWake.t);
+  tvWake.t = setTimeout(() => { const v = $('#tvVideo'); if (sc.matches(':hover') && !tvIsFull() && !('ontouchstart' in window)) { /* keep while hovering controls */ if (sc.querySelector('.tv-bar:hover')) return; } if (v && !v.paused && !sc.contains(document.activeElement && document.activeElement.matches(':focus-visible') ? document.activeElement : null)) sc.classList.remove('ctl-on'); }, 3000);
+}
 function bindTv() {
   const v = $('#tvVideo'); if (!v) return; const fresh = !v.__tvb; v.__tvb = 1;
-  if (fresh) v.addEventListener('playing', () => { msState('playing'); ylNotify(true, tvCur && tvCur.name); clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); $('#tvPlay').textContent = '⏸'; });
-  if (fresh) v.addEventListener('pause', () => { if (!tvCur) return; msState('paused'); if (tvUserPaused) ylNotify(false, tvCur.name); });
-  if (fresh) v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
-  if (fresh) v.addEventListener('timeupdate', () => { if (!v.paused && v.readyState >= 3) $('#tvLoad').hidden = true; });
-  if (fresh) v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
-  $('#tvPlay').onclick = () => {
-    if (!tvCur) return;
-    const rt = $('#tvRetry'); if (rt && !rt.hidden) return tvAttempt();
-    if (v.paused) { tvUserPaused = false; $('#tvPlay').textContent = '⏸'; if (!v.src && !tvHls) tvAttempt(); else v.play().catch(() => {}); }
-    else { tvUserPaused = true; v.pause(); $('#tvPlay').textContent = '▶'; tvSetStatus(t('stopped'), ''); }
-  };
+  const sc = $('#tvScreen');
+  if (fresh) {
+    v.addEventListener('playing', () => { msState('playing'); ylNotify(true, tvCur && tvCur.name); clearTimeout(tvStall); $('#tvLoad').hidden = true; tvSetStatus(t('live'), 'ok'); tvPI('pause'); tvWake(); });
+    v.addEventListener('pause', () => { if (!tvCur) return; msState('paused'); if (tvUserPaused) ylNotify(false, tvCur.name); sc.classList.add('ctl-on'); });
+    v.addEventListener('waiting', () => { if (tvCur && !tvUserPaused) $('#tvLoad').hidden = false; });
+    v.addEventListener('timeupdate', () => { if (!v.paused && v.readyState >= 3) $('#tvLoad').hidden = true; });
+    v.addEventListener('error', () => { if (tvCur && v.getAttribute('src')) tvNext(); });
+    v.addEventListener('volumechange', tvMuteUi);
+    let wasOn = false;
+    v.addEventListener('pointerdown', () => { wasOn = sc.classList.contains('ctl-on'); }, true);
+    v.addEventListener('click', () => { if (document.body.classList.contains('tv-side-open')) { document.body.classList.remove('tv-side-open'); tvSideUi(); return; } if (matchMedia('(pointer:coarse)').matches) { if (wasOn) sc.classList.remove('ctl-on'); else tvWake(); } else tvTogglePlay(); });
+    v.addEventListener('dblclick', tvToggleFull);
+    ['mousemove', 'keydown', 'focusin'].forEach(ev => sc.addEventListener(ev, tvWake, { passive: true })); sc.addEventListener('touchstart', e => { if (e.target !== v) tvWake(); }, { passive: true });
+    sc.addEventListener('mouseleave', () => { if (!v.paused) sc.classList.remove('ctl-on'); });
+  }
+  if (!window.__tvGlobal) {
+    window.__tvGlobal = 1;
+    ['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, () => { const f = !!tvIsFull(); tvIc('#tvFull', f ? 'exitfull' : 'full'); document.body.classList.toggle('tv-fs', f); tvWake(); }));
+    document.addEventListener('keydown', e => {
+      if (!document.body.classList.contains('tv-page') || e.ctrlKey || e.metaKey || e.altKey) return;
+      const tg = e.target, tag = tg && tg.tagName, inField = /^(INPUT|TEXTAREA|SELECT)$/.test(tag) && tg.type !== 'range';
+      if (inField) { if (e.key === 'Escape' && tg.blur) tg.blur(); return; }
+      const k = e.key, inCtl = tg && tg.closest && tg.closest('button,a,input,[role=button],select');
+      if (k === 'Escape') { if (!tvIsFull()) { if (document.body.classList.contains('tv-side-open')) { document.body.classList.remove('tv-side-open'); tvSideUi(); } else if (document.body.classList.contains('tv-theater')) tvSetTheater(false); } return; }
+      if (k === 'f' || k === 'F' || k === 'ب') { e.preventDefault(); tvToggleFull(); }
+      else if (k === 'm' || k === 'M' || k === 'ئ') { e.preventDefault(); const vv = $('#tvVideo'); vv.muted = !vv.muted; }
+      else if (k === 't' || k === 'T' || k === 'ف') { e.preventDefault(); tvSetTheater(!document.body.classList.contains('tv-theater')); }
+      else if ((k === ' ' || k === 'k') && !inCtl) { e.preventDefault(); tvTogglePlay(); }
+      else if (!inCtl && (k === 'ArrowUp' || k === 'ArrowDown' || k === 'ArrowLeft' || k === 'ArrowRight')) { e.preventDefault(); tvStep(k === 'ArrowUp' || k === 'ArrowLeft' ? -1 : 1); }
+      else if (!inCtl && (k === 'PageUp' || k === 'PageDown')) { e.preventDefault(); tvStep(k === 'PageUp' ? -1 : 1); }
+    });
+  }
+  $('#tvPlay').onclick = tvTogglePlay;
   $('#tvRetry').onclick = () => { tvTry = 0; tvAttempt(); };
   { const er = $('#tvErrRetry'); if (er) er.onclick = () => { tvTry = 0; tvAttempt(); }; }
   $('#tvStop').onclick = () => tvStop();
+  $('#tvRefresh').onclick = () => { if (tvCur) { tvTry = 0; tvUserPaused = false; tvAttempt(); } };
+  $('#tvPrev').onclick = () => tvStep(-1); $('#tvNext').onclick = () => tvStep(1);
   const vol2 = $('#tvVol'); vol2.value = LS.get('vol', 0.8); v.volume = +vol2.value;
-  vol2.oninput = () => { v.volume = +vol2.value; v.muted = false; $('#tvMute').textContent = v.volume === 0 ? '🔇' : '🔊'; };
-  $('#tvMute').onclick = () => { v.muted = !v.muted; $('#tvMute').textContent = v.muted ? '🔇' : '🔊'; };
-  $('#tvFull').onclick = () => { const sc = $('#tvScreen'); if (document.fullscreenElement) document.exitFullscreen(); else if (sc.requestFullscreen) sc.requestFullscreen(); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); };
+  vol2.oninput = () => { v.volume = +vol2.value; v.muted = false; LS.set('vol', +vol2.value); tvMuteUi(); };
+  $('#tvMute').onclick = () => { v.muted = !v.muted; };
+  $('#tvFull').onclick = tvToggleFull;
+  $('#tvTheater').onclick = () => tvSetTheater(!document.body.classList.contains('tv-theater'));
+  $('#tvTheaterBack').onclick = () => tvSetTheater(false);
+  $('#tvSide').onclick = tvToggleSide; $('#tvDrawerX').onclick = () => { document.body.classList.remove('tv-side-open'); tvSideUi(); };
+  $('#tvFit').onclick = () => { const f = LS.get('tvfit', 'contain'); LS.set('tvfit', TV_FITS[(TV_FITS.indexOf(f) + 1) % 3]); tvFitUi(); toast($('#tvFit').title); };
+  ['#tvPlay', '#tvPrev', '#tvNext', '#tvRefresh', '#tvFit', '#tvTheater', '#tvFull', '#tvSide', '#tvStop'].forEach(s => { const b = $(s); if (b && !b.dataset.ic) tvIc(b, { '#tvPlay': 'play', '#tvPrev': 'prev', '#tvNext': 'next', '#tvRefresh': 'refresh', '#tvFit': 'fit', '#tvTheater': 'theater', '#tvFull': 'full', '#tvSide': 'side', '#tvStop': 'stop' }[s]); });
+  { const bk = $('#tvTheaterBack'); if (bk && !bk.querySelector('svg')) bk.innerHTML = tvSvg('back') + '<span>' + bk.textContent + '</span>'; } tvMuteUi(); tvFitUi();
+  { const open = !document.body.classList.contains('tv-side-hidden'); const sb = $('#tvSide'); if (sb) sb.setAttribute('aria-pressed', open ? 'true' : 'false'); }
   const si = $('#tvSearch'); if (si) { const clr = $('#tvClr'); const go = debounce(() => { tvQ = si.value.trim(); tvShown = 40; renderTvGrid(); }, 120); si.addEventListener('input', () => { if (clr) clr.hidden = !si.value; go(); }); if (clr) clr.onclick = () => { si.value = ''; clr.hidden = true; tvQ = ''; tvShown = 40; renderTvGrid(); si.focus(); }; }
   const lh = $('#tvList'); if (lh) lh.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-tvplay]')) { e.preventDefault(); e.target.click(); } });
   const fb = $('#tvFavBtn'); if (fb) fb.onclick = () => { tvFavOnly = !tvFavOnly; fb.classList.toggle('on', tvFavOnly); fb.textContent = (tvFavOnly ? '♥ ' : '♡ ') + t('tv_favs_only'); tvShown = 40; renderTvGrid(); };
@@ -931,16 +1026,18 @@ async function pageTv() {
   const keep = (window.__wasTv && tvCur && $('#tvScreen')) ? $('.tv-player') : null; if (keep) keep.remove(); // same page, other tab: keep the video playing
   tvCat = ''; tvQ = ''; tvFavOnly = false; tvShown = 40; tvChans = [];
   const chips = ['EG', 'SA', 'AE', 'KW', 'QA', 'BH', 'OM', 'JO', 'PS', 'LB', 'SY', 'IQ'];
-  document.body.classList.add('tv-page'); tvChrome();
+  document.body.classList.add('tv-page'); document.body.classList.remove('tv-theater', 'tv-side-open'); document.body.classList.toggle('tv-side-hidden', !!LS.get('tvside', 0)); tvChrome();
   const ar = lang === 'ar';
   app.innerHTML = `<div class="tvx"><div class="tvx-head"><div class="tvx-top"><h1 class="tvx-title">${ar ? 'التلفزيون المباشر' : 'Live TV'}</h1><div class="tvx-search"><input class="field" id="tvSearch" type="search" placeholder="${t('tv_search_ph')}" aria-label="search" autocomplete="off"><button class="tvx-clr" id="tvClr" type="button" aria-label="clear" hidden>✕</button></div><button class="chip tvx-fav" id="tvFavBtn" type="button">♡ ${t('tv_favs_only')}</button></div>`
     + `<div class="chips tvx-tabs" id="tvCC"><a class="chip${cc === 'POP' ? ' on' : ''}" href="#/tv?c=POP">★ ${t('tv_pop')}</a>${chips.map(c => `<a class="chip${cc === c ? ' on' : ''}" href="#/tv?c=${c}">${esc(countryName(c, c))}</a>`).join('')}<a class="chip${cc === 'MAG' ? ' on' : ''}" href="#/tv?c=MAG">${t('tv_mag')}</a><a class="chip${cc === 'AR' ? ' on' : ''}" href="#/tv?c=AR">${t('tv_allarab')}</a><a class="chip${!chips.includes(cc) && cc !== 'MAG' && cc !== 'AR' && cc !== 'POP' ? ' on' : ''}" href="#/tv?c=W">${t('tv_world')}</a></div>`
     + `<div class="chips tvx-tabs" id="tvCats"></div></div>`
-    + `<div class="tvx-main"><section class="tv-player" id="tvSlot"><div class="tv-screen" id="tvScreen" data-st="idle"><video id="tvVideo" playsinline webkit-playsinline preload="none"></video><div class="tv-live" aria-hidden="true">LIVE</div><div class="tv-idle" id="tvIdle">📺<span>${t('tv_pick')}</span></div><div class="tv-loading" id="tvLoad" hidden><span class="spin"></span><span>${t('connecting')}</span></div><div class="tv-error" id="tvErr" hidden role="alert"><div class="te-ic">📡</div><b id="tvErrT"></b><span id="tvErrS"></span><button class="btn" id="tvErrRetry" type="button">${t('retry')}</button></div></div>
-    <div class="tv-bar" id="tvBar" hidden><img id="tvLogo" alt="" width="40" height="40"><div class="tv-meta"><b id="tvName"></b><span id="tvStatus" class="p-status" role="status"></span></div>
-    <button id="tvPlay" class="pbtn big" aria-label="play">▶</button><button id="tvMute" class="pbtn" aria-label="mute">🔊</button><input id="tvVol" type="range" min="0" max="1" step="0.01" aria-label="volume">
-    <button id="tvFull" class="pbtn" aria-label="${t('tv_full')}">⛶</button><button id="tvRetry" class="pbtn txt" hidden>${t('retry')}</button><button id="tvStop" class="pbtn txt">${t('tv_close')}</button></div></section>`
-    + `<aside class="tvx-panel"><div class="tvx-ph"><b>${ar ? 'القنوات' : 'Channels'}</b><span id="tvCount"></span></div><div id="tvList"></div></aside></div>`
+    + `<div class="tvx-main"><section class="tv-player" id="tvSlot"><div class="tv-screen" id="tvScreen" data-st="idle"><video id="tvVideo" playsinline webkit-playsinline preload="none"></video><div class="tv-live" aria-hidden="true">LIVE</div><div class="tv-idle" id="tvIdle">📺<span>${t('tv_pick')}</span></div><div class="tv-loading" id="tvLoad" hidden><span class="spin"></span><span>${t('connecting')}</span></div><div class="tv-error" id="tvErr" hidden role="alert"><div class="te-ic">📡</div><b id="tvErrT"></b><span id="tvErrS"></span><button class="btn" id="tvErrRetry" type="button">${t('retry')}</button></div>
+    <button id="tvTheaterBack" class="tv-tback" type="button" hidden>${ar ? 'العودة للعرض العادي' : 'Exit theater'}</button>
+    <div class="tv-bar" id="tvBar" hidden><div class="tv-top"><img id="tvLogo" alt="" width="36" height="36"><div class="tv-meta"><b id="tvName"></b><span id="tvStatus" class="p-status" role="status"></span></div></div>
+    <div class="tv-ctl"><button id="tvPrev" class="pbtn ic-dir" type="button" aria-label="${ar ? 'القناة السابقة' : 'Previous channel'}" title="${ar ? 'القناة السابقة ↑' : 'Previous channel ↑'}"></button><button id="tvPlay" class="pbtn big" type="button" aria-label="${ar ? 'تشغيل/إيقاف مؤقت' : 'Play/Pause'}"></button><button id="tvNext" class="pbtn ic-dir" type="button" aria-label="${ar ? 'القناة التالية' : 'Next channel'}" title="${ar ? 'القناة التالية ↓' : 'Next channel ↓'}"></button>
+    <button id="tvMute" class="pbtn" type="button" aria-label="${ar ? 'كتم (M)' : 'Mute (M)'}" title="${ar ? 'كتم (M)' : 'Mute (M)'}"></button><input id="tvVol" type="range" min="0" max="1" step="0.01" aria-label="${ar ? 'مستوى الصوت' : 'Volume'}"><span class="tv-sp"></span>
+    <button id="tvRetry" class="pbtn txt" hidden type="button">${t('retry')}</button><button id="tvRefresh" class="pbtn" type="button" aria-label="${ar ? 'تحديث البث' : 'Refresh stream'}" title="${ar ? 'تحديث البث' : 'Refresh stream'}"></button><button id="tvFit" class="pbtn" type="button" aria-label="${ar ? 'حجم الفيديو' : 'Video size'}"></button><button id="tvSide" class="pbtn" type="button" aria-label="${ar ? 'قائمة القنوات' : 'Channel list'}" title="${ar ? 'إظهار/إخفاء القنوات' : 'Show/hide channels'}"></button><button id="tvTheater" class="pbtn" type="button" aria-label="${ar ? 'وضع المسرح (T)' : 'Theater mode (T)'}" title="${ar ? 'وضع المسرح (T)' : 'Theater mode (T)'}"></button><button id="tvFull" class="pbtn" type="button" aria-label="${t('tv_full')} (F)" title="${t('tv_full')} (F)"></button><button id="tvStop" class="pbtn" type="button" aria-label="${t('tv_close')}" title="${t('tv_close')}"></button></div></div></div></section>`
+    + `<aside class="tvx-panel"><div class="tvx-ph"><b>${ar ? 'القنوات' : 'Channels'}</b><span id="tvCount"></span><button class="tvx-x" id="tvDrawerX" type="button" aria-label="${ar ? 'إغلاق' : 'Close'}">✕</button></div><div id="tvList"></div></aside></div>`
     + `<p class="sub tvx-src">${t('tv_src')}</p></div>`;
   if (keep) { const slot = $('#tvSlot'); if (slot) slot.replaceWith(keep); }
   bindTv();
