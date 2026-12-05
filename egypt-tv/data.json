@@ -210,12 +210,20 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-05T21:27:49Z",
+ "generatedAt": "2026-12-05T21:34:34Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
-   "show": "elhekaya",
-   "video": "TXrv31QXIoM"
+   "show": "sahebat-alsa3ada",
+   "video": "jUVhrTReqhI"
+  },
+  {
+   "show": "sahebat-alsa3ada",
+   "video": "cPQvrTJo48o"
+  },
+  {
+   "show": "sahebat-alsa3ada",
+   "video": "bBdLniou9Co"
   },
   {
    "show": "elhekaya",
@@ -234,24 +242,16 @@
    "video": "7c2rNNucvj8"
   },
   {
+   "show": "sahebat-alsa3ada",
+   "video": "hlXC1_Imm5I"
+  },
+  {
    "show": "yehdoth",
    "video": "bbXMU-8lJHk"
   },
   {
    "show": "sahebat-alsa3ada",
    "video": "lIWsjHuIews"
-  },
-  {
-   "show": "ma3kom",
-   "video": "IJSf8MU9zPg"
-  },
-  {
-   "show": "sahebat-alsa3ada",
-   "video": "Z_9323L60iU"
-  },
-  {
-   "show": "elhekaya",
-   "video": "Yn0eR-leljM"
   }
  ],
  "shows": [
@@ -260,59 +260,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "95jHAQC1i7k",
+     "published": "2026-12-05T21:22:09+00:00",
+     "title": "ايه سبب ارتفاع اسعار البطاطس الكيلو ب٥٠ جنيه؟.. حاتم النجيب نائب رئيس شعبة الخضار والفاكهة",
+     "views": 354
+    },
+    {
+     "embeddable": true,
      "id": "B1XFb5c8qes",
      "published": "2026-12-05T20:45:36+00:00",
      "title": "(ممكن يتقسم نصين) اعرف نتائج فحص عقار السنبلاوين المائل بعد استعداله  .. والناس ترجع ولا لأ؟",
-     "views": 1472
+     "views": 1685
     },
     {
      "embeddable": true,
      "id": "t7MKtA7yECQ",
      "published": "2026-12-05T20:45:16+00:00",
      "title": "الحكاية|بعد اشتباكات حزب الله مع الأمن اللبناني..ايه الوضع في بيروت؟ العميد خالد حمادة يوضح التفاصيل",
-     "views": 2692
+     "views": 2992
     },
     {
      "embeddable": true,
      "id": "Yn0eR-leljM",
      "published": "2026-12-04T22:40:30+00:00",
-     "title": "عمرو أديب عن استجواب رئيس انفيديا في الكونجرس: ماقالش مش من حقك تسألني وتشكك فيا",
-     "views": 21008
+     "title": "Amr Adib on the Nvidia CEO’s Congressional hearing: He didn’t say \"you don't have the right to qu...",
+     "views": 21042
     },
     {
      "embeddable": true,
      "id": "7c2rNNucvj8",
      "published": "2026-12-04T22:03:07+00:00",
-     "title": "الحكاية | حق انتفاع وليس بيع.. تفاصيل صفقة محطة رياح جبل الزيت المثيرة للجدل",
-     "views": 62504
+     "title": "The Story | Usufruct Rights, Not a Sale: Details of the Controversial Jabal al-Zeit Wind Farm Deal",
+     "views": 62653
     },
     {
      "embeddable": true,
      "id": "tM8t5iz5fzA",
      "published": "2026-12-04T21:19:25+00:00",
-     "title": "ايه حلول غرق التجمع الخامس ؟ .. د. عباس الزعفراني عميد كلية التخطيط العمراني الأسبق يكشف مفاجآت",
-     "views": 91738
+     "title": "What are the solutions for the flooding in New Cairo? .. Dr. Abbas El-Zaafarani, former Dean of t...",
+     "views": 91904
     },
     {
      "embeddable": true,
      "id": "o6xLtJLCXVA",
      "published": "2026-12-04T21:12:26+00:00",
-     "title": "هنعمل ايه في غرق شوارع التجمع الخامس المتكرر؟ وايه السبب؟ .. م. عمرو خطاب يكشف",
-     "views": 63229
+     "title": "What Can Be Done About the Recurring Flooding in New Cairo? And What’s the Cause? .. Eng. Amr Kha...",
+     "views": 63318
     },
     {
      "embeddable": true,
      "id": "JtWIzllxlo8",
      "published": "2026-11-30T22:59:37+00:00",
-     "title": "أسباب الخطر في عام ٢٠٢٧ .. عماد الدين أديب يشرح تفاصيل هامة",
+     "title": "The Reasons for Danger in 2027.. Imad Adib Explains Important Details",
      "views": 9933
-    },
-    {
-     "embeddable": true,
-     "id": "TXrv31QXIoM",
-     "published": "2026-11-30T22:51:51+00:00",
-     "title": "لماذا توصف 2027 بأنها قد تكون من أصعب الأعوام على المستوى الدولي؟ عماد الدين أديب يجيب",
-     "views": 300997
     }
    ],
    "host": "عمرو أديب",
@@ -432,14 +432,14 @@
      "id": "UdP-TigW8_o",
      "published": "2026-12-01T18:54:30+00:00",
      "title": "على مسئوليتي - أحمد موسى: الرئيس مش منتظر حاجه من حد وكان مهتم بالحادثة من أول لحظة#Shorts",
-     "views": 2440
+     "views": 2492
     },
     {
      "embeddable": true,
      "id": "c68F4dYAmOQ",
      "published": "2026-12-01T18:54:29+00:00",
      "title": "على مسئوليتي - والله العظيم عار..طلعوا البلد إنها بتستغل الحادثة عشان تاخد الفلوس#Shorts",
-     "views": 2818
+     "views": 2861
     },
     {
      "embeddable": true,
@@ -460,7 +460,7 @@
      "id": "UmhgJFuZaBI",
      "published": "2026-12-01T18:53:31+00:00",
      "title": "البلد مش ناقصه.. أحمد موسى:ربنا يحمي البلد من كل واحد عاوز مصلحته على حساب البلد#Shorts",
-     "views": 4746
+     "views": 4768
     },
     {
      "embeddable": true,
@@ -474,7 +474,7 @@
      "id": "PGQem_hdWAI",
      "published": "2026-12-01T18:52:41+00:00",
      "title": "متحدث التضامن يوضح كيف تم إحتساب التعويض لكل أسر الضحايا ومصابين حادث الوراق#Shorts",
-     "views": 508
+     "views": 511
     }
    ],
    "host": "أحمد موسى",
@@ -501,59 +501,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "sxCZqcmHPW8",
-     "published": "2026-09-05T17:56:34+00:00",
-     "title": "حلقة بتاريخ 11 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
-     "views": 0
+     "id": "zlR8AUmWoWE",
+     "published": "2026-09-06",
+     "title": "إزاي منفذ جريمة 15 مايو بهذا العنف رغم إنه بيقدم محتوى ديني؟ تحليل مهم لعمر فاورق",
+     "views": 1700
     },
     {
      "embeddable": true,
-     "id": "uTxQ_hMfb6w",
-     "published": "2026-09-04T13:31:48+00:00",
-     "title": "حلقة بتاريخ 11 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
-     "views": 917
+     "id": "zDYzK0W4O6I",
+     "published": "2026-09-06",
+     "title": "المصريين بطبيعتهم كانوا موحدين..وأول كنيسة اتأسست في مصر كانت في الإسكندرية..اعرف من د.فاتن صلاح",
+     "views": 66
     },
     {
      "embeddable": true,
-     "id": "ZjHguy9VJRE",
-     "published": "2026-08-26T14:38:02+00:00",
-     "title": "انتظروااا برنامج #كلمة_أخيرة مع الإعلامية أمل الحناوي قريبًا على شاشة #ON",
-     "views": 2153
+     "id": "yVMf1D9B7Fg",
+     "published": "2026-09-06",
+     "title": "هل ترامب يقدر يهاجم إيران مرة أخرى في الفترة الحالية؟.. د. حسن سلامة أستاذ العلوم السياسية يجيب",
+     "views": 386
     },
     {
      "embeddable": true,
-     "id": "sKQgTGCMsTY",
-     "published": "2026-08-26T07:47:00+00:00",
-     "title": "حلقة بتاريخ 25 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
-     "views": 1126
+     "id": "yR_IxXUPmVo",
+     "published": "2026-09-06",
+     "title": "حلقة بتاريخ 18 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
+     "views": 742
     },
     {
      "embeddable": true,
-     "id": "b1JGmgC0qrA",
-     "published": "2026-08-25T21:29:54+00:00",
-     "title": "مصر تطلق نموذج ذكاء اصطناعي.. وحوار حول العقوبات الأمريكية على إيران.. حلقة اليوم من #كلمة_أخيرة",
-     "views": 1588
+     "id": "yNA-d5vGECo",
+     "published": "2026-09-06",
+     "title": "شارع النبي دانيال مش على اسم نبي.. فاتن صلاح تكشف مفاجآت عن أصل تسمية كامب شيزار ورأس التين ومحرم بك",
+     "views": 157
     },
     {
      "embeddable": true,
-     "id": "QlkZeupctd8",
-     "published": "2026-08-25T21:20:56+00:00",
-     "title": "كلمة أخيرة - بنك ناصر يعلن تمويل المصروفات الالدراسية لتخفيف على الأسر",
-     "views": 4127
+     "id": "yDj0xSm6x2g",
+     "published": "2026-09-06",
+     "title": "كلمة اخيرة- هل ترامب عايز صفقة مع إيران ولا تسوية؟.. د. حسن سلامة أستاذ العلوم السياسية يجيب",
+     "views": 227
     },
     {
      "embeddable": true,
-     "id": "tQWpvw-ODyE",
-     "published": "2026-08-25T21:14:44+00:00",
-     "title": "حوار مع لواء طيار هشام الحلبي والمحلل السياسي بشير عبدالفتاح والخبير الاقتصادي د. أحمد معطي",
-     "views": 2136
+     "id": "y8dU8rfmtaE",
+     "published": "2026-09-06",
+     "title": "تقرير صندوق النقد على مصر ركز على وثيقة ملكية الدولة..د. محمد معيط المدير التنفيذي بصندوق النقد يوضح",
+     "views": 95
     },
     {
      "embeddable": true,
-     "id": "qjdRo8aaCoc",
-     "published": "2026-08-25T21:09:32+00:00",
-     "title": "كلمة أخيرة - بشير عبد الفتاح: الموقف السياسي لحرب إيران وأمريكا في حالة من الجمود",
-     "views": 3583
+     "id": "y5rtHdxz6M0",
+     "published": "2026-09-06",
+     "title": "كلمة اخيرة- يوم حزين 18 عامل كانوا نازلين ياكلوا عيش ماتوا في حادث أليم  #Shorts",
+     "views": 2000
     }
    ],
    "host": "أمل الحناوي",
@@ -666,7 +666,7 @@
      "id": "fmf4slaea9w",
      "published": "2026-12-05T19:09:23+00:00",
      "title": "الحياة اليوم | لبنى عسل | السبت 5 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 236
+     "views": 256
     },
     {
      "embeddable": true,
@@ -680,7 +680,7 @@
      "id": "SeSdhMmflow",
      "published": "2026-12-02T19:59:48+00:00",
      "title": "تغطية خاصة | محمد شردي | الأربعاء 2 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 805
+     "views": 809
     },
     {
      "embeddable": true,
@@ -756,7 +756,7 @@
      "id": "KXtuhzAt4Dc",
      "published": "2026-11-23T23:59:47+00:00",
      "title": "حديث القاهرة | العالم على حافة التصعيد.. حروب تهدد المنطقة ومستقبل أطفالنا مع الألعاب الإلكترونية",
-     "views": 2270
+     "views": 2271
     },
     {
      "embeddable": true,
@@ -818,42 +818,42 @@
      "id": "IJSf8MU9zPg",
      "published": "2026-12-03T22:00:30+00:00",
      "title": "ويل أحمد في أول ظهور إعلامي مصري.. والسباح زين هشام صاحب الـ3 ميداليات ذهبية | الحلقة الكاملة ",
-     "views": 28468
+     "views": 28496
     },
     {
      "embeddable": true,
      "id": "8eJMPBsp9Nw",
      "published": "2026-12-03T21:30:30+00:00",
      "title": "البطل الاستثنائي زين احمد بعد ماجرب تطبيق ويل احمد",
-     "views": 1222
+     "views": 1213
     },
     {
      "embeddable": true,
      "id": "UmbC1SxkL_c",
      "published": "2026-12-03T21:20:20+00:00",
      "title": " ويل احمد يقدم البطل الاستثنائي زين هشام بعد فوزه بـ ٣ ميداليات ذهب ",
-     "views": 1578
+     "views": 1582
     },
     {
      "embeddable": true,
      "id": "fVODL61UGsI",
      "published": "2026-12-03T21:10:23+00:00",
      "title": " لو مابتعرفش تنام كويس - الفيديو ده ليك من ويل احمد",
-     "views": 772
+     "views": 761
     },
     {
      "embeddable": true,
      "id": "3Atsyen-3IU",
      "published": "2026-12-03T21:00:08+00:00",
      "title": " يعني ايه Whoop ؟ - قصة حب ويل احمد ",
-     "views": 3773
+     "views": 3775
     },
     {
      "embeddable": true,
      "id": "uJBWPkenCHs",
      "published": "2026-12-03T20:50:37+00:00",
      "title": "لكل حد شكك في قدراتك - اسمع من ويل احمد ",
-     "views": 1189
+     "views": 1167
     },
     {
      "embeddable": true,
@@ -867,7 +867,7 @@
      "id": "8hIhi00YlNc",
      "published": "2026-12-03T20:30:17+00:00",
      "title": "لكل حد اتقاله لأ - خد الإلهام من المصري العالمي ويل احمد ",
-     "views": 1352
+     "views": 1342
     }
    ],
    "host": "منى الشاذلي",
@@ -903,50 +903,50 @@
      "embeddable": true,
      "id": "lIWsjHuIews",
      "published": "2026-11-22T20:58:06+00:00",
-     "title": "كل الناس بتتوتر من الثانوية العامة.. إلا محمد شاهين كان في عالم تاني 😅",
+     "title": "Everyone gets stressed out over final exams.. except for Mohamed Shahin, who was in another world 😅",
      "views": 29226
     },
     {
      "embeddable": true,
-     "id": "oOJLsPuhKso",
-     "published": "2026-11-17T01:56:25+00:00",
-     "title": "صناع فيلم \"آخر رقصة في كيبور\" ونجوم منتخب مصر أبطال كأس الخليج في ضيافة صاحبة السعادة",
-     "views": 16548
+     "id": "jUVhrTReqhI",
+     "published": "2026-11-21",
+     "title": "She managed to wean her son in one day.. Star Rahma Ahmed told us the secret 😅",
+     "views": 375000
     },
     {
      "embeddable": true,
-     "id": "T9OPutJhFdY",
-     "published": "2026-11-17T00:20:19+00:00",
-     "title": "\"مابنخافش.. إحنا منتخب مصر\" 🇪🇬❤️ رد كابتن منتخب 2009 على سؤال #صاحبة_السعادة: خايف من منتخب إيه؟",
-     "views": 10250
+     "id": "hlXC1_Imm5I",
+     "published": "2026-11-21",
+     "title": "The way her friends support her is so brutal 😂",
+     "views": 59000
     },
     {
      "embeddable": true,
-     "id": "EHdYERthuxE",
-     "published": "2026-11-17T00:19:56+00:00",
-     "title": "بيتأكد من التزامهم وانضباطهم.. اعرف دور كابتن منتخب مصر 2009 مع اللعيبة ⚽",
-     "views": 7746
+     "id": "gQlQCEeBeSc",
+     "published": "2026-11-21",
+     "title": "Wow, what a prodigy.. Sasa is a genius who knows the world flags better than all of us 🌍",
+     "views": 5600
     },
     {
      "embeddable": true,
-     "id": "d0dBbmHQxHo",
-     "published": "2026-11-17T00:19:32+00:00",
-     "title": "رغم إنه مش بيلعب في مركزه.. لكن إحساسه بالمسؤولية كان الدافع علشان يصلح غلطته في نفس الماتش! ⚽❤️",
-     "views": 8198
+     "id": "cPQvrTJo48o",
+     "published": "2026-11-21",
+     "title": "4",
+     "views": 106000
     },
     {
      "embeddable": true,
-     "id": "TBE-SAfVSrE",
-     "published": "2026-11-17T00:19:19+00:00",
-     "title": "محمد صلاح أسطورة ولاعب مثالي.. من وجهة نظر نجوم منتخب مصر 2009 أبطال كأس الخليج",
-     "views": 11666
+     "id": "bjntWMccOR8",
+     "published": "2026-11-21",
+     "title": "From Faculty of Science to Stardom and Comedy.. Rahma Ahmed Relives University Memories with Her ...",
+     "views": 1800
     },
     {
      "embeddable": true,
-     "id": "9h1891xSLFE",
-     "published": "2026-11-17T00:19:03+00:00",
-     "title": "\"ألعب راجل\".. رد أبطال منتخب مصر مواليد 2009 على سؤال صاحبة السعادة ..بتخافوا على رجليكوا في الملعب؟",
-     "views": 4947
+     "id": "bBdLniou9Co",
+     "published": "2026-11-21",
+     "title": "The Slipper War between Rahma Ahmed and her son 😂",
+     "views": 93000
     }
    ],
    "host": "إسعاد يونس",
@@ -980,31 +980,24 @@
     },
     {
      "embeddable": true,
-     "id": "8yphEqVO9us",
-     "published": "2026-11-30T21:53:35+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء4",
-     "views": 962
+     "id": "ON2Iqq9rxFA",
+     "published": "2026-11-30",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 451 - الجزء3",
+     "views": 8500
     },
     {
      "embeddable": true,
-     "id": "qsiBIGFKotE",
-     "published": "2026-11-30T21:40:12+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء3",
-     "views": 694
+     "id": "GDNt3DyMLg4",
+     "published": "2026-11-23",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 449 - كاملة",
+     "views": 730
     },
     {
      "embeddable": true,
-     "id": "kmPTwWyt4Nk",
-     "published": "2026-11-30T21:40:07+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء2",
-     "views": 394
-    },
-    {
-     "embeddable": true,
-     "id": "y6oBuuHt_vQ",
-     "published": "2026-11-30T21:40:02+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء1",
-     "views": 630
+     "id": "HD9sZqHFoy0",
+     "published": "2026-11-21",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 445 - كاملة",
+     "views": 659
     }
    ],
    "host": "عمرو الليثي",
@@ -1034,56 +1027,56 @@
      "embeddable": true,
      "id": "WkPu_rnVH1U",
      "published": "2026-12-05T15:29:27+00:00",
-     "title": "استعراض لآخر الأخبار.. وحوار مع أبطال \"المشروع الوطني للقراءة\" يكشفون أسرار التتويج",
-     "views": 151
+     "title": "Review of the latest news.. and a conversation with the champions of the \"National Reading Projec...",
+     "views": 157
     },
     {
      "embeddable": true,
      "id": "em8_zHR9E_c",
      "published": "2026-12-05T15:20:43+00:00",
-     "title": "مهاب عبد النبي محمد الحاصل على المركز الأول بالمستوى الفضي في مسابقة المشروع الوطني للقراءة",
+     "title": "Mohab Abdel Nabi Mohamed, First Place Winner at the Silver Level in the National Reading Project ...",
      "views": 46
     },
     {
      "embeddable": true,
      "id": "CtkMLoIunbU",
      "published": "2026-12-05T15:12:08+00:00",
-     "title": "الطالبة شهد عثمان الحاصلة على المركز الأول في مسابقة المشروع الوطني للقراءة: بحب الكتابة الصادقة",
-     "views": 34
+     "title": "Shahd Osman, First Place Winner of the National Reading Project: I Love Honest Writing",
+     "views": 64
     },
     {
      "embeddable": true,
      "id": "hs0X3mg1GnU",
      "published": "2026-12-05T15:01:34+00:00",
-     "title": "أبطال المشروع الوطني للقراءة يكشفون عن كواليس مشاركتهم في المسابقة وفوزهم بالمركز الأول",
+     "title": "Champions of the National Reading Project reveal behind-the-scenes stories of their participation...",
      "views": 43
     },
     {
      "embeddable": true,
      "id": "aVFNJxj6aJU",
      "published": "2026-12-05T14:49:28+00:00",
-     "title": "مشكلة لراجل بيشتكي من ست بتضيع فلوسها على اللبس الغالي.. إيمان عز الدين ادتله درس كبير",
-     "views": 595
+     "title": "A man complains about a woman who wastes her money on expensive clothes... Eman Ezz El-Din gave h...",
+     "views": 611
     },
     {
      "embeddable": true,
      "id": "YzYKrKmxiKM",
      "published": "2026-12-05T14:38:38+00:00",
-     "title": "تحذير من أمطار رعدية ورياح..تعرف على التفاصيل من د. محمود القياتي المتنبئ الجوي بهيئة الأرصاد الجوية",
-     "views": 3976
+     "title": "Warning of Thunderstorms and Winds.. Get the Details from Dr. Mahmoud El-Qayati, Meteorologist at...",
+     "views": 4014
     },
     {
      "embeddable": true,
      "id": "PrHDn2hPk48",
      "published": "2026-12-05T14:35:10+00:00",
-     "title": "وزيرة التضامن تعلن فتح باب التقديم لمسابقة الأم المثالية 2027",
+     "title": "Minister of Social Solidarity Announces Applications Open for 2027 Ideal Mother Award",
      "views": 27
     },
     {
      "embeddable": true,
      "id": "ODC50tqFm3Q",
      "published": "2026-12-05T14:31:15+00:00",
-     "title": "شركة ELC لتجميع شاشات التلفزيون قصة نجاح وحلم تحقق في المنطقة الاستثمارية بميت غمر",
+     "title": "ELC TV Assembly Company: A Success Story and a Dream Realized in the Mit Ghamr Investment Zone",
      "views": 29
     }
    ],
@@ -1114,14 +1107,14 @@
      "id": "CsIGYlHm8t4",
      "published": "2026-12-05T21:00:39+00:00",
      "title": "في حوار خاص.. آنا بيردي تكشف ملامح استراتيجية البنك الدولي للشؤون العملياتية",
-     "views": 18
+     "views": 20
     },
     {
      "embeddable": true,
      "id": "p8Xxlt-5Dn8",
      "published": "2026-12-05T20:29:29+00:00",
      "title": "لبنان في أزمة: حزب الله يصعّد وحكومته بين التراجع والفوضى.. العميد سعيد  قزح يوضح التفاصيل",
-     "views": 27
+     "views": 36
     },
     {
      "embeddable": true,
@@ -1149,14 +1142,14 @@
      "id": "g9tC7aoGAyY",
      "published": "2026-12-04T22:17:13+00:00",
      "title": "لماذا تغرق بعض المدن الجديدة سنويًا في المطر والمناطق القديمة لأ؟ | الصورة | الجمعة 4 ديسمبر 2026",
-     "views": 3130
+     "views": 3131
     },
     {
      "embeddable": true,
      "id": "dWnI3Ygd96o",
      "published": "2026-12-04T21:44:02+00:00",
      "title": "الاستجابة بطيئة.. مصدر مقرب من الكينج محمد منير يكشف لـ الصورة تفاصيل حالته الصحية",
-     "views": 2133
+     "views": 2137
     },
     {
      "embeddable": true,
@@ -1191,14 +1184,14 @@
      "id": "wtsAUi31Z4g",
      "published": "2026-12-05T14:00:00+00:00",
      "title": "ما الذي تغيّر في نظرة الرجال إلى مظهرهم خلال خمس سنوات؟ الإجابة في ما يقوله 36% منهم",
-     "views": 344
+     "views": 347
     },
     {
      "embeddable": true,
      "id": "IWkKE6eWqFo",
      "published": "2026-12-05T11:00:34+00:00",
      "title": "ما هو مكرر الربحية؟",
-     "views": 612
+     "views": 629
     },
     {
      "embeddable": true,
@@ -1279,21 +1272,21 @@
      "id": "nl8s4s7KDvk",
      "published": "2026-12-04T18:04:16+00:00",
      "title": "ترمب: جينسن هوانغ هو الأذكى وسأكره رؤية ما قد يحدث لإنفيديا بدونه",
-     "views": 1919
+     "views": 1924
     },
     {
      "embeddable": true,
      "id": "ML0uMKhruf4",
      "published": "2026-12-04T13:54:33+00:00",
      "title": "إجابات غير مباشرة لهوانغ خلال استجوابه بشأن علاقاته بالمسؤولين الصينيين",
-     "views": 2545
+     "views": 2542
     },
     {
      "embeddable": true,
      "id": "54XMaNGGLW8",
      "published": "2026-12-04T12:54:10+00:00",
-     "title": "جينسن هوانغ أسئلة ساخرة واعترافات مثيرة في شهادته أمام الكونغرس",
-     "views": 11341
+     "title": "Jensen Huang: Sarcastic Questions and Sensational Admissions in His Congressional Testimony",
+     "views": 11390
     },
     {
      "embeddable": true,
@@ -1306,7 +1299,7 @@
      "embeddable": true,
      "id": "mUs83UvU_E8",
      "published": "2026-12-04T09:44:24+00:00",
-     "title": "الذكاء الاصطناعي يهدد بفك أنظمة التشفير والحماية",
+     "title": "AI Threatens to Crack Encryption and Security Systems",
      "views": 1833
     },
     {
@@ -1314,7 +1307,7 @@
      "id": "PTkqVOj1u3I",
      "published": "2026-12-04T08:25:42+00:00",
      "title": "ميتا تواجه غرامة أوروبية محتملة بسبب الإعلانات الاحتيالية على فيسبوك",
-     "views": 852
+     "views": 853
     },
     {
      "embeddable": true,
@@ -1438,14 +1431,14 @@
      "id": "4dxNhypGqgs",
      "published": "2026-12-05T21:19:12+00:00",
      "title": "ماذا يعني القاموس الإشاري الرسمي؟.. فيروز الجوهري مسؤولة ترجمة لغة الإشارة تجيب",
-     "views": 1
+     "views": 2
     },
     {
      "embeddable": true,
      "id": "cBJfAH4R9yU",
      "published": "2026-12-05T21:18:48+00:00",
      "title": "كيف توصلتم إلى كلمات مشتركة يفهمها الجميع رغم اختلاف لغة الإشارة؟.. فيروز الجوهري توضح",
-     "views": 1
+     "views": 2
     },
     {
      "embeddable": true,
@@ -1459,7 +1452,7 @@
      "id": "Qz1Io5O8TRo",
      "published": "2026-12-05T21:18:19+00:00",
      "title": "«كورونا مكانش ليه إشارة».. فيروز الجوهري تكشف كيف جرى ابتكار إشارة للفيروس خلال 24 ساعة",
-     "views": 2
+     "views": 3
     },
     {
      "embeddable": true,
@@ -1473,20 +1466,20 @@
      "id": "a-Q-9q7zEoo",
      "published": "2026-12-05T21:15:38+00:00",
      "title": "موجز أخبار الـ11 مساء مع بهيرة الشافعي",
-     "views": 7
+     "views": 8
     },
     {
      "embeddable": true,
      "id": "VhBr3xMJvQw",
      "published": "2026-12-05T21:07:02+00:00",
      "title": "ماذا حدث في الفترة الأخيرة أدى إلي زيادة أسعار البطاطس؟… حاتم النجيب يوضح",
-     "views": 14
+     "views": 20
     },
     {
      "embeddable": true,
      "id": "Fj-DFZoVls8",
      "published": "2026-12-05T21:05:37+00:00",
-     "title": "د. محمود سامي: أغسطس وسبتمبر موعد زراعة الموسم الجديد للبطاطس.. والتغيرات الجوية تؤخر بعض المزارعين",
+     "title": "Dr. Mahmoud Sami: August and September are the planting dates for the new potato season.. and wea...",
      "views": 1
     }
    ],
@@ -1515,56 +1508,56 @@
      "id": "8Hl15gsdSEQ",
      "published": "2026-12-05T19:12:07+00:00",
      "title": "تعمير - مع رانيا الشامي | السبت 5 ديسمبر  2026 | الحلقة الكاملة",
-     "views": 123
+     "views": 134
     },
     {
      "embeddable": true,
      "id": "uDOOymhEhdw",
      "published": "2026-12-05T18:49:37+00:00",
      "title": "تعمير - التمويل العقاري ودوره في تنشيط السوق العقاري ودعم الاقتصاد الوطني ولقاء مع أ/أيمن عبد المجيد",
-     "views": 149
+     "views": 150
     },
     {
      "embeddable": true,
      "id": "zWqO0Ds3ggg",
      "published": "2026-12-05T18:48:35+00:00",
      "title": "تعمير - إزاي كان شكل التمويل العقاري في نهاية 2026؟ اعرف الإجابة من أ/أيمن عبد المجيد",
-     "views": 456
+     "views": 475
     },
     {
      "embeddable": true,
      "id": "xoZgbDcAMew",
      "published": "2026-12-05T18:46:29+00:00",
      "title": "تعمير - اعرف إزاي ممكن يتم رفع نسبة التمويل العقاري من أ/أيمن عبد المجيد",
-     "views": 148
+     "views": 166
     },
     {
      "embeddable": true,
      "id": "1JC_RFFYQNo",
      "published": "2026-12-05T18:26:38+00:00",
      "title": "تعمير - أ/أيمن عبد المجيد: شروط التمويل العقاري وآلياته أصبحت في منتهى السهولة",
-     "views": 188
+     "views": 191
     },
     {
      "embeddable": true,
      "id": "sq_hawb_D2Q",
      "published": "2026-12-05T18:19:46+00:00",
      "title": "تعمير - اعرف مميزات الحساب الضامن من أ/أيمن عبد المجيد",
-     "views": 173
+     "views": 179
     },
     {
      "embeddable": true,
      "id": "-H1MOipueZg",
      "published": "2026-12-05T18:16:18+00:00",
      "title": "تعمير - بعد تراجع معدلات التصدير.. صناعة الأسمنت بين الطموحات والتحديات ولقاء مع أ/حسن جبري",
-     "views": 107
+     "views": 115
     },
     {
      "embeddable": true,
      "id": "hYRn8XXhKjI",
      "published": "2026-12-05T17:59:40+00:00",
      "title": "تعمير - هل تراجع التصدير أثر على شركات الأسمنت؟ اعرف الإجابة من أ/حسن جبري",
-     "views": 147
+     "views": 150
     }
    ],
    "host": null,
@@ -1591,57 +1584,57 @@
      "embeddable": true,
      "id": "AlbTTP-NSik",
      "published": "2026-12-05T21:15:23+00:00",
-     "title": "أمسية ثقافية | من رابعة ابتدائي للدكتوراه.. د. تحية شمس الدين تشرح شروط الالتحاق بمعهد الكونسرفتوار",
-     "views": 7
+     "title": "Cultural Evening | From 4th Grade to PhD.. Dr. Tahia Shams El-Din Explains the Admission Requirem...",
+     "views": 11
     },
     {
      "embeddable": true,
      "id": "BXsdQN8zfV4",
      "published": "2026-12-05T21:09:21+00:00",
-     "title": "الله يا شيخ محمد متع حواسك بتلاوة رائعة مع نجم الموسم الأول من \"دولة التلاوة\"محمد أبو العلا العتموني",
-     "views": 123
+     "title": "God, Sheikh Muhammad! Treat your senses to a wonderful recitation with the star of the first seas...",
+     "views": 181
     },
     {
      "embeddable": true,
      "id": "dpRXN0XxKVo",
      "published": "2026-12-05T21:01:03+00:00",
      "title": "دولة التلاوة | حلقة جديدة من \"دولة التلاوة\".. لاكتشاف أجمل الأصوات في تلاوة القرآن الكريم",
-     "views": 27
+     "views": 30
     },
     {
      "embeddable": true,
      "id": "DxuGudj0VeM",
      "published": "2026-12-05T20:53:30+00:00",
-     "title": "دولة التلاوة | لحظة تعلو فيها الأنفاس اللجنة لازم تختار بين عبد الرحمن عبد اللاه وأحمد أشرف",
-     "views": 137
+     "title": "State of Recitation | A moment of bated breath: the committee must choose between Abdel Rahman Ab...",
+     "views": 157
     },
     {
      "embeddable": true,
      "id": "NijaV2tiDHE",
      "published": "2026-12-05T20:47:16+00:00",
-     "title": "دولة التلاوة | اللحظة الحاسمة درجات لجنة التحكيم ومين هيكمل ومين هيخرج!",
-     "views": 387
+     "title": "The Realm of Recitation | The Decisive Moment: Jury Scores, Who Stays and Who Goes!",
+     "views": 431
     },
     {
      "embeddable": true,
      "id": "yGiC--CK5es",
      "published": "2026-12-05T20:34:56+00:00",
-     "title": "دولة التلاوة| تلاوة جميلة أحكاماً وصوتاً أحمد أشرف تفوق على المرة اللي فاتت بتلاوة نالت إعجاب اللجنة",
-     "views": 162
+     "title": "The State of Recitation | A beautiful recitation in both tajweed and voice; Ahmed Ashraf surpasse...",
+     "views": 171
     },
     {
      "embeddable": true,
      "id": "025jzwluTas",
      "published": "2026-12-05T20:22:30+00:00",
-     "title": "دولة التلاوة | متشبع بمدرسة الشيخ المنشاوي ربيع إسماعيل خطاب قدم تلاوة تلامس القلوب والحواس",
-     "views": 158
+     "title": "State of Quranic Recitation | Influenced by the Sheikh Al-Minshawi School, Rabie Ismail Khattab d...",
+     "views": 165
     },
     {
      "embeddable": true,
      "id": "JVp_OSpaCS0",
      "published": "2026-12-05T20:05:19+00:00",
-     "title": "دولة التلاوة | مفاجأة رائعة محمد أبو العلا العتموني نجم الموسم الأول رجع لكرسي \"دولة التلاوة\"",
-     "views": 664
+     "title": "Dawlat Al-Tilawa | A Wonderful Surprise: Mohamed Abu Al-Ela Al-Atamouni, Star of Season One, Retu...",
+     "views": 695
     }
    ],
    "host": null,
@@ -1666,59 +1659,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "Ohj9BZbU-hw",
-     "published": "2026-12-05T19:28:30+00:00",
-     "title": "ست ستات - \"الفنانة ألفت عمر في ضيافة \"ست ستات\"\"| السبت 5/12/2026 | الحلقة الكاملة",
-     "views": 84
+     "id": "nHDw_Qdt3P0",
+     "published": "2026-12-05T21:29:04+00:00",
+     "title": "الكابتن - علاء عزت: ركلة جزاء الزمالك أمام المولودية لم يحسب مثلها في مصر بلقطة محمود وفا الشهيرة",
+     "views": 6
     },
     {
      "embeddable": true,
-     "id": "DDQ_o_o5jcI",
-     "published": "2026-12-05T16:24:43+00:00",
-     "title": "ست ستات - لقاء خاص مع الفنانة ألفت عمر في ضيافة سالي شاهين",
-     "views": 747
+     "id": "eitjzlz4ilI",
+     "published": "2026-12-05T21:21:44+00:00",
+     "title": "El Captain - Shady Eissa: Zamalek has not paid 50% of the players' dues",
+     "views": 5
     },
     {
      "embeddable": true,
-     "id": "zBQ9STh8sAA",
-     "published": "2026-12-05T16:24:34+00:00",
-     "title": "ست ستات - الناس بتتجوز ليه؟ المايسترو محمد وهيدي يجيب",
-     "views": 266
+     "id": "bMHOBjdjQAo",
+     "published": "2026-12-05T21:21:08+00:00",
+     "title": "Captain - Maher Gharib: Congratulations Is Not Enough, Zamalek Is Defying Logic",
+     "views": 8
     },
     {
      "embeddable": true,
-     "id": "624OJfbMGnU",
-     "published": "2026-12-05T16:17:28+00:00",
-     "title": "ست ستات - مش هتصدقوا الـ؛ AI قال إيه عن كلام الفنانة ألفت عمر",
-     "views": 634
+     "id": "7dyi7omVqxk",
+     "published": "2026-12-05T21:20:05+00:00",
+     "title": "الكابتن - تعليق محمد جمال وأحمد كانو على لقطة شيكو بانزا في مباراة مولودية الجزائر",
+     "views": 15
     },
     {
      "embeddable": true,
-     "id": "zWFESxz6aRA",
-     "published": "2026-12-05T14:29:09+00:00",
-     "title": "اليوم \"الجماعة الإرهابية تستغل أزمة الأمطار في التجمع  | السبت 5/12/2026 | الحلقة الكاملة",
-     "views": 355
+     "id": "JIG3ftM1imU",
+     "published": "2026-12-05T21:19:31+00:00",
+     "title": "Captain Ahmed Kano: Abdallah El-Said has the intelligence to play 95 minutes at this age",
+     "views": 3
     },
     {
      "embeddable": true,
-     "id": "v1dzM-2VBJI",
-     "published": "2026-12-05T14:24:39+00:00",
-     "title": "اليوم - مجلس الوزراء يعلن إرشادات للتعامل مع حالات احتجاز السيارات بمياه الأمطار",
-     "views": 124
+     "id": "sVcgd2Z2KsM",
+     "published": "2026-12-05T21:18:36+00:00",
+     "title": "The Captain - Mohamed Gamal comments on Moetamad Gamal's performance in the CAF Champions League",
+     "views": 4
     },
     {
      "embeddable": true,
-     "id": "V9_skwAoXCg",
-     "published": "2026-12-05T14:22:38+00:00",
-     "title": "اليوم - أمطار غزيرة ورعدية على عدد من المحافظات متابعة تطورات حالة الطقس وتحذيرات الأرصاد",
-     "views": 369
+     "id": "vaMfDrsn_DY",
+     "published": "2026-12-05T21:17:57+00:00",
+     "title": "الكابتن - الخطيب يستضيف حسين أمين لاعب الأهلي السابق ويدعمه في موقفه",
+     "views": 8
     },
     {
      "embeddable": true,
-     "id": "pIWAwMtI1nU",
-     "published": "2026-12-05T14:22:09+00:00",
-     "title": "العمل والسعي والتوكل على الله.. من أهم مفاتيح الرزق والبركة 👌🏻",
-     "views": 235
+     "id": "_WjRQoh3zSQ",
+     "published": "2026-12-05T21:17:13+00:00",
+     "title": "The Captain reveals the most likely timing for hosting the Egyptian Super Cup",
+     "views": 0
     }
    ],
    "host": null,
@@ -1746,49 +1739,49 @@
      "id": "IngQTpmS1ko",
      "published": "2026-12-05T21:00:44+00:00",
      "title": "استقبال حافل .. لحظة وصول تامر عاشور إلى حفل الفسطاط الشتوي",
-     "views": 25
+     "views": 32
     },
     {
      "embeddable": true,
      "id": "C--SCtFvIPs",
      "published": "2026-12-05T20:11:03+00:00",
      "title": "عاجل .. تعطيل الدراسة غدًا بجميع مدارس الأسكندرية",
-     "views": 616
+     "views": 660
     },
     {
      "embeddable": true,
      "id": "6WsTKHGeISo",
      "published": "2026-12-05T18:11:58+00:00",
      "title": "زيادة المعاشات ١٥٪؜ .. ما حقيقة القرار ؟",
-     "views": 1862
+     "views": 1910
     },
     {
      "embeddable": true,
      "id": "7DhTybEqXHU",
      "published": "2026-12-05T17:52:32+00:00",
      "title": "استعدادًا للعيد القومي للأقصر   إسنا تواصل أعمال رصف وتطوير كورنيش النيل لإضفاء مظهر حضاري يليق بأها",
-     "views": 439
+     "views": 446
     },
     {
      "embeddable": true,
      "id": "RKUmbQDpPW8",
      "published": "2026-12-05T17:51:21+00:00",
      "title": "بيوتنا غرقانة في الصرف الصحي ومحدش حاسس بينا .. صرخة أهالي بلوكات شلقان بالقناطر : إحنا في كارثة",
-     "views": 542
+     "views": 547
     },
     {
      "embeddable": true,
      "id": "iLzDvIrkub4",
      "published": "2026-12-05T17:49:31+00:00",
      "title": "متحاملا على نفسه   محافظ بورسعيد خلال جولات تفقدية رغم ظهور الكانولا الطبية فى يده",
-     "views": 407
+     "views": 420
     },
     {
      "embeddable": true,
      "id": "t4iY5MHxV6U",
      "published": "2026-12-05T17:36:03+00:00",
      "title": "سكرتير عام محافظة مطروح  جهود كبيرة ساهمت في السيطرة على تجمعات مياه الأمطار بالشوارع",
-     "views": 198
+     "views": 201
     },
     {
      "embeddable": true,
@@ -1823,14 +1816,14 @@
      "id": "Qc-hU9mIS1g",
      "published": "2026-12-05T20:57:30+00:00",
      "title": "🔴 بث مباشر.. الحلقة الثامنة من دولة التلاوة الموسم الثاني مع الحناجر الذهبية في تلاوة القرآن الكريم",
-     "views": 35019
+     "views": 39854
     },
     {
      "embeddable": true,
      "id": "fycLVWor0f0",
      "published": "2026-12-05T20:53:37+00:00",
      "title": "دولة التلاوة - المنافسة الشريفة بين أحمد أشرف وعبد الرحمن عبد اللاه🤍.. يا ترى مين هيكمل👇",
-     "views": 36
+     "views": 40
     },
     {
      "embeddable": true,
@@ -1844,35 +1837,35 @@
      "id": "OlTmc2GBUSg",
      "published": "2026-12-05T20:45:22+00:00",
      "title": "اللحظة الفارقة في \"دولة التلاوة\"✨.. تعالوا نشوف لجنة التحكيم هتختار مين من المتسابقين☝️",
-     "views": 123
+     "views": 140
     },
     {
      "embeddable": true,
      "id": "663OvtL4Jxs",
      "published": "2026-12-05T20:30:23+00:00",
      "title": "دولة التلاوة الموسم الثاني | آية عبد الرحمن | 5 ديسمبر 2026 | الحلقة الكاملة | حلقة رقم 8",
-     "views": 3095
+     "views": 3383
     },
     {
      "embeddable": true,
      "id": "xWNN_QdSZNY",
      "published": "2026-12-05T20:30:09+00:00",
      "title": "دولة التلاوة - تلاوة رائعة وصوت نقي للمتسابق أحمد أشرف سرور في تلاوة جزء من سورة \"إبراهيم\"✨",
-     "views": 119
+     "views": 124
     },
     {
      "embeddable": true,
      "id": "yZnPPpuK51c",
      "published": "2026-12-05T20:15:31+00:00",
      "title": "صوت له سحر خاص✨.. المتسابق ربيع إسماعيل خطاب بأداء أكثر من رائع يتألق بتلاوة جزء من سورة \"الشورى\"🤍",
-     "views": 279
+     "views": 286
     },
     {
      "embeddable": true,
      "id": "AVY0YWgH0-E",
      "published": "2026-12-05T20:05:19+00:00",
      "title": "دولة التلاوة - مفيش أجمل من كدة🤍",
-     "views": 293
+     "views": 297
     }
    ],
    "host": null,
@@ -1897,6 +1890,34 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "mBeBXBabGZM",
+     "published": "2026-12-05T21:29:15+00:00",
+     "title": "محلل سياسي لبناني محمد سعيد الرز: احتجاجات أنصار حزب الله في لبنان تتجه لمزيد من التصعيد",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "qhZZq4GHVjo",
+     "published": "2026-12-05T21:28:38+00:00",
+     "title": "التنمية المستدامة في صدارة الاهتمام.. اجتماع إقليمي في الأردن يناقش مستقبل الاقتصاد الأخضر",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "mnRIMj0a2jc",
+     "published": "2026-12-05T21:27:43+00:00",
+     "title": "Lebanese Political Analyst: Beirut Protests Are a Pressure Tactic by Hezbollah to Oust the Lebane...",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "J6R3Pr9eGYA",
+     "published": "2026-12-05T21:26:51+00:00",
+     "title": "خبير عسكري: الاحتلال الإسرائيلي يحتل خُمس مساحة لبنان.. وحزب الله حرم تل أبيب من 3 اختراقات",
+     "views": 0
+    },
+    {
+     "embeddable": true,
      "id": "H-O1HPRyV1o",
      "published": "2026-12-05T21:25:58+00:00",
      "title": "ما يتجاوز التلوث التقليدي.. تحذيرات من «إبادة بيئية» تهدد حياة النازحين في غزة| المستقبل الأخضر",
@@ -1907,49 +1928,21 @@
      "id": "4ur90TSrjyE",
      "published": "2026-12-05T21:24:33+00:00",
      "title": "من الجفاف إلى الفيضانات.. ظاهرة النينيو تعيد تشكيل خريطة التهديدات المناخية عالميًا| المستقبل الأخضر",
-     "views": 0
+     "views": 4
     },
     {
      "embeddable": true,
      "id": "Nu1NkFwX4-g",
      "published": "2026-12-05T21:23:11+00:00",
-     "title": "النينيو.. خطر يهدد العالم | شرح تفصيلي مع حبيبة عمر",
-     "views": 2
+     "title": "El Niño: A Global Threat | A Detailed Explanation with Habiba Omar",
+     "views": 4
     },
     {
      "embeddable": true,
      "id": "UVD6N6xIwos",
      "published": "2026-12-05T20:57:15+00:00",
-     "title": "خبير في الاقتصاد الدائري: الاجتماع الإقليمي في الأردن يهدف لتعزيز الاقتصاد الأخضر وسط صراعات المنطقة",
-     "views": 16
-    },
-    {
-     "embeddable": true,
-     "id": "OO-VQNSmHwk",
-     "published": "2026-12-05T20:54:20+00:00",
-     "title": "في مشهد غير مألوف.. جنود بأسلحتهم يعتلون سيارة رئيس مالاوي",
-     "views": 72
-    },
-    {
-     "embeddable": true,
-     "id": "xnm7pWK64aU",
-     "published": "2026-12-05T20:53:19+00:00",
-     "title": "«لا أعرف» و«لا أذكر».. شهادة جنسن هوانج تثير غضب مشرعين أمريكيين",
-     "views": 20
-    },
-    {
-     "embeddable": true,
-     "id": "7qCQwHxRKNM",
-     "published": "2026-12-05T20:51:43+00:00",
-     "title": "الأردن يستضيف الاجتماع الإقليمي الثالث حول الاقتصاد الأخضر والدائري",
-     "views": 9
-    },
-    {
-     "embeddable": true,
-     "id": "uw0vjM3hbuo",
-     "published": "2026-12-05T20:50:43+00:00",
-     "title": "تفاصيل تحطم مقاتلة أمريكية إف 16  بالقرب من مضيق هرمز",
-     "views": 44
+     "title": "Circular Economy Expert: Regional Meeting in Jordan Aims to Promote Green Economy Amid Regional C...",
+     "views": 21
     }
    ],
    "host": null,
@@ -1978,59 +1971,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "twsyZNiFb88",
+     "published": "2026-12-05T21:28:06+00:00",
+     "title": "مداخلة..أكرم سربوى - خبير عسكرى",
+     "views": 1
+    },
+    {
+     "embeddable": true,
+     "id": "M1-v93pyrGI",
+     "published": "2026-12-05T21:26:57+00:00",
+     "title": "وزير الخارجية يبحث مع نظرائه القطرى, الباكستانى والإيرانى خفض التصعيد بين واشنطن وطهران | من القاهرة",
+     "views": 0
+    },
+    {
+     "embeddable": true,
      "id": "Yj9ZhHNpcJc",
      "published": "2026-12-05T20:01:27+00:00",
-     "title": "عميد نضال زهوي خبير استراتيجي",
+     "title": "Brigadier General Nidal Zuhour, Strategic Expert",
      "views": 4
     },
     {
      "embeddable": true,
      "id": "CP30QVn7llE",
      "published": "2026-12-05T19:59:09+00:00",
-     "title": "مواجهه سياسيه مفتوحه بين الحكومه اللبنانيه وحسب الله وسط مخاوف من صدام مع الجيش |ساعه اخباريه",
-     "views": 5
+     "title": "Open Political Confrontation Between the Lebanese Government and Hezbollah Amid Fears of Clashes ...",
+     "views": 6
     },
     {
      "embeddable": true,
      "id": "rlbOv7XH17o",
      "published": "2026-12-05T18:44:55+00:00",
-     "title": "إعلام غزة : 103 آلاف خيمة غرقتها الأمطار وسط تضرر مئات الآلاف من النازحين",
-     "views": 32
+     "title": "Gaza Media Office: 103,000 Tents Flooded by Rain, Leaving Hundreds of Thousands of Displaced Peop...",
+     "views": 37
     },
     {
      "embeddable": true,
      "id": "TagrMFpWHWE",
      "published": "2026-12-05T18:42:05+00:00",
-     "title": "العميد ناجي ملاعب : الاحتجاجات وقطع الطرق لن تثني الحكومة اللبنانية عن قرارها السيادي",
-     "views": 54
+     "title": "Brigadier General Naji Malaeb: Protests and road closures will not deter the Lebanese government ...",
+     "views": 56
     },
     {
      "embeddable": true,
      "id": "87isPRh61m0",
      "published": "2026-12-05T18:36:51+00:00",
-     "title": "خالد العيسوي : المواجهات في اليمن قد تطول والتحالف قد يتخذ موقفاً أكثر هجوماً إذا تصاعد الخطر",
-     "views": 53
+     "title": "Khaled Al-Issawi: Clashes in Yemen May Drag On, and the Coalition Could Take a More Offensive Sta...",
+     "views": 57
     },
     {
      "embeddable": true,
      "id": "hV9wFO8le6M",
      "published": "2026-12-05T18:31:15+00:00",
-     "title": "غاره تستهدف معسكر الحفا في صنعاء ودوي 5 انفجارات",
-     "views": 4231
-    },
-    {
-     "embeddable": true,
-     "id": "J5UriXTXiek",
-     "published": "2026-12-05T18:28:00+00:00",
-     "title": "د. أريج جبر : عجز دولي عن احتواء التصعيد الأمريكي الإيراني وصراع استنزاف مستمر",
-     "views": 37
-    },
-    {
-     "embeddable": true,
-     "id": "QG5BSbsZbRc",
-     "published": "2026-12-05T18:21:54+00:00",
-     "title": "ترامب يلوح بضربة جديدة ضد طهران حال تعثر الاتفاق ويعلن تدمير 90% من مصانع السلاح الإيرانية",
-     "views": 32
+     "title": "Airstrike targets Al-Hafa camp in Sanaa, 5 explosions heard",
+     "views": 4459
     }
    ],
    "host": null,
