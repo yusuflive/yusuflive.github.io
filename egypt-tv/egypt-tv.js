@@ -231,7 +231,7 @@
       try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'loadVideoById', args: [e.id] }), '*'); }
       catch (err) { failWith(e, 'تعذّر تشغيل الحلقة التالية تلقائيا.'); return; }
       clearTimeout(ap.timer);
-      ap.timer = setTimeout(function () { if (!ap.saw && cur.id === e.id) failWith(e, 'الحلقة التالية لم تبدأ. قد يكون المتصفح منع التشغيل التلقائي (اضغط تشغيل على المشغل) أو المصدر غير متاح. لم تتم محاولة أخرى تلقائيا.'); }, 15000);
+      ap.timer = setTimeout(function () { if (!ap.saw && cur.id === e.id) failWith(e, 'الحلقة التالية لم تبدأ بعد. قد يكون هناك إعلان قبل الفيديو، أو منع التشغيل التلقائي من المتصفح (اضغط تشغيل على المشغل)، أو المصدر غير متاح. لم تتم محاولة أخرى تلقائيا.'); }, 15000);
     }
     function onOnline() { if (modal && ap.offlineWait && ap.failEp && ap.tries < MAXTRY) { ap.offlineWait = false; retryFail(); } }
     window.addEventListener('online', onOnline);
