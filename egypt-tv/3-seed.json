@@ -1,0 +1,452 @@
+{
+ "_readme": "ملف المصدر اليدوي. لإضافة برنامج: أضف عنصرا في shows ثم شغّل scripts/update_egypt_tv.py. لا تكتب معرفات يوتيوب يدويا: استخدم رابط القناة (handle) وسيتحقق السكربت من الاسم.",
+ "categories": [
+  {
+   "id": "political",
+   "label": "سياسة وحوار"
+  },
+  {
+   "id": "social",
+   "label": "اجتماعي ومنوعات"
+  },
+  {
+   "id": "economy",
+   "label": "اقتصاد"
+  },
+  {
+   "id": "news",
+   "label": "قنوات إخبارية"
+  }
+ ],
+ "channels": [
+  {
+   "id": "cbc",
+   "name": "CBC مصر",
+   "url": "https://www.youtube.com/@cbcegypt",
+   "expectTitle": "CBC Egypt",
+   "expectLinks": [
+    "facebook.com/CBCEgypt"
+   ],
+   "live": true
+  },
+  {
+   "id": "on",
+   "name": "ON",
+   "url": "https://www.youtube.com/@ONtv",
+   "expectTitle": "ON",
+   "live": true
+  },
+  {
+   "id": "dmc",
+   "name": "dmc",
+   "url": "https://www.youtube.com/@dmctveg",
+   "expectTitle": "dmc",
+   "expectLinks": [
+    "facebook.com/dmctv"
+   ],
+   "live": true
+  },
+  {
+   "id": "extra",
+   "name": "إكسترا نيوز",
+   "url": "https://www.youtube.com/c/eXtranews",
+   "expectTitle": "eXtra news",
+   "live": true
+  },
+  {
+   "id": "sada",
+   "name": "صدى البلد",
+   "url": "https://www.youtube.com/c/ElBaladOfficial",
+   "expectTitle": "صدى البلد",
+   "expectLinks": [
+    "elbalad.news"
+   ],
+   "live": true
+  },
+  {
+   "id": "hayah",
+   "name": "الحياة",
+   "url": "https://www.youtube.com/AlHayahTVNetwork",
+   "expectTitle": "Alhayah TV Network",
+   "expectLinks": [
+    "facebook.com/AlHayah1TV"
+   ],
+   "live": true
+  },
+  {
+   "id": "qahera",
+   "name": "القاهرة الإخبارية",
+   "url": "https://www.youtube.com/channel/UCktyejXTxWaKfrgp1Oq7CMQ",
+   "expectTitle": "AlQahera News",
+   "live": true
+  },
+  {
+   "id": "nile",
+   "name": "النيل للأخبار",
+   "url": "https://www.youtube.com/@NileNewsTVChannel",
+   "expectTitle": "Nile News",
+   "expectLinks": [
+    "nile.eg"
+   ],
+   "live": true
+  },
+  {
+   "id": "cnbc",
+   "name": "CNBC عربية",
+   "url": "https://www.youtube.com/@cnbcarabiaTV",
+   "expectTitle": "CNBC Arabia",
+   "live": true
+  },
+  {
+   "id": "arabiyabiz",
+   "name": "العربية Business",
+   "url": "https://www.youtube.com/@AlArabiyaBusiness",
+   "expectTitle": "العربية Business",
+   "expectLinks": [
+    "alarabiya.net"
+   ],
+   "live": true
+  },
+  {
+   "id": "mbcmasr",
+   "name": "MBC مصر",
+   "url": "https://www.youtube.com/@MBCMASRtv",
+   "expectTitle": "MBC",
+   "expectLinks": [
+    "mbc.net"
+   ],
+   "live": true
+  },
+  {
+   "id": "nahar",
+   "name": "النهار",
+   "url": "https://www.youtube.com/@alnahareg",
+   "expectTitle": "Al Nahar",
+   "live": true
+  },
+  {
+   "id": "cairopeople",
+   "name": "القاهرة والناس",
+   "url": "https://www.youtube.com/channel/UCzWdc0aUo0IDk5ysLrt04hw",
+   "expectTitle": "القاهرة والناس",
+   "expectLinks": [
+    "alkaherawalnas.com"
+   ],
+   "live": true
+  }
+ ],
+ "shows": [
+  {
+   "id": "elhekaya",
+   "name": "الحكاية",
+   "host": "عمرو أديب",
+   "category": "political",
+   "tv": "mbcmasr",
+   "yt": {
+    "url": "https://www.youtube.com/@Elhekayashow",
+    "expectTitle": "الحكاية",
+    "expectLinks": [
+     "mbc.net/ar/programs/el-hekaya"
+    ]
+   },
+   "sources": [
+    "وصف القناة الرسمية: برنامج الحكاية لعمرو أديب على MBC مصر"
+   ]
+  },
+  {
+   "id": "yehdoth",
+   "name": "يحدث في مصر",
+   "host": "شريف عامر",
+   "category": "political",
+   "tv": "mbcmasr",
+   "yt": {
+    "useTv": true,
+    "playlistMatch": "^يحدث في مصر"
+   },
+   "sources": [
+    "https://www.vetogate.com/5721916"
+   ]
+  },
+  {
+   "id": "ala-mas2ulity",
+   "name": "على مسئوليتي",
+   "host": "أحمد موسى",
+   "category": "political",
+   "tv": "sada",
+   "yt": {
+    "url": "https://www.youtube.com/channel/UCvCujaBHfOVexZnRctRreZQ",
+    "expectTitle": "على مسئوليتي",
+    "expectLinks": [
+     "elbaladtv.net"
+    ]
+   },
+   "sources": [
+    "وصف القناة: برنامج يقدمه أحمد موسى، ويربط بقناة صدى البلد"
+   ]
+  },
+  {
+   "id": "kelma-akhira",
+   "name": "كلمة أخيرة",
+   "host": "أمل الحناوي",
+   "hostNote": "تقدمه أمل الحناوي منذ الموسم الجديد (أغسطس 2026) على ON",
+   "category": "political",
+   "tv": "on",
+   "yt": {
+    "url": "https://www.youtube.com/channel/UC7fSllANIXkDtdzLxV1Gfcw",
+    "expectTitle": "كلمة أخيرة",
+    "expectLinks": [
+     "facebook.com/KelmaAkhira"
+    ]
+   },
+   "sources": [
+    "https://www.dostor.org/5691199"
+   ]
+  },
+  {
+   "id": "masaa-dmc",
+   "name": "مساء dmc",
+   "host": "أسامة كمال",
+   "category": "political",
+   "tv": "dmc",
+   "yt": {
+    "useTv": true,
+    "playlistMatch": "^مساء dmc"
+   },
+   "sources": [
+    "https://www.dostor.org/4916997"
+   ]
+  },
+  {
+   "id": "alhayah-alyoum",
+   "name": "الحياة اليوم",
+   "host": "لبنى عسل ومحمد مصطفى شردي",
+   "category": "political",
+   "tv": "hayah",
+   "yt": {
+    "useTv": true,
+    "playlistMatch": "^الحياة اليوم - الحلقات الكاملة"
+   },
+   "sources": [
+    "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%83%D8%A9_%D8%AA%D9%84%D9%8A%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
+   ]
+  },
+  {
+   "id": "hadeeth-cairo",
+   "name": "حديث القاهرة",
+   "host": "كريمة عوض",
+   "hostNote": "موسم أكتوبر 2026 على القاهرة والناس",
+   "category": "political",
+   "tv": "cairopeople",
+   "yt": {
+    "useTv": true,
+    "playlistMatch": "^حديث القاهرة.*حلقات كاملة"
+   },
+   "sources": [
+    "عناوين قوائم التشغيل على قناة القاهرة والناس الرسمية"
+   ]
+  },
+  {
+   "id": "ma3kom",
+   "name": "معكم منى الشاذلي",
+   "host": "منى الشاذلي",
+   "category": "social",
+   "tv": "on",
+   "yt": {
+    "url": "https://www.youtube.com/@Ma3kom",
+    "expectTitle": "معكم منى الشاذلي"
+   },
+   "sources": [
+    "https://www.dostor.org/5418745"
+   ]
+  },
+  {
+   "id": "sahebat-alsa3ada",
+   "name": "صاحبة السعادة",
+   "host": "إسعاد يونس",
+   "category": "social",
+   "tv": "dmc",
+   "yt": {
+    "url": "https://www.youtube.com/channel/UC1EU5UfXCmXNqvOy1OWFAAA",
+    "expectTitle": "صاحبة السعادة",
+    "expectLinks": [
+     "facebook.com/SahibetAlSaada"
+    ]
+   },
+   "sources": [
+    "وصف القناة: برنامج تقدمه إسعاد يونس"
+   ]
+  },
+  {
+   "id": "wahed-men-elnas",
+   "name": "واحد من الناس",
+   "host": "عمرو الليثي",
+   "category": "social",
+   "tv": "hayah",
+   "yt": {
+    "url": "https://www.youtube.com/channel/UCe6wODuoC6FRbsglwp81xoA",
+    "expectTitle": "عمرو الليثى",
+    "titleMatch": "برنامج واحد من الناس"
+   },
+   "sources": [
+    "https://www.elbalad.news/7099825",
+    "https://amrellissy.com/all-videos/"
+   ]
+  },
+  {
+   "id": "elsetat",
+   "name": "الستات مايعرفوش يكدبوا",
+   "host": null,
+   "category": "social",
+   "tv": "cbc",
+   "yt": {
+    "url": "https://www.youtube.com/@CBCAlsetat",
+    "expectTitle": "الستات",
+    "expectLinks": [
+     "facebook.com/cbc.alsetat"
+    ]
+   },
+   "sources": [
+    "وصف القناة: برنامج حواري نسائي يعرض على CBC"
+   ]
+  },
+  {
+   "id": "elsoura",
+   "name": "الصورة",
+   "host": "لميس الحديدي",
+   "category": "social",
+   "tv": "nahar",
+   "yt": {
+    "url": "https://www.youtube.com/channel/UC8Xnw1MuMyUPMgoAgAG7TOw",
+    "expectTitle": "الصورة",
+    "expectLinks": [
+     "facebook.com/Elsouraofficial"
+    ]
+   },
+   "sources": []
+  },
+  {
+   "id": "cnbc-arabia",
+   "name": "CNBC عربية",
+   "host": null,
+   "category": "economy",
+   "tv": "cnbc",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "arabiya-business",
+   "name": "العربية Business",
+   "host": null,
+   "category": "economy",
+   "tv": "arabiyabiz",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "extra-economy",
+   "name": "مال وأعمال (إكسترا نيوز)",
+   "host": "إنجي طاهر",
+   "category": "economy",
+   "tv": "extra",
+   "yt": {
+    "useTv": true,
+    "searchQuery": "مال وأعمال إنجي طاهر"
+   },
+   "sources": []
+  },
+  {
+   "id": "n-extra",
+   "name": "إكسترا نيوز",
+   "category": "news",
+   "tv": "extra",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-on",
+   "name": "ON",
+   "category": "news",
+   "tv": "on",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-cbc",
+   "name": "CBC",
+   "category": "news",
+   "tv": "cbc",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-dmc",
+   "name": "dmc",
+   "category": "news",
+   "tv": "dmc",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-sada",
+   "name": "صدى البلد",
+   "category": "news",
+   "tv": "sada",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-hayah",
+   "name": "الحياة",
+   "category": "news",
+   "tv": "hayah",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-qahera",
+   "name": "القاهرة الإخبارية",
+   "category": "news",
+   "tv": "qahera",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  },
+  {
+   "id": "n-nile",
+   "name": "النيل للأخبار",
+   "category": "news",
+   "tv": "nile",
+   "kind": "channel",
+   "yt": {
+    "useTv": true
+   },
+   "sources": []
+  }
+ ]
+}

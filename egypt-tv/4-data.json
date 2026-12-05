@@ -1,0 +1,2048 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-05T13:17:11Z",
+ "method": "youtube-rss+public-pages, no API key",
+ "categories": [
+  {
+   "id": "political",
+   "label": "سياسة وحوار"
+  },
+  {
+   "id": "social",
+   "label": "اجتماعي ومنوعات"
+  },
+  {
+   "id": "economy",
+   "label": "اقتصاد"
+  },
+  {
+   "id": "news",
+   "label": "قنوات إخبارية"
+  }
+ ],
+ "channels": [
+  {
+   "id": "cbc",
+   "name": "CBC مصر",
+   "youtubeId": "UCB6sc84dcg6VQGB_d89sx2g",
+   "ytTitle": "CBC Egypt",
+   "url": "https://www.youtube.com/channel/UCB6sc84dcg6VQGB_d89sx2g",
+   "avatar": "https://yt3.googleusercontent.com/yTkHIX47KjjshSfJj5OVmmUD3qJELwuQDw2pSjEKY3iXya30KzwXjbcEfrRSuTQfvpPzlbG69Q=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "facebook.com/CBCEgypt"
+   ],
+   "live": null
+  },
+  {
+   "id": "on",
+   "name": "ON",
+   "youtubeId": "UCpuCos88YFmYxjHamHhEJhA",
+   "ytTitle": "ON",
+   "url": "https://www.youtube.com/channel/UCpuCos88YFmYxjHamHhEJhA",
+   "avatar": "https://yt3.googleusercontent.com/s4l1dhSX87jbq-UU8w5p6m7dA04x5Cif-pffbWMf8yaei9LjG_oMSdZUvIH8Z7qchdAasGTRngw=s900-c-k-c0x00ffffff-no-rj",
+   "level": "badge",
+   "badge": true,
+   "matchedLinks": [],
+   "live": null
+  },
+  {
+   "id": "dmc",
+   "name": "dmc",
+   "youtubeId": "UCEeFa7t5I0fqpcLGF-36TEw",
+   "ytTitle": "dmc",
+   "url": "https://www.youtube.com/channel/UCEeFa7t5I0fqpcLGF-36TEw",
+   "avatar": "https://yt3.googleusercontent.com/gMxz9nw5oJMDVp6qVmS4oVHudqZolcbf9dl96Vick9iyTpRVcsrQhgxe3yIvgfK8jlZj0qod=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "facebook.com/dmctv"
+   ],
+   "live": null
+  },
+  {
+   "id": "extra",
+   "name": "إكسترا نيوز",
+   "youtubeId": "UCGyS7uRX_tmdfAgf-4tsUlg",
+   "ytTitle": "eXtra news",
+   "url": "https://www.youtube.com/channel/UCGyS7uRX_tmdfAgf-4tsUlg",
+   "avatar": "https://yt3.googleusercontent.com/RuW3TqPt3-MdJjUyFXQ7kWBjJVee80aBVDsppJOtHnbK7fTK8TmY1Iq-6rlmlwpjJmq3QaG6Nw=s900-c-k-c0x00ffffff-no-rj",
+   "level": "badge",
+   "badge": true,
+   "matchedLinks": [],
+   "live": null
+  },
+  {
+   "id": "sada",
+   "name": "صدى البلد",
+   "youtubeId": "UCnjNNx-gJM7IAaPsqJ2x5Vw",
+   "ytTitle": "صدى البلد",
+   "url": "https://www.youtube.com/channel/UCnjNNx-gJM7IAaPsqJ2x5Vw",
+   "avatar": "https://yt3.googleusercontent.com/PM3IxLka08YWdrnTbAfnq3NUoFH-jy4sHTxR6yClVS7Ux_LwC2mq1Ppz0Z1sLiuJpxaddZVMI9o=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "elbalad.news"
+   ],
+   "live": null
+  },
+  {
+   "id": "hayah",
+   "name": "الحياة",
+   "youtubeId": "UCWuj6cpZL_T1U508Y082u3g",
+   "ytTitle": "Alhayah TV Network",
+   "url": "https://www.youtube.com/channel/UCWuj6cpZL_T1U508Y082u3g",
+   "avatar": "https://yt3.googleusercontent.com/K3FpWCwYwdgPvB-iEPcW1sru7UQnPv6V_1-YwOrJLZF7Vc5O2FAHLo6Nf29L8eZ03LU7ZG6lIQ=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "facebook.com/AlHayah1TV"
+   ],
+   "live": null
+  },
+  {
+   "id": "qahera",
+   "name": "القاهرة الإخبارية",
+   "youtubeId": "UCktyejXTxWaKfrgp1Oq7CMQ",
+   "ytTitle": "AlQahera News -  القاهرة الإخبارية",
+   "url": "https://www.youtube.com/channel/UCktyejXTxWaKfrgp1Oq7CMQ",
+   "avatar": "https://yt3.googleusercontent.com/CyQT_pmSYzQKc5lfmmgmFgFDwpyPqPPT2pcuNAHTE1QY2jtPras9qsCC9Faa-ArQc3q1YEnCNw=s900-c-k-c0x00ffffff-no-rj",
+   "level": "badge",
+   "badge": true,
+   "matchedLinks": [],
+   "live": {
+    "videoId": "GpZUzH-h-Gs",
+    "title": "القاهرة الإخبارية بث مباشر | AlQahera News Live Stream",
+    "embeddable": true
+   }
+  },
+  {
+   "id": "nile",
+   "name": "النيل للأخبار",
+   "youtubeId": "UCqNEIF-M6df1pAth2pUVFdQ",
+   "ytTitle": "Nile News",
+   "url": "https://www.youtube.com/channel/UCqNEIF-M6df1pAth2pUVFdQ",
+   "avatar": "https://yt3.googleusercontent.com/aZyKyAyxY80N3DlI8G69uoTbJKuQ4LEXz6XfixwYFFRIJnWmn8ZZIG0pvZ_YMZzcllbcuhWshg=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "nile.eg"
+   ],
+   "live": null
+  },
+  {
+   "id": "cnbc",
+   "name": "CNBC عربية",
+   "youtubeId": "UCsHdPPJXT-yKVTLGkn3DSvQ",
+   "ytTitle": "CNBC Arabia TV",
+   "url": "https://www.youtube.com/channel/UCsHdPPJXT-yKVTLGkn3DSvQ",
+   "avatar": "https://yt3.googleusercontent.com/Wd94tZR25o7R8ZDPPUJHOTTMLfhGfAIa91g0KfsR5PGunDEP45tyFDIN1qRyJpTvk9v0WSDK=s900-c-k-c0x00ffffff-no-rj",
+   "level": "name",
+   "badge": false,
+   "matchedLinks": [],
+   "live": {
+    "videoId": "OLbqCS3OrPM",
+    "title": "عربية البث المباشر CNBC - CNBC Arabia Live",
+    "embeddable": true
+   }
+  },
+  {
+   "id": "arabiyabiz",
+   "name": "العربية Business",
+   "youtubeId": "UC0mthbFRIm_uYkkzMX09sJw",
+   "ytTitle": "العربية Business",
+   "url": "https://www.youtube.com/channel/UC0mthbFRIm_uYkkzMX09sJw",
+   "avatar": "https://yt3.googleusercontent.com/_j0bArKj8E5xA2gjKvjrJQK6cc7vc4TpvyQC2GkaCJybfdeq-lZwjbsSRHolqAfbZfReMq6wJg=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "alarabiya.net"
+   ],
+   "live": {
+    "videoId": "27TJ45U-HJ8",
+    "title": "Al-Arabiya Business Livestream العربية Business البث الحي المباشر مباشر من #العربية_Business",
+    "embeddable": true
+   }
+  },
+  {
+   "id": "mbcmasr",
+   "name": "MBC مصر",
+   "youtubeId": "UCnFKsbAof9fRv614I4wJX_w",
+   "ytTitle": "MBC مصر",
+   "url": "https://www.youtube.com/channel/UCnFKsbAof9fRv614I4wJX_w",
+   "avatar": "https://yt3.googleusercontent.com/W42ztqvev2l5ofODr8pNy_sDJW5rleIls0Q3XNRHeF0W-9Tf1gLkOM15bqlPQzvJeiy2S7VTyoA=s900-c-k-c0x00ffffff-no-rj",
+   "level": "links",
+   "badge": false,
+   "matchedLinks": [
+    "mbc.net"
+   ],
+   "live": {
+    "videoId": "UCDYNtFP6h8",
+    "title": "Masr1",
+    "embeddable": true
+   }
+  },
+  {
+   "id": "nahar",
+   "name": "النهار",
+   "youtubeId": "UCtpL6HyBK-z16GbJguHf3JQ",
+   "ytTitle": "Al Nahar TV",
+   "url": "https://www.youtube.com/channel/UCtpL6HyBK-z16GbJguHf3JQ",
+   "avatar": "https://yt3.googleusercontent.com/hMfQzOOIMWU2N5VPtrL7ejTozwooSPAjpfCWWc2d2t05srC1NMvZZw0vD2UgEiuw242jqWq8=s900-c-k-c0x00ffffff-no-rj",
+   "level": "badge",
+   "badge": true,
+   "matchedLinks": [],
+   "live": null
+  },
+  {
+   "id": "cairopeople",
+   "name": "القاهرة والناس",
+   "youtubeId": "UCzWdc0aUo0IDk5ysLrt04hw",
+   "ytTitle": "القاهرة والناس",
+   "url": "https://www.youtube.com/channel/UCzWdc0aUo0IDk5ysLrt04hw",
+   "avatar": "https://yt3.googleusercontent.com/FjZlB7aY23V38ceEeW2aTuj7kHXt-OxMMmca83dPdcXOTMG9iYHfC51sOi3ss2Z_Ohc0rw9alg=s900-c-k-c0x00ffffff-no-rj",
+   "level": "name",
+   "badge": false,
+   "matchedLinks": [],
+   "live": {
+    "videoId": "RBYbt3n9Zs8",
+    "title": "القاهرة والناس 2 بث مباشر - alkaherawalnas 2 live",
+    "embeddable": true
+   }
+  }
+ ],
+ "shows": [
+  {
+   "id": "elhekaya",
+   "name": "الحكاية",
+   "host": "عمرو أديب",
+   "hostNote": null,
+   "category": "political",
+   "kind": "show",
+   "tv": "mbcmasr",
+   "youtube": {
+    "channelId": "UC1F59TWMyxxVKI-8sWaI5nA",
+    "title": "الحكاية",
+    "url": "https://www.youtube.com/channel/UC1F59TWMyxxVKI-8sWaI5nA",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/ytc/AIdro_kj7WpN7wAxIUFKlCgAdOa2odMShhczkYVGBs7c-d_N6JQ=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "Yn0eR-leljM",
+     "title": "عمرو أديب عن استجواب رئيس انفيديا في الكونجرس: ماقالش مش من حقك تسألني وتشكك فيا",
+     "published": "2026-12-04T22:40:30+00:00",
+     "views": 14736,
+     "embeddable": true
+    },
+    {
+     "id": "7c2rNNucvj8",
+     "title": "الحكاية | حق انتفاع وليس بيع.. تفاصيل صفقة محطة رياح جبل الزيت المثيرة للجدل",
+     "published": "2026-12-04T22:03:07+00:00",
+     "views": 51865,
+     "embeddable": true
+    },
+    {
+     "id": "tM8t5iz5fzA",
+     "title": "ايه حلول غرق التجمع الخامس ؟ .. د. عباس الزعفراني عميد كلية التخطيط العمراني الأسبق يكشف مفاجآت",
+     "published": "2026-12-04T21:19:25+00:00",
+     "views": 68115,
+     "embeddable": true
+    },
+    {
+     "id": "o6xLtJLCXVA",
+     "title": "هنعمل ايه في غرق شوارع التجمع الخامس المتكرر؟ وايه السبب؟ .. م. عمرو خطاب يكشف",
+     "published": "2026-12-04T21:12:26+00:00",
+     "views": 56422,
+     "embeddable": true
+    },
+    {
+     "id": "JtWIzllxlo8",
+     "title": "أسباب الخطر في عام ٢٠٢٧ .. عماد الدين أديب يشرح تفاصيل هامة",
+     "published": "2026-11-30T22:59:37+00:00",
+     "views": 9810,
+     "embeddable": true
+    },
+    {
+     "id": "TXrv31QXIoM",
+     "title": "لماذا توصف 2027 بأنها قد تكون من أصعب الأعوام على المستوى الدولي؟ عماد الدين أديب يجيب",
+     "published": "2026-11-30T22:51:51+00:00",
+     "views": 296338,
+     "embeddable": true
+    },
+    {
+     "id": "-KACiVDqUm4",
+     "title": "صمام الأمان في العالم العربي العلاقة بين مصر والسعودية والإمارات وإلا سنواجه خطر كبير.عماد الدين",
+     "published": "2026-11-30T22:50:39+00:00",
+     "views": 45065,
+     "embeddable": true
+    },
+    {
+     "id": "mAmbL_uGEoA",
+     "title": "هل ٢٠٢٧ الأصعب ؟ ولا هيبقى فيه حلحلة للحرب الايرانية والاقتصاد يرجع ؟ .. رد هام من عماد الدين أديب",
+     "published": "2026-11-30T22:34:58+00:00",
+     "views": 171360,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "وصف القناة الرسمية: برنامج الحكاية لعمرو أديب على MBC مصر"
+   ]
+  },
+  {
+   "id": "yehdoth",
+   "name": "يحدث في مصر",
+   "host": "شريف عامر",
+   "hostNote": null,
+   "category": "political",
+   "kind": "show",
+   "tv": "mbcmasr",
+   "youtube": {
+    "channelId": "UCnFKsbAof9fRv614I4wJX_w",
+    "title": "MBC مصر",
+    "url": "https://www.youtube.com/channel/UCnFKsbAof9fRv614I4wJX_w",
+    "level": "links"
+   },
+   "playlist": {
+    "id": "PL4UpjxLgAyAXZ7TAwIqebV0Tsu6S41sIE",
+    "title": "يحدث في مصر 2026",
+    "url": "https://www.youtube.com/playlist?list=PL4UpjxLgAyAXZ7TAwIqebV0Tsu6S41sIE"
+   },
+   "image": "https://yt3.googleusercontent.com/W42ztqvev2l5ofODr8pNy_sDJW5rleIls0Q3XNRHeF0W-9Tf1gLkOM15bqlPQzvJeiy2S7VTyoA=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "7R8_pk_MHwo",
+     "title": "يحدث في مصر|غرق التجمع كان بسبب عطل فني بمحطة رفع الصرف الصحي ولم يتم الإبلاغ عنه لذلك وجب الإعتذار",
+     "published": "2026-12-03T12:41:38+00:00",
+     "views": 4191,
+     "embeddable": true
+    },
+    {
+     "id": "LPPbN1oTOIo",
+     "title": "يحدث في مصر| لو الفراعنة عرفوا إن فيه بوفيه مفتوح هيتعمل في معبد الكرنك يمكن مكانوش بنوه",
+     "published": "2026-12-02T20:55:55+00:00",
+     "views": 6089,
+     "embeddable": true
+    },
+    {
+     "id": "E9ny-uUKxYc",
+     "title": "يحدث في مصر| هل طبيعة أمراض العيون اللي بيتعرض ليها المصريين مختلفة عن باقي الجنسيات؟",
+     "published": "2026-11-25T21:52:27+00:00",
+     "views": 1499,
+     "embeddable": true
+    },
+    {
+     "id": "bbXMU-8lJHk",
+     "title": "يحدث في مصر| كل العربيات المحملة بالبترول مراقبة بال GPS ولها سرعة محددة",
+     "published": "2026-11-25T21:19:41+00:00",
+     "views": 51492,
+     "embeddable": true
+    },
+    {
+     "id": "7AWExwECWHw",
+     "title": "يحدث في مصر| سيارة مواد بترولية تتحول إلى كتلة لهب على الدائري والوفيات تصل إلى 30",
+     "published": "2026-11-25T20:49:06+00:00",
+     "views": 91314,
+     "embeddable": true
+    },
+    {
+     "id": "ab8xMVD3Lrs",
+     "title": "يحدث في مصر| يحدث في مصر يرصد سوق المحمول.. التاجر والمواطن في ورطة بسبب قفل التليفونات",
+     "published": "2026-11-18T20:30:27+00:00",
+     "views": 11215,
+     "embeddable": true
+    },
+    {
+     "id": "sqskoVxI_6w",
+     "title": "يحدث في مصر| قرار زيادة الحد الأدنى ل8500 جنية ملزم للقطاعين العام والخاص ولا توجد استثناءات",
+     "published": "2026-11-18T20:23:34+00:00",
+     "views": 9548,
+     "embeddable": true
+    },
+    {
+     "id": "byt20T1zdbg",
+     "title": "قصة أغرب من الخيال الحاجة جمالات موسى تكشف قصة رجوعها إلى أهلها في محافظة الإسماعيلية",
+     "published": "2026-11-17T21:21:00+00:00",
+     "views": 19293,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "https://www.vetogate.com/5721916"
+   ]
+  },
+  {
+   "id": "ala-mas2ulity",
+   "name": "على مسئوليتي",
+   "host": "أحمد موسى",
+   "hostNote": null,
+   "category": "political",
+   "kind": "show",
+   "tv": "sada",
+   "youtube": {
+    "channelId": "UCvCujaBHfOVexZnRctRreZQ",
+    "title": "على مسئوليتي مع أحمد موسى",
+    "url": "https://www.youtube.com/channel/UCvCujaBHfOVexZnRctRreZQ",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/cmMQDo1CTq3Es6xuct5s3KkZPqGWunODcbBHNZcRKmek7293P2fhWfCXVrtNlAyZ4QQcsw2wBQ=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "IVqsW3ANrdM",
+     "title": "على مسئوليتي - أحمد موسى: منتهى الخيانة والخسة والحقارة التشكيك في بلد ومؤسساتها#Shorts",
+     "published": "2026-12-01T18:54:31+00:00",
+     "views": 2952,
+     "embeddable": true
+    },
+    {
+     "id": "UdP-TigW8_o",
+     "title": "على مسئوليتي - أحمد موسى: الرئيس مش منتظر حاجه من حد وكان مهتم بالحادثة من أول لحظة#Shorts",
+     "published": "2026-12-01T18:54:30+00:00",
+     "views": 2316,
+     "embeddable": true
+    },
+    {
+     "id": "c68F4dYAmOQ",
+     "title": "على مسئوليتي - والله العظيم عار..طلعوا البلد إنها بتستغل الحادثة عشان تاخد الفلوس#Shorts",
+     "published": "2026-12-01T18:54:29+00:00",
+     "views": 2702,
+     "embeddable": true
+    },
+    {
+     "id": "zP2Lv2AwS6g",
+     "title": "على مسئوليتي - أحمد موسى: الدائري كان منور وقت حادث الوراق..وفي ناس بتاجر بالشهداء#Shorts",
+     "published": "2026-12-01T18:54:18+00:00",
+     "views": 3406,
+     "embeddable": true
+    },
+    {
+     "id": "znQ-wMqA7uY",
+     "title": "على مسئوليتي - أيمن عبد الموجود يكشف طريقة صرف تعويضات ضحايا حادث الوراق#Shorts",
+     "published": "2026-12-01T18:53:49+00:00",
+     "views": 864,
+     "embeddable": true
+    },
+    {
+     "id": "UmhgJFuZaBI",
+     "title": "البلد مش ناقصه.. أحمد موسى:ربنا يحمي البلد من كل واحد عاوز مصلحته على حساب البلد#Shorts",
+     "published": "2026-12-01T18:53:31+00:00",
+     "views": 4701,
+     "embeddable": true
+    },
+    {
+     "id": "NAxXAzOP55Y",
+     "title": "أحمد موسى يرد على مايثار عن شهادات استثمار ضحايا دائري الوراق.. مش هيتخصم 3 صاغ#Shorts",
+     "published": "2026-12-01T18:53:16+00:00",
+     "views": 3356,
+     "embeddable": true
+    },
+    {
+     "id": "PGQem_hdWAI",
+     "title": "متحدث التضامن يوضح كيف تم إحتساب التعويض لكل أسر الضحايا ومصابين حادث الوراق#Shorts",
+     "published": "2026-12-01T18:52:41+00:00",
+     "views": 506,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "وصف القناة: برنامج يقدمه أحمد موسى، ويربط بقناة صدى البلد"
+   ]
+  },
+  {
+   "id": "kelma-akhira",
+   "name": "كلمة أخيرة",
+   "host": "أمل الحناوي",
+   "hostNote": "تقدمه أمل الحناوي منذ الموسم الجديد (أغسطس 2026) على ON",
+   "category": "political",
+   "kind": "show",
+   "tv": "on",
+   "youtube": {
+    "channelId": "UC7fSllANIXkDtdzLxV1Gfcw",
+    "title": "كلمة أخيرة",
+    "url": "https://www.youtube.com/channel/UC7fSllANIXkDtdzLxV1Gfcw",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/NqmOcrbU9uQ7VCjr7jRaN5kUGGJxEKDZzaF3tRhaTrGjhNr8nehQuL-SHSqGRZc6VluI8Y9m=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "sxCZqcmHPW8",
+     "title": "حلقة بتاريخ 11 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
+     "published": "2026-09-05T17:56:34+00:00",
+     "views": 0,
+     "embeddable": true
+    },
+    {
+     "id": "uTxQ_hMfb6w",
+     "title": "حلقة بتاريخ 11 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
+     "published": "2026-09-04T13:31:48+00:00",
+     "views": 917,
+     "embeddable": true
+    },
+    {
+     "id": "ZjHguy9VJRE",
+     "title": "انتظروااا برنامج #كلمة_أخيرة مع الإعلامية أمل الحناوي قريبًا على شاشة #ON",
+     "published": "2026-08-26T14:38:02+00:00",
+     "views": 2148,
+     "embeddable": true
+    },
+    {
+     "id": "sKQgTGCMsTY",
+     "title": "حلقة بتاريخ 25 أغسطس 2026 برنامج كلمة أخيرة مع أحمد سالم ومتابعة لأهم الأخبار الإقليمية والدولية",
+     "published": "2026-08-26T07:47:00+00:00",
+     "views": 1126,
+     "embeddable": true
+    },
+    {
+     "id": "b1JGmgC0qrA",
+     "title": "مصر تطلق نموذج ذكاء اصطناعي.. وحوار حول العقوبات الأمريكية على إيران.. حلقة اليوم من #كلمة_أخيرة",
+     "published": "2026-08-25T21:29:54+00:00",
+     "views": 1588,
+     "embeddable": true
+    },
+    {
+     "id": "QlkZeupctd8",
+     "title": "كلمة أخيرة - بنك ناصر يعلن تمويل المصروفات الالدراسية لتخفيف على الأسر",
+     "published": "2026-08-25T21:20:56+00:00",
+     "views": 4127,
+     "embeddable": true
+    },
+    {
+     "id": "tQWpvw-ODyE",
+     "title": "حوار مع لواء طيار هشام الحلبي والمحلل السياسي بشير عبدالفتاح والخبير الاقتصادي د. أحمد معطي",
+     "published": "2026-08-25T21:14:44+00:00",
+     "views": 2134,
+     "embeddable": true
+    },
+    {
+     "id": "qjdRo8aaCoc",
+     "title": "كلمة أخيرة - بشير عبد الفتاح: الموقف السياسي لحرب إيران وأمريكا في حالة من الجمود",
+     "published": "2026-08-25T21:09:32+00:00",
+     "views": 3581,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "https://www.dostor.org/5691199"
+   ]
+  },
+  {
+   "id": "masaa-dmc",
+   "name": "مساء dmc",
+   "host": "أسامة كمال",
+   "hostNote": null,
+   "category": "political",
+   "kind": "show",
+   "tv": "dmc",
+   "youtube": {
+    "channelId": "UCEeFa7t5I0fqpcLGF-36TEw",
+    "title": "dmc",
+    "url": "https://www.youtube.com/channel/UCEeFa7t5I0fqpcLGF-36TEw",
+    "level": "links"
+   },
+   "playlist": {
+    "id": "PLFdSgX7HwSFE",
+    "title": "مساء dmc - ديسمبر 2026",
+    "url": "https://www.youtube.com/playlist?list=PLFdSgX7HwSFE"
+   },
+   "image": "https://yt3.googleusercontent.com/gMxz9nw5oJMDVp6qVmS4oVHudqZolcbf9dl96Vick9iyTpRVcsrQhgxe3yIvgfK8jlZj0qod=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "xbrEEPjCiZY",
+     "title": "مساء dmc \"القاموس الإشاري الرسمي للدولة المصرية\" | الخميس 3/12/2026 | الحلقة الكاملة",
+     "published": "2026-12-03T22:52:16+00:00",
+     "views": 3264,
+     "embeddable": true
+    },
+    {
+     "id": "YZqnobib_H8",
+     "title": "مساء dmc - كايرو خيال شو.. تجربة مصرية تفتح آفاقا جديدة أمام صناعة الأفلام بالذكاء الاصطناعي",
+     "published": "2026-12-03T22:22:02+00:00",
+     "views": 710,
+     "embeddable": true
+    },
+    {
+     "id": "r1XwJaGQyEw",
+     "title": "مساء dmc - أسامة كمال يسلم جوائز مسابقة \"كايرو خيال شو\" للمتسابقين",
+     "published": "2026-12-03T21:33:01+00:00",
+     "views": 654,
+     "embeddable": true
+    },
+    {
+     "id": "1VNrssn-wWU",
+     "title": "مساء dmc - كانت فرصة.. متسابقين\"كايرو خيال شو\" يتحدثوا عن كواليس مشاركاتهم",
+     "published": "2026-12-03T21:26:55+00:00",
+     "views": 334,
+     "embeddable": true
+    },
+    {
+     "id": "TSwQZUMIBiQ",
+     "title": "مساء dmc - الفنانة / هنا شيحة : كايرو خيال شو كانت تجربة مختلفة..واشتمل على نقاشات \"لم تحدث من قبل\"",
+     "published": "2026-12-03T21:25:06+00:00",
+     "views": 570,
+     "embeddable": true
+    },
+    {
+     "id": "aMa_voTq6sE",
+     "title": "مساء dmc - المنتج / تامر مرتضى : الذكاء الاصطناعي قضية جدلية حتى الآن بين صناع السينما",
+     "published": "2026-12-03T21:24:24+00:00",
+     "views": 236,
+     "embeddable": true
+    },
+    {
+     "id": "HwpxKSzvK5A",
+     "title": "مساء dmc - كيف غيرت برامج الذكاء الاصطناعي حياة مستخدميها.. وماذا تفعل بمعلوماتهم ؟",
+     "published": "2026-12-03T20:21:31+00:00",
+     "views": 529,
+     "embeddable": true
+    },
+    {
+     "id": "G7aIkQeRup4",
+     "title": "مساء dmc - فخامة الرئيس السيسي يعلن الانتهاء من إعداد القاموس الإشاري الرسمي للدولة المصرية",
+     "published": "2026-12-03T20:20:59+00:00",
+     "views": 1082,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "https://www.dostor.org/4916997"
+   ]
+  },
+  {
+   "id": "alhayah-alyoum",
+   "name": "الحياة اليوم",
+   "host": "لبنى عسل ومحمد مصطفى شردي",
+   "hostNote": null,
+   "category": "political",
+   "kind": "show",
+   "tv": "hayah",
+   "youtube": {
+    "channelId": "UCWuj6cpZL_T1U508Y082u3g",
+    "title": "Alhayah TV Network",
+    "url": "https://www.youtube.com/channel/UCWuj6cpZL_T1U508Y082u3g",
+    "level": "links"
+   },
+   "playlist": {
+    "id": "PLPlZPh8kPKy8",
+    "title": "الحياة اليوم - الحلقات الكاملة - ديسمبر 2026",
+    "url": "https://www.youtube.com/playlist?list=PLPlZPh8kPKy8"
+   },
+   "image": "https://yt3.googleusercontent.com/K3FpWCwYwdgPvB-iEPcW1sru7UQnPv6V_1-YwOrJLZF7Vc5O2FAHLo6Nf29L8eZ03LU7ZG6lIQ=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "DaW1Z0gZst8",
+     "title": "الحياة اليوم | محمد مصطفى شردي | الخميس 3 ديسمبر 2026 | الحلقة الكاملة",
+     "published": "2026-12-03T22:27:41+00:00",
+     "views": 1376,
+     "embeddable": true
+    },
+    {
+     "id": "SeSdhMmflow",
+     "title": "تغطية خاصة | محمد شردي | الأربعاء 2 ديسمبر 2026 | الحلقة الكاملة",
+     "published": "2026-12-02T19:59:48+00:00",
+     "views": 800,
+     "embeddable": true
+    },
+    {
+     "id": "5tMHG9i7DrE",
+     "title": "الحياة اليوم | محمد شردي | الأربعاء 2 ديسمبر 2026 | الحلقة الكاملة",
+     "published": "2026-12-02T19:35:01+00:00",
+     "views": 3100,
+     "embeddable": true
+    },
+    {
+     "id": "d4F1PXcwAyo",
+     "title": "تغطية خاصة | لبنى عسل | الثلاثاء 1 ديسمبر 2026 | الحلقة الكاملة",
+     "published": "2026-12-01T21:15:31+00:00",
+     "views": 377,
+     "embeddable": true
+    },
+    {
+     "id": "RcrtdcfDe6M",
+     "title": "الحياة اليوم | لبنى عسل | الثلاثاء 1 ديسمبر 2026 | الحلقة الكاملة",
+     "published": "2026-12-01T19:08:30+00:00",
+     "views": 770,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%83%D8%A9_%D8%AA%D9%84%D9%8A%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
+   ]
+  },
+  {
+   "id": "hadeeth-cairo",
+   "name": "حديث القاهرة",
+   "host": "كريمة عوض",
+   "hostNote": "موسم أكتوبر 2026 على القاهرة والناس",
+   "category": "political",
+   "kind": "show",
+   "tv": "cairopeople",
+   "youtube": {
+    "channelId": "UCzWdc0aUo0IDk5ysLrt04hw",
+    "title": "القاهرة والناس",
+    "url": "https://www.youtube.com/channel/UCzWdc0aUo0IDk5ysLrt04hw",
+    "level": "name"
+   },
+   "playlist": {
+    "id": "PLSGDd5gbFlls",
+    "title": "حديث القاهرة | مع كريمة عوض - نوفمبر حلقات كاملة",
+    "url": "https://www.youtube.com/playlist?list=PLSGDd5gbFlls"
+   },
+   "image": "https://yt3.googleusercontent.com/FjZlB7aY23V38ceEeW2aTuj7kHXt-OxMMmca83dPdcXOTMG9iYHfC51sOi3ss2Z_Ohc0rw9alg=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "T-SZQpm4ZM4",
+     "title": "حديث القاهرة | إيران تحت ضغط الحرب.. مستقبل غزة وأزمات الدواجن ومخاطر الإدمان داخل الأسرة",
+     "published": "2026-12-01T00:38:44+00:00",
+     "views": 1534,
+     "embeddable": true
+    },
+    {
+     "id": "HylsoqeMIG4",
+     "title": "حديث القاهرة | مخاطر التغيرات المناخية.. قرارات جديدة بعد حادث الدائري وجرائم النصب",
+     "published": "2026-11-29T23:29:24+00:00",
+     "views": 2453,
+     "embeddable": true
+    },
+    {
+     "id": "MMHpo3OkBmg",
+     "title": "حديث القاهرة| التفاصيل الكاملة لحادث حريق الوراق ـ هل ارتفعت أسعار الأرز؟",
+     "published": "2026-11-28T23:43:20+00:00",
+     "views": 2427,
+     "embeddable": true
+    },
+    {
+     "id": "KXtuhzAt4Dc",
+     "title": "حديث القاهرة | العالم على حافة التصعيد.. حروب تهدد المنطقة ومستقبل أطفالنا مع الألعاب الإلكترونية",
+     "published": "2026-11-23T23:59:47+00:00",
+     "views": 2269,
+     "embeddable": true
+    },
+    {
+     "id": "2UrsX8Ceg7U",
+     "title": "حديث القاهرة | الإرهاب اليهودي - إعلان هام لكل المعلمين - أبطال العرض المسرحي في حديث القاهرة",
+     "published": "2026-11-22T23:51:39+00:00",
+     "views": 2147,
+     "embeddable": true
+    },
+    {
+     "id": "4kPCSI3nKqk",
+     "title": "حديث القاهرة| كواليس لقاء ترامب وبوتين وشي - اكبر عملية تزوير في تاريخ الجامعات",
+     "published": "2026-11-21T23:38:05+00:00",
+     "views": 2441,
+     "embeddable": true
+    },
+    {
+     "id": "aIJxxFNaT34",
+     "title": "حديث القاهرة | أزمات وتهديدات إقليمية ومناخية.. وقرارات جديدة في التعليم وخدمات تهم المصريين",
+     "published": "2026-11-17T00:05:25+00:00",
+     "views": 1755,
+     "embeddable": true
+    },
+    {
+     "id": "-EJTfALHwzE",
+     "title": "حديث القاهرة | ماذا يحدث في المنطقة؟ تطورات سياسية وقرارات اقتصادية ومخاطر السوشيال ميديا",
+     "published": "2026-11-16T00:20:12+00:00",
+     "views": 1731,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "عناوين قوائم التشغيل على قناة القاهرة والناس الرسمية"
+   ]
+  },
+  {
+   "id": "ma3kom",
+   "name": "معكم منى الشاذلي",
+   "host": "منى الشاذلي",
+   "hostNote": null,
+   "category": "social",
+   "kind": "show",
+   "tv": "on",
+   "youtube": {
+    "channelId": "UCcucB5aJ0xmv5OEKQwzAUjw",
+    "title": "معكم منى الشاذلي",
+    "url": "https://www.youtube.com/channel/UCcucB5aJ0xmv5OEKQwzAUjw",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/cjLvY301Webv-6LzqagdDyRiStbBBz09AmzEf7QqPQCwB0CqZbIeoOQiz6vkxfTVSV-lIgPMgg=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "IJSf8MU9zPg",
+     "title": "ويل أحمد في أول ظهور إعلامي مصري.. والسباح زين هشام صاحب الـ3 ميداليات ذهبية | الحلقة الكاملة ",
+     "published": "2026-12-03T22:00:30+00:00",
+     "views": 26316,
+     "embeddable": true
+    },
+    {
+     "id": "8eJMPBsp9Nw",
+     "title": "البطل الاستثنائي زين احمد بعد ماجرب تطبيق ويل احمد",
+     "published": "2026-12-03T21:30:30+00:00",
+     "views": 1123,
+     "embeddable": true
+    },
+    {
+     "id": "UmbC1SxkL_c",
+     "title": " ويل احمد يقدم البطل الاستثنائي زين هشام بعد فوزه بـ ٣ ميداليات ذهب ",
+     "published": "2026-12-03T21:20:20+00:00",
+     "views": 1405,
+     "embeddable": true
+    },
+    {
+     "id": "fVODL61UGsI",
+     "title": " لو مابتعرفش تنام كويس - الفيديو ده ليك من ويل احمد",
+     "published": "2026-12-03T21:10:23+00:00",
+     "views": 737,
+     "embeddable": true
+    },
+    {
+     "id": "3Atsyen-3IU",
+     "title": " يعني ايه Whoop ؟ - قصة حب ويل احمد ",
+     "published": "2026-12-03T21:00:08+00:00",
+     "views": 3437,
+     "embeddable": true
+    },
+    {
+     "id": "uJBWPkenCHs",
+     "title": "لكل حد شكك في قدراتك - اسمع من ويل احمد ",
+     "published": "2026-12-03T20:50:37+00:00",
+     "views": 1096,
+     "embeddable": true
+    },
+    {
+     "id": "FRkYm1_DCzM",
+     "title": "سر معرفة ويل احمد بلاعب الاسكواش علي فرج ",
+     "published": "2026-12-03T20:40:36+00:00",
+     "views": 2636,
+     "embeddable": true
+    },
+    {
+     "id": "8hIhi00YlNc",
+     "title": "لكل حد اتقاله لأ - خد الإلهام من المصري العالمي ويل احمد ",
+     "published": "2026-12-03T20:30:17+00:00",
+     "views": 1316,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "https://www.dostor.org/5418745"
+   ]
+  },
+  {
+   "id": "sahebat-alsa3ada",
+   "name": "صاحبة السعادة",
+   "host": "إسعاد يونس",
+   "hostNote": null,
+   "category": "social",
+   "kind": "show",
+   "tv": "dmc",
+   "youtube": {
+    "channelId": "UC1EU5UfXCmXNqvOy1OWFAAA",
+    "title": "صاحبة السعادة | Sahibet Al-Saada",
+    "url": "https://www.youtube.com/channel/UC1EU5UfXCmXNqvOy1OWFAAA",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/IHR7n9-EUgkmbFQPWjEmdRNSWiBzERZmMWEsiS9ulAXCKoITn3VGp_88--M9-KF1JxN62ppG8Q=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "Z_9323L60iU",
+     "title": "كنت عايز آكل عيش.. محمد شاهين هيقولنا على حكاية أول مشروع في حياته 😂🌽",
+     "published": "2026-11-22T22:15:52+00:00",
+     "views": 22378,
+     "embeddable": true
+    },
+    {
+     "id": "lIWsjHuIews",
+     "title": "كل الناس بتتوتر من الثانوية العامة.. إلا محمد شاهين كان في عالم تاني 😅",
+     "published": "2026-11-22T20:58:06+00:00",
+     "views": 29219,
+     "embeddable": true
+    },
+    {
+     "id": "oOJLsPuhKso",
+     "title": "صناع فيلم \"آخر رقصة في كيبور\" ونجوم منتخب مصر أبطال كأس الخليج في ضيافة صاحبة السعادة",
+     "published": "2026-11-17T01:56:25+00:00",
+     "views": 16470,
+     "embeddable": true
+    },
+    {
+     "id": "T9OPutJhFdY",
+     "title": "\"مابنخافش.. إحنا منتخب مصر\" 🇪🇬❤️ رد كابتن منتخب 2009 على سؤال #صاحبة_السعادة: خايف من منتخب إيه؟",
+     "published": "2026-11-17T00:20:19+00:00",
+     "views": 10237,
+     "embeddable": true
+    },
+    {
+     "id": "EHdYERthuxE",
+     "title": "بيتأكد من التزامهم وانضباطهم.. اعرف دور كابتن منتخب مصر 2009 مع اللعيبة ⚽",
+     "published": "2026-11-17T00:19:56+00:00",
+     "views": 7741,
+     "embeddable": true
+    },
+    {
+     "id": "d0dBbmHQxHo",
+     "title": "رغم إنه مش بيلعب في مركزه.. لكن إحساسه بالمسؤولية كان الدافع علشان يصلح غلطته في نفس الماتش! ⚽❤️",
+     "published": "2026-11-17T00:19:32+00:00",
+     "views": 8194,
+     "embeddable": true
+    },
+    {
+     "id": "TBE-SAfVSrE",
+     "title": "محمد صلاح أسطورة ولاعب مثالي.. من وجهة نظر نجوم منتخب مصر 2009 أبطال كأس الخليج",
+     "published": "2026-11-17T00:19:19+00:00",
+     "views": 11656,
+     "embeddable": true
+    },
+    {
+     "id": "9h1891xSLFE",
+     "title": "\"ألعب راجل\".. رد أبطال منتخب مصر مواليد 2009 على سؤال صاحبة السعادة ..بتخافوا على رجليكوا في الملعب؟",
+     "published": "2026-11-17T00:19:03+00:00",
+     "views": 4936,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "وصف القناة: برنامج تقدمه إسعاد يونس"
+   ]
+  },
+  {
+   "id": "wahed-men-elnas",
+   "name": "واحد من الناس",
+   "host": "عمرو الليثي",
+   "hostNote": null,
+   "category": "social",
+   "kind": "show",
+   "tv": "hayah",
+   "youtube": {
+    "channelId": "UCe6wODuoC6FRbsglwp81xoA",
+    "title": "عمرو الليثى - Amr Ellissy",
+    "url": "https://www.youtube.com/channel/UCe6wODuoC6FRbsglwp81xoA",
+    "level": "name"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/ytc/AIdro_nbBEDf1QX7ZGAfF_qfzfYiRQ8ijsAj0CHo0__qbEWH0UY=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "Zeb78DC_T8I",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - كاملة",
+     "published": "2026-11-30T22:41:01+00:00",
+     "views": 999,
+     "embeddable": true
+    },
+    {
+     "id": "8yphEqVO9us",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء4",
+     "published": "2026-11-30T21:53:35+00:00",
+     "views": 953,
+     "embeddable": true
+    },
+    {
+     "id": "qsiBIGFKotE",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء3",
+     "published": "2026-11-30T21:40:12+00:00",
+     "views": 693,
+     "embeddable": true
+    },
+    {
+     "id": "kmPTwWyt4Nk",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء2",
+     "published": "2026-11-30T21:40:07+00:00",
+     "views": 392,
+     "embeddable": true
+    },
+    {
+     "id": "y6oBuuHt_vQ",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء1",
+     "published": "2026-11-30T21:40:02+00:00",
+     "views": 621,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "https://www.elbalad.news/7099825",
+    "https://amrellissy.com/all-videos/"
+   ]
+  },
+  {
+   "id": "elsetat",
+   "name": "الستات مايعرفوش يكدبوا",
+   "host": null,
+   "hostNote": null,
+   "category": "social",
+   "kind": "show",
+   "tv": "cbc",
+   "youtube": {
+    "channelId": "UCRukeVa-CYD4A4R1XvgAb_w",
+    "title": "Al Setat - الستات مايعرفوش يكدبوا",
+    "url": "https://www.youtube.com/channel/UCRukeVa-CYD4A4R1XvgAb_w",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/ytc/AIdro_ly4M3LvsodFRmXH8MRkHmtT9HTNmy52cvLJcVpCee1H4E=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "mF99xngEAGo",
+     "title": "استعن بهذا دعاء على كل أزماتك اللهم إنا نعوذ بك من الهم والحزن ونعوذ بك من العجز والكسل",
+     "published": "2026-12-04T14:16:33+00:00",
+     "views": 273,
+     "embeddable": true
+    },
+    {
+     "id": "YwQjr4QHvK8",
+     "title": "قصة لراجل هتصدمك لما تسمعها",
+     "published": "2026-12-03T12:00:26+00:00",
+     "views": 406,
+     "embeddable": true
+    },
+    {
+     "id": "C0XETw0PXA8",
+     "title": "الخلاصة في اللي محتاجاه الست من الراجل والعكس",
+     "published": "2026-12-03T08:00:14+00:00",
+     "views": 778,
+     "embeddable": true
+    },
+    {
+     "id": "CmSnH3IZE-U",
+     "title": "نصائح مهمة من مها بهنسي لتربية أولادنا بشكل سليم",
+     "published": "2026-12-02T21:30:28+00:00",
+     "views": 269,
+     "embeddable": true
+    },
+    {
+     "id": "QWrquHDDr5U",
+     "title": "صدمة.. الراجل بيحب يتراضى من أي واحدة حتى لو مش حبيبته",
+     "published": "2026-12-02T20:30:01+00:00",
+     "views": 532,
+     "embeddable": true
+    },
+    {
+     "id": "WYBuoHTYI6g",
+     "title": "في خطوات بسيطة.. ازاي تكون علاقتك ناجحة بشريك حياتك",
+     "published": "2026-12-02T19:43:54+00:00",
+     "views": 733,
+     "embeddable": true
+    },
+    {
+     "id": "VuFmHhUhc_Y",
+     "title": "استعراض آخر الأخبار.. ولماذا لا يفهم الرجل لغة المرأة في التعبير عن مشاكلها؟ | الستات - حلقة كاملة",
+     "published": "2026-12-02T15:44:44+00:00",
+     "views": 577,
+     "embeddable": true
+    },
+    {
+     "id": "ZtYxwQM_jdY",
+     "title": "ميار أبو كتير: من أول يوم اتفقت مع خطيبي على كل حاجة ووقت الخناق بنتفق على وقت معين نتكلم فيه",
+     "published": "2026-12-02T15:33:19+00:00",
+     "views": 1271,
+     "embeddable": true
+    }
+   ],
+   "sources": [
+    "وصف القناة: برنامج حواري نسائي يعرض على CBC"
+   ]
+  },
+  {
+   "id": "elsoura",
+   "name": "الصورة",
+   "host": "لميس الحديدي",
+   "hostNote": null,
+   "category": "social",
+   "kind": "show",
+   "tv": "nahar",
+   "youtube": {
+    "channelId": "UC8Xnw1MuMyUPMgoAgAG7TOw",
+    "title": "الصورة مع لميس الحديدي ",
+    "url": "https://www.youtube.com/channel/UC8Xnw1MuMyUPMgoAgAG7TOw",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/lOgPuxs8xX6--lt6Jw6sHZtMnQAAyONujayzI4u2lRsTVyFlIpZWBsIqDBH2CS_gyRq9xcSq=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "6JlzOqinKX0",
+     "title": "بث مباشر |بث مباشر |  نجوم فيلم السادة الأفاضل في حوار خاص مع لميس الحديدي",
+     "published": "2026-12-05T07:13:20+00:00",
+     "views": 276,
+     "embeddable": true
+    },
+    {
+     "id": "g9tC7aoGAyY",
+     "title": "لماذا تغرق بعض المدن الجديدة سنويًا في المطر والمناطق القديمة لأ؟ | الصورة | الجمعة 4 ديسمبر 2026",
+     "published": "2026-12-04T22:17:13+00:00",
+     "views": 2419,
+     "embeddable": true
+    },
+    {
+     "id": "dWnI3Ygd96o",
+     "title": "الاستجابة بطيئة.. مصدر مقرب من الكينج محمد منير يكشف لـ الصورة تفاصيل حالته الصحية",
+     "published": "2026-12-04T21:44:02+00:00",
+     "views": 1630,
+     "embeddable": true
+    },
+    {
+     "id": "_GDTczi0Rm0",
+     "title": "\"الدراما حرة ولا المهنة خط أحمر؟\".. «عنبر الموت» يشعل مواجهة ساخنة في 3×3 مع لميس الحديدي",
+     "published": "2026-12-04T21:20:42+00:00",
+     "views": 379,
+     "embeddable": true
+    },
+    {
+     "id": "ufjt-uen2ZQ",
+     "title": "كيف تحمي المدن الجديدة شوارعها من الغرق مع الأمطار؟.. خبير هندسة الطرق يوضح",
+     "published": "2026-12-04T20:42:31+00:00",
+     "views": 315,
+     "embeddable": true
+    },
+    {
+     "id": "_3VKxYVOgOQ",
+     "title": "متحدث الإسكان يكشف مفاجأة عن غرق التجمع.. محطة رفع وراء الأزمة والوزيرة تتدخل",
+     "published": "2026-12-04T19:56:19+00:00",
+     "views": 813,
+     "embeddable": true
+    },
+    {
+     "id": "sUyAKc0nHLA",
+     "title": "هل سيارات نقل المواد البترولية ملتزمة بالتعليمات؟.. أسامة كمال يرد ويكشف حقيقة الصور المتداولة",
+     "published": "2026-12-04T19:45:04+00:00",
+     "views": 399,
+     "embeddable": true
+    },
+    {
+     "id": "F3NiLufeKmY",
+     "title": "\"حادث الوراق لازم يكون نقطة فاصلة\".. لميس الحديدي تطالب بإصلاح جذري: مش بالتعازي والدعم",
+     "published": "2026-12-04T19:28:17+00:00",
+     "views": 1430,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "cnbc-arabia",
+   "name": "CNBC عربية",
+   "host": null,
+   "hostNote": null,
+   "category": "economy",
+   "kind": "channel",
+   "tv": "cnbc",
+   "youtube": {
+    "channelId": "UCsHdPPJXT-yKVTLGkn3DSvQ",
+    "title": "CNBC Arabia TV",
+    "url": "https://www.youtube.com/channel/UCsHdPPJXT-yKVTLGkn3DSvQ",
+    "level": "name"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/Wd94tZR25o7R8ZDPPUJHOTTMLfhGfAIa91g0KfsR5PGunDEP45tyFDIN1qRyJpTvk9v0WSDK=s900-c-k-c0x00ffffff-no-rj",
+   "live": {
+    "videoId": "OLbqCS3OrPM",
+    "title": "عربية البث المباشر CNBC - CNBC Arabia Live",
+    "embeddable": true
+   },
+   "episodes": [
+    {
+     "id": "IWkKE6eWqFo",
+     "title": "ما هو مكرر الربحية؟",
+     "published": "2026-12-05T11:00:34+00:00",
+     "views": 86,
+     "embeddable": true
+    },
+    {
+     "id": "Kz4LwqaOVhc",
+     "title": "سعر الذهب وحده لا يكفي.. ماذا ألزمت قطر المحال بتدوينه على كل قطعة وفي الفاتورة؟",
+     "published": "2026-12-04T20:45:14+00:00",
+     "views": 187,
+     "embeddable": true
+    },
+    {
+     "id": "X7IlV9y3Kaw",
+     "title": "لماذا ركّز استجواب الكونغرس على قابلية استبدال هوانغ ودور ترامب في عودته لرئاسة إنفيديا؟",
+     "published": "2026-12-04T19:30:05+00:00",
+     "views": 67,
+     "embeddable": true
+    },
+    {
+     "id": "DdEOu8OlUnQ",
+     "title": "الشركات الأميركية تحتفظ بموظفيها وتتريّث في توظيف آخرين.. ما الذي يفسّر هذا الحذر؟",
+     "published": "2026-12-04T19:00:19+00:00",
+     "views": 197,
+     "embeddable": true
+    },
+    {
+     "id": "_Q_d9XpGAgc",
+     "title": "كيف سيعيد اندماج Tesla وSpaceX المحتمل ترتيب أكبر الشركات الأميركية؟",
+     "published": "2026-12-04T18:17:22+00:00",
+     "views": 512,
+     "embeddable": true
+    },
+    {
+     "id": "G67OXkbYJk8",
+     "title": "🔘 ثلاث حقائق صادمة عن إيلون ماسك",
+     "published": "2026-12-04T18:00:33+00:00",
+     "views": 430,
+     "embeddable": true
+    },
+    {
+     "id": "5HN4xScpQUw",
+     "title": "هل يربك ضعف سوق العمل حسابات الفدرالي الأميركي بشأن الفائدة؟",
+     "published": "2026-12-04T17:38:50+00:00",
+     "views": 1880,
+     "embeddable": true
+    },
+    {
+     "id": "_fAFIpz60jM",
+     "title": "🔘 وزارة التجارة السعودية.. كيف تتصرف في حال رصد تحديات بين المتاجر والموردين؟",
+     "published": "2026-12-04T17:30:23+00:00",
+     "views": 177,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "arabiya-business",
+   "name": "العربية Business",
+   "host": null,
+   "hostNote": null,
+   "category": "economy",
+   "kind": "channel",
+   "tv": "arabiyabiz",
+   "youtube": {
+    "channelId": "UC0mthbFRIm_uYkkzMX09sJw",
+    "title": "العربية Business",
+    "url": "https://www.youtube.com/channel/UC0mthbFRIm_uYkkzMX09sJw",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/_j0bArKj8E5xA2gjKvjrJQK6cc7vc4TpvyQC2GkaCJybfdeq-lZwjbsSRHolqAfbZfReMq6wJg=s900-c-k-c0x00ffffff-no-rj",
+   "live": {
+    "videoId": "27TJ45U-HJ8",
+    "title": "Al-Arabiya Business Livestream العربية Business البث الحي المباشر مباشر من #العربية_Business",
+    "embeddable": true
+   },
+   "episodes": [
+    {
+     "id": "K6fkG87xZq0",
+     "title": "ترمب : .ربما لم يكن عليّ الترشح للرئاسة",
+     "published": "2026-12-04T19:02:38+00:00",
+     "views": 2012,
+     "embeddable": true
+    },
+    {
+     "id": "nl8s4s7KDvk",
+     "title": "ترمب: جينسن هوانغ هو الأذكى وسأكره رؤية ما قد يحدث لإنفيديا بدونه",
+     "published": "2026-12-04T18:04:16+00:00",
+     "views": 1786,
+     "embeddable": true
+    },
+    {
+     "id": "ML0uMKhruf4",
+     "title": "إجابات غير مباشرة لهوانغ خلال استجوابه بشأن علاقاته بالمسؤولين الصينيين",
+     "published": "2026-12-04T13:54:33+00:00",
+     "views": 2362,
+     "embeddable": true
+    },
+    {
+     "id": "54XMaNGGLW8",
+     "title": "جينسن هوانغ أسئلة ساخرة واعترافات مثيرة في شهادته أمام الكونغرس",
+     "published": "2026-12-04T12:54:10+00:00",
+     "views": 6907,
+     "embeddable": true
+    },
+    {
+     "id": "IdenBWD0o18",
+     "title": "غيتس: الذكاء الاصطناعي أخطر ما اخترعته البشرية",
+     "published": "2026-12-04T11:33:40+00:00",
+     "views": 1928,
+     "embeddable": true
+    },
+    {
+     "id": "mUs83UvU_E8",
+     "title": "الذكاء الاصطناعي يهدد بفك أنظمة التشفير والحماية",
+     "published": "2026-12-04T09:44:24+00:00",
+     "views": 1774,
+     "embeddable": true
+    },
+    {
+     "id": "PTkqVOj1u3I",
+     "title": "ميتا تواجه غرامة أوروبية محتملة بسبب الإعلانات الاحتيالية على فيسبوك",
+     "published": "2026-12-04T08:25:42+00:00",
+     "views": 782,
+     "embeddable": true
+    },
+    {
+     "id": "nQRNlcyIQZc",
+     "title": "رقم قياسي لعدد  المليارديرات في العالم",
+     "published": "2026-12-04T08:08:17+00:00",
+     "views": 2165,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "extra-economy",
+   "name": "مال وأعمال (إكسترا نيوز)",
+   "host": "إنجي طاهر",
+   "hostNote": null,
+   "category": "economy",
+   "kind": "show",
+   "tv": "extra",
+   "youtube": {
+    "channelId": "UCGyS7uRX_tmdfAgf-4tsUlg",
+    "title": "eXtra news",
+    "url": "https://www.youtube.com/channel/UCGyS7uRX_tmdfAgf-4tsUlg",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/RuW3TqPt3-MdJjUyFXQ7kWBjJVee80aBVDsppJOtHnbK7fTK8TmY1Iq-6rlmlwpjJmq3QaG6Nw=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "88hipkcSiT0",
+     "title": "Money and Business | Tracking the latest local and global economic news with Engy Taher",
+     "published": null,
+     "age": "2w ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "scvrrPsRcao",
+     "title": "مال وأعمال| متابعة أهم الأحداث والأخبار الاقتصادية العالمية والمحلية مع إنجي طاهر",
+     "published": null,
+     "age": "3mo ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "2iK51AeJ9Po",
+     "title": "مال وأعمال| متابعة أهم أخبار الاقتصاد مع إنجي طاهر",
+     "published": null,
+     "age": "9mo ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "PCbdvVx6Oi8",
+     "title": "مال وأعمال| متابعة أهم الأحداث والأخبار مع إنجي طاهر",
+     "published": null,
+     "age": "8mo ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "wgmFtSxgsZU",
+     "title": "مال وأعمال| متابعة أهم الأحداث والأخبار مع إنجي طاهر",
+     "published": null,
+     "age": "9mo ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "AzRpZj4Lhhk",
+     "title": "مال وأعمال| متابعة أهم أخبار الاقتصاد المحلية والعالمية مع إنجي طاهر",
+     "published": null,
+     "age": "7mo ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "dl4SJJLwkDk",
+     "title": "مال وأعمال| متابعة أهم أخبار الاقتصاد مع إنجي طاهر",
+     "published": null,
+     "age": "9mo ago",
+     "views": null,
+     "embeddable": true
+    },
+    {
+     "id": "TBZw9llEAyQ",
+     "title": "مال وأعمال| متابعة أهم الأحداث والأخبار مع إنجي طاهر",
+     "published": null,
+     "age": "9mo ago",
+     "views": null,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-extra",
+   "name": "إكسترا نيوز",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "extra",
+   "youtube": {
+    "channelId": "UCGyS7uRX_tmdfAgf-4tsUlg",
+    "title": "eXtra news",
+    "url": "https://www.youtube.com/channel/UCGyS7uRX_tmdfAgf-4tsUlg",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/RuW3TqPt3-MdJjUyFXQ7kWBjJVee80aBVDsppJOtHnbK7fTK8TmY1Iq-6rlmlwpjJmq3QaG6Nw=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "meZ23wRuRc8",
+     "title": "تغطية خاصة| متابعة أهم الأحداث والأخبار مع حور محمد",
+     "published": "2026-12-05T13:02:25+00:00",
+     "views": 0,
+     "embeddable": true
+    },
+    {
+     "id": "4ySmxf9ZMD0",
+     "title": "رتيبة النتشة: نحتاج موقفا عربيا ودوليا موحدا للضغط على إسرائيل وفتح المعابر بشكل كامل",
+     "published": "2026-12-05T12:42:40+00:00",
+     "views": 9,
+     "embeddable": true
+    },
+    {
+     "id": "rWsWtmwYpwQ",
+     "title": "عماد عمر: إسرائيل تتعمد إبقاء غزة بيئة غير قابلة للحياة.. والمساعدات وحدها لا تكفي",
+     "published": "2026-12-05T12:39:52+00:00",
+     "views": 11,
+     "embeddable": true
+    },
+    {
+     "id": "1z5XYjfULQk",
+     "title": "وعود عدم الترشح..  كيف تراجعت الجماعة الإرهابية أمام إغراء السلطة؟",
+     "published": "2026-12-05T12:38:14+00:00",
+     "views": 55,
+     "embeddable": true
+    },
+    {
+     "id": "wCQJmzJtRs4",
+     "title": "هل تتخلى الإخوان الإرهابية عن السياسة أم تعيد تسويق نفسها؟.. ما وراء إعلان الابتعاد عن العمل السياسي",
+     "published": "2026-12-05T12:36:55+00:00",
+     "views": 8,
+     "embeddable": true
+    },
+    {
+     "id": "SPO5VzF6H9g",
+     "title": "وزيرة التنمية المحلية والبيئة تعلن بدء توريد 5982 شجرة لمحافظة أسيوط لزراعتها بمحيط المدارس والطرق",
+     "published": "2026-12-05T11:41:54+00:00",
+     "views": 28,
+     "embeddable": true
+    },
+    {
+     "id": "eNdDmFdq6as",
+     "title": "وزير الدولة للإنتاج الحربي يترأس اجتماع مجلس إدارة المركز الطبي التخصصي",
+     "published": "2026-12-05T11:41:16+00:00",
+     "views": 7,
+     "embeddable": true
+    },
+    {
+     "id": "B0JW6BRFjFY",
+     "title": "وزير الأوقاف: مصر صاحبة تاريخ عريق وممتد في خدمة القرآن الكريم",
+     "published": "2026-12-05T11:40:20+00:00",
+     "views": 14,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-on",
+   "name": "ON",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "on",
+   "youtube": {
+    "channelId": "UCpuCos88YFmYxjHamHhEJhA",
+    "title": "ON",
+    "url": "https://www.youtube.com/channel/UCpuCos88YFmYxjHamHhEJhA",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/s4l1dhSX87jbq-UU8w5p6m7dA04x5Cif-pffbWMf8yaei9LjG_oMSdZUvIH8Z7qchdAasGTRngw=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "fqEP9qLd9Ms",
+     "title": "أحلى أكلة - الشيف علاء الشربيني | الأحد 5 ديسمبر 2026 | الحلقة الكاملة",
+     "published": "2026-12-05T13:03:57+00:00",
+     "views": 15,
+     "embeddable": true
+    },
+    {
+     "id": "MwBrG5Yccrc",
+     "title": "مليون باوند منيو مصر - المستثمرين دخلوا ياكلوا في المطبخ من كتر الحماس 😂❤️ #Shorts",
+     "published": "2026-12-04T23:15:58+00:00",
+     "views": 1452,
+     "embeddable": true
+    },
+    {
+     "id": "ENE-FK3M7a8",
+     "title": "مليون باوند منيو مصر - الصوصات من بره كوكب الأرض.. رأي الشيف صلاح في وط ❤️ #Shorts",
+     "published": "2026-12-04T23:15:27+00:00",
+     "views": 837,
+     "embeddable": true
+    },
+    {
+     "id": "dC0qZatIECE",
+     "title": "مليون باوند منيو مصر - شوف الشيف صلاح عمل إيه في المطبخ قبل الافتتاح بساعتين 😂 #Shorts",
+     "published": "2026-12-04T23:15:00+00:00",
+     "views": 751,
+     "embeddable": true
+    },
+    {
+     "id": "E7RZWl9nCSs",
+     "title": "مليون باوند منيو مصر - منى كان عندها تجهيز مهم قبل ما تدخل المطبخ.. يا ترى إيه؟ 😂❤️ #Shorts",
+     "published": "2026-12-04T23:14:29+00:00",
+     "views": 592,
+     "embeddable": true
+    },
+    {
+     "id": "SLJcgEMOKXg",
+     "title": "مليون باوند منيو مصر - يا ترى مين أبهر المستثمرين عشان يكمل للمرحلة التانية؟ #Shorts",
+     "published": "2026-12-04T23:13:48+00:00",
+     "views": 516,
+     "embeddable": true
+    },
+    {
+     "id": "2R3vcCgd0J4",
+     "title": "مليون باوند منيو مصر - اعرف رأي المستثمرين في وط في أول يوم للمطعم ❤️😂",
+     "published": "2026-12-04T22:40:11+00:00",
+     "views": 4090,
+     "embeddable": true
+    },
+    {
+     "id": "yr9gOpWpxvs",
+     "title": "مليون باوند منيو مصر - وقت الديل جه.. يا ترى منى قرارها هيبقى إيه؟",
+     "published": "2026-12-04T22:39:53+00:00",
+     "views": 2617,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-cbc",
+   "name": "CBC",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "cbc",
+   "youtube": {
+    "channelId": "UCB6sc84dcg6VQGB_d89sx2g",
+    "title": "CBC Egypt",
+    "url": "https://www.youtube.com/channel/UCB6sc84dcg6VQGB_d89sx2g",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/yTkHIX47KjjshSfJj5OVmmUD3qJELwuQDw2pSjEKY3iXya30KzwXjbcEfrRSuTQfvpPzlbG69Q=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "o7vsTi2pR-U",
+     "title": "اعرف إزاي الملك رمسيس الثاني صور نفسه على بعض جدران معبد أبو سمبل وأسرار في لغتنا القديمة",
+     "published": "2026-12-05T11:50:23+00:00",
+     "views": 176,
+     "embeddable": true
+    },
+    {
+     "id": "phKBe-ySgyI",
+     "title": "بمناسبة حلول فصل الشتاء توجيه مأموريات إلى المناطق الأولى بالرعاية لتوزيع الهدايا العينية",
+     "published": "2026-12-05T11:14:31+00:00",
+     "views": 60,
+     "embeddable": true
+    },
+    {
+     "id": "_lHVQD-SuzY",
+     "title": "\"ربنا أكرمنا ووسع علينا وسترنا\"  كلمتين من مصطفى حسني هيخلوك تراجع يقينك بالله",
+     "published": "2026-12-05T10:14:08+00:00",
+     "views": 723,
+     "embeddable": true
+    },
+    {
+     "id": "U_qKfJT9nqU",
+     "title": "مش هتبطل تعيد المقطع ده من عظمته.. أداء مش طبيعي للشيخ بلال سيف وهو بيبتهل في مدح النبي",
+     "published": "2026-12-04T22:51:39+00:00",
+     "views": 796,
+     "embeddable": true
+    },
+    {
+     "id": "SoHE5Ks4GXU",
+     "title": "مصطفى حسني كفى ووفى وهو بيعقب على تلاوة نور الريس وإزاي السيئ عاوز يشدك لنفس طريقه",
+     "published": "2026-12-04T22:50:00+00:00",
+     "views": 2892,
+     "embeddable": true
+    },
+    {
+     "id": "WlGl9DRZXhQ",
+     "title": "أبطال بلا شاشة سينما.. متطوعون يسعدون أطفال مستشفى في كوسوفو",
+     "published": "2026-12-04T22:47:42+00:00",
+     "views": 304,
+     "embeddable": true
+    },
+    {
+     "id": "hJzOBhcza74",
+     "title": "دولة التلاوة | حلقة جديدة من \"دولة التلاوة\".. لاكتشاف أجمل الأصوات في تلاوة القرآن الكريم",
+     "published": "2026-12-04T20:56:44+00:00",
+     "views": 1171,
+     "embeddable": true
+    },
+    {
+     "id": "sw5sdVR4BXs",
+     "title": "دولة التلاوة | اللحظة الحاسمة بين مصطفى حمودة والسيد راشد تفتكروا مين تفوق  في التلاوة الفارقة",
+     "published": "2026-12-04T20:54:12+00:00",
+     "views": 11492,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-dmc",
+   "name": "dmc",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "dmc",
+   "youtube": {
+    "channelId": "UCEeFa7t5I0fqpcLGF-36TEw",
+    "title": "dmc",
+    "url": "https://www.youtube.com/channel/UCEeFa7t5I0fqpcLGF-36TEw",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/gMxz9nw5oJMDVp6qVmS4oVHudqZolcbf9dl96Vick9iyTpRVcsrQhgxe3yIvgfK8jlZj0qod=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "eaipjm1P1oY",
+     "title": "الكابتن| الزمالك يحقق الفوز بأول جولتين من دور المجموعات لأول مرة| الجمعة 4/12/2026 | الحلقة الكاملة",
+     "published": "2026-12-04T23:51:09+00:00",
+     "views": 4656,
+     "embeddable": true
+    },
+    {
+     "id": "XMDE2KS7EWY",
+     "title": "الكابتن - ليلة كورية مميزة مع محمد عمارة وطارق السيد في ضيافة الصقر أحمد حسن",
+     "published": "2026-12-04T23:26:23+00:00",
+     "views": 2495,
+     "embeddable": true
+    },
+    {
+     "id": "e2h2fZu7tzA",
+     "title": "الكابتن - هل أنت مع عودة كولر وهل يفعل ما فعله جوزيه ؟.. محمد عمارة يرد",
+     "published": "2026-12-04T23:06:57+00:00",
+     "views": 736,
+     "embeddable": true
+    },
+    {
+     "id": "x41bhwa3DhA",
+     "title": "الكابتن - محمد عمارة : لا أقلل من بطولة الكونفدرالية ويجب المنافسة عليها لكن الأهلي أكبر منها",
+     "published": "2026-12-04T23:03:34+00:00",
+     "views": 530,
+     "embeddable": true
+    },
+    {
+     "id": "Ri8WqTNUyiY",
+     "title": "الكابتن - طارق السيد يفجر مفاجأة من داخل نادي الزمالك بخصوص اللاعبين 🔥😱",
+     "published": "2026-12-04T23:01:55+00:00",
+     "views": 1531,
+     "embeddable": true
+    },
+    {
+     "id": "-i4pJNI277Y",
+     "title": "الكابتن - طارق السيد : معتمد جمال لا يحصل على راتبه آخر 4 شهور",
+     "published": "2026-12-04T22:57:09+00:00",
+     "views": 5064,
+     "embeddable": true
+    },
+    {
+     "id": "BiX5FVMb6PQ",
+     "title": "الكابتن - الاتحاد العام لمراكز شباب مصر يستعرض استراتيجيته الجديدة وخطته التنفيذية لعام 2027",
+     "published": "2026-12-04T22:51:20+00:00",
+     "views": 177,
+     "embeddable": true
+    },
+    {
+     "id": "Ien48ajJqas",
+     "title": "خالد زين نائب رئيس النادي الإسماعيلي السابق : نأمل ان يكون هناك استثمار كبير في الفترة المقبلة",
+     "published": "2026-12-04T22:13:55+00:00",
+     "views": 1220,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-sada",
+   "name": "صدى البلد",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "sada",
+   "youtube": {
+    "channelId": "UCnjNNx-gJM7IAaPsqJ2x5Vw",
+    "title": "صدى البلد",
+    "url": "https://www.youtube.com/channel/UCnjNNx-gJM7IAaPsqJ2x5Vw",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/PM3IxLka08YWdrnTbAfnq3NUoFH-jy4sHTxR6yClVS7Ux_LwC2mq1Ppz0Z1sLiuJpxaddZVMI9o=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "r54_2BHBNkc",
+     "title": "الفرعون الذهبي يخطف أنظار السياح .. نسخة تحاكي كنوز توت عنخ آمون تعيد سحر الحضارة المصرية",
+     "published": "2026-12-05T12:56:57+00:00",
+     "views": 30,
+     "embeddable": true
+    },
+    {
+     "id": "0m6keG11znQ",
+     "title": "مع انخفاض درجة الحرارة .. استقرار نسبى فى الأحوال الجوية بأسوان",
+     "published": "2026-12-05T12:52:51+00:00",
+     "views": 24,
+     "embeddable": true
+    },
+    {
+     "id": "iH8yM4Fs0s8",
+     "title": "تطورات الحالة الصحية للنجم محمد منير",
+     "published": "2026-12-05T12:47:49+00:00",
+     "views": 15,
+     "embeddable": true
+    },
+    {
+     "id": "0Hd4cz9ww5c",
+     "title": "أقسى الأجواء الشتوية  ..  نوة قاسم تضرب الإسكندرية بأمطار غزيرة",
+     "published": "2026-12-05T12:22:30+00:00",
+     "views": 320,
+     "embeddable": true
+    },
+    {
+     "id": "HwNpF1dj5bw",
+     "title": "بسبب الطقس السيئ ..  تحرك ميداني لمدير أمن مطروح لرفع تجمعات مياه الأمطار",
+     "published": "2026-12-05T12:11:17+00:00",
+     "views": 12,
+     "embeddable": true
+    },
+    {
+     "id": "5AXKguvn3Kg",
+     "title": "ساعدوني أتحرك ..  محمد مبتور الساق ويعاني الضمور يناشد أهل الخير توفير كرسي متحرك",
+     "published": "2026-12-05T11:45:41+00:00",
+     "views": 119,
+     "embeddable": true
+    },
+    {
+     "id": "W1ueFR8ct70",
+     "title": "تفاصيل حالة الطقس اليوم .. ماذا قالت الأرصاد ؟",
+     "published": "2026-12-05T11:45:29+00:00",
+     "views": 455,
+     "embeddable": true
+    },
+    {
+     "id": "CVXalAGeIG8",
+     "title": "تفاصيل سعر الذهب والدولار في مصر",
+     "published": "2026-12-05T11:45:15+00:00",
+     "views": 161,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-hayah",
+   "name": "الحياة",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "hayah",
+   "youtube": {
+    "channelId": "UCWuj6cpZL_T1U508Y082u3g",
+    "title": "Alhayah TV Network",
+    "url": "https://www.youtube.com/channel/UCWuj6cpZL_T1U508Y082u3g",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/K3FpWCwYwdgPvB-iEPcW1sru7UQnPv6V_1-YwOrJLZF7Vc5O2FAHLo6Nf29L8eZ03LU7ZG6lIQ=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "i663bovXPY8",
+     "title": "مطبخ الحياة | مع الشيف محمود سعد | 5 ديسمبر 2026 - الحلقة رقم 253",
+     "published": "2026-12-05T11:39:26+00:00",
+     "views": 64,
+     "embeddable": true
+    },
+    {
+     "id": "N88ByGZX9g4",
+     "title": "مطبخ الحياة - طريقة عمل أصابع الكوسة المقلية ومحشي كوسة بالأرز والشبت مع الشيف محمود سعد",
+     "published": "2026-12-05T11:33:40+00:00",
+     "views": 24,
+     "embeddable": true
+    },
+    {
+     "id": "HHczqZS6j2I",
+     "title": "مطبخ الحياة - شوربة مش مشهورة ولكن بطعم خيالي طريقة عمل شوربة الكوسة",
+     "published": "2026-12-05T11:29:10+00:00",
+     "views": 32,
+     "embeddable": true
+    },
+    {
+     "id": "pcUqVcG_XO0",
+     "title": "مطبخ الحياة - أكلة كلها فيتامينات طريقة عمل كيك الكوسة",
+     "published": "2026-12-05T11:28:00+00:00",
+     "views": 17,
+     "embeddable": true
+    },
+    {
+     "id": "gdD9C150-Ac",
+     "title": "دولة التلاوة - اللحظة الفارقة بعد المنافسة شريفة بين السيد راشد ومصطفى حمودة.. مين هيكمل ومين لا 💔",
+     "published": "2026-12-04T20:30:38+00:00",
+     "views": 7728,
+     "embeddable": true
+    },
+    {
+     "id": "xTKvR9hKkUQ",
+     "title": "دولة التلاوة الموسم الثاني | آية عبد الرحمن | 4 ديسمبر 2026 | الحلقة الكاملة | حلقة رقم 7",
+     "published": "2026-12-04T20:30:21+00:00",
+     "views": 11743,
+     "embeddable": true
+    },
+    {
+     "id": "w8lJfbWURrA",
+     "title": "دولة التلاوة - درجات لجنة التحكيم للمتسابقين بعد إبداعهم في تلاوة القرآن الكريم 💥",
+     "published": "2026-12-04T20:25:03+00:00",
+     "views": 1023,
+     "embeddable": true
+    },
+    {
+     "id": "w9IkLi6d4aQ",
+     "title": "🔴 بث مباشر.. الحلقة السابعة من دولة التلاوة الموسم الثاني مع أروع وأعذب التلاوات القرآنية",
+     "published": "2026-12-04T20:21:47+00:00",
+     "views": 71324,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-qahera",
+   "name": "القاهرة الإخبارية",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "qahera",
+   "youtube": {
+    "channelId": "UCktyejXTxWaKfrgp1Oq7CMQ",
+    "title": "AlQahera News -  القاهرة الإخبارية",
+    "url": "https://www.youtube.com/channel/UCktyejXTxWaKfrgp1Oq7CMQ",
+    "level": "badge"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/CyQT_pmSYzQKc5lfmmgmFgFDwpyPqPPT2pcuNAHTE1QY2jtPras9qsCC9Faa-ArQc3q1YEnCNw=s900-c-k-c0x00ffffff-no-rj",
+   "live": {
+    "videoId": "GpZUzH-h-Gs",
+    "title": "القاهرة الإخبارية بث مباشر | AlQahera News Live Stream",
+    "embeddable": true
+   },
+   "episodes": [
+    {
+     "id": "auVK2Y1BEQs",
+     "title": "إيران تستعين ببريطانيا لكسر جمود مفاوضات إنهاء الحرب مع واشنطن",
+     "published": "2026-12-05T13:08:45+00:00",
+     "views": 0,
+     "embeddable": true
+    },
+    {
+     "id": "nXT1iBb2h54",
+     "title": "مخاطر التعثر تهدد أسواق الائتمان في 2027.. وبتكوين تهوي لأدنى مستوياتها منذ 2024 | النشرة الاقتصادية",
+     "published": "2026-12-05T13:07:53+00:00",
+     "views": 0,
+     "embeddable": true
+    },
+    {
+     "id": "YwOSEtcvE1Y",
+     "title": "الأمين العام لحزب الله يؤكد أن الجيش اللبناني يعمل بوطنية لتحرير الأرض وصد العدوان الإسرائيلي",
+     "published": "2026-12-05T13:05:11+00:00",
+     "views": 1,
+     "embeddable": true
+    },
+    {
+     "id": "djj__BgsjU4",
+     "title": "العملات المشفرة تحت الضغط.. مخاوف التشفير تدفع بتكوين إلى مستويات متدنية",
+     "published": "2026-12-05T13:01:22+00:00",
+     "views": 2,
+     "embeddable": true
+    },
+    {
+     "id": "lHHhTYsRP-o",
+     "title": "مخاطر التخلف عن السداد تتصاعد.. أسواق الائتمان أمام اختبار صعب في 2027",
+     "published": "2026-12-05T13:00:00+00:00",
+     "views": 2,
+     "embeddable": true
+    },
+    {
+     "id": "Upb7T1qCDTE",
+     "title": "بيتكوين تفقد بريقها وتهبط إلى أدنى مستوى لها منذ فبراير 2024",
+     "published": "2026-12-05T12:57:15+00:00",
+     "views": 2,
+     "embeddable": true
+    },
+    {
+     "id": "avf8Pc5cru4",
+     "title": "بيتكوين تحت ضغط الخسائر.. ما أسباب تراجع العملة المشفرة؟ د. محمد الرواشدة الخبير الاقتصادي يجيب",
+     "published": "2026-12-05T12:56:54+00:00",
+     "views": 2,
+     "embeddable": true
+    },
+    {
+     "id": "naeYwX9itTw",
+     "title": "لماذا لا تزال البنوك الأمريكية تحت ضغط الأزمات؟ | عرض تفصيلي مع مونايا طليبة",
+     "published": "2026-12-05T12:49:37+00:00",
+     "views": 9,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "n-nile",
+   "name": "النيل للأخبار",
+   "host": null,
+   "hostNote": null,
+   "category": "news",
+   "kind": "channel",
+   "tv": "nile",
+   "youtube": {
+    "channelId": "UCqNEIF-M6df1pAth2pUVFdQ",
+    "title": "Nile News",
+    "url": "https://www.youtube.com/channel/UCqNEIF-M6df1pAth2pUVFdQ",
+    "level": "links"
+   },
+   "playlist": null,
+   "image": "https://yt3.googleusercontent.com/aZyKyAyxY80N3DlI8G69uoTbJKuQ4LEXz6XfixwYFFRIJnWmn8ZZIG0pvZ_YMZzcllbcuhWshg=s900-c-k-c0x00ffffff-no-rj",
+   "live": null,
+   "episodes": [
+    {
+     "id": "7WLNJ26QBnk",
+     "title": "د. أسامة الأزهرى وزير الأوقاف يؤكد ريادة مصر فى علوم القرآن وفنون التلاوة",
+     "published": "2026-12-05T12:08:42+00:00",
+     "views": 1,
+     "embeddable": true
+    },
+    {
+     "id": "VmDiO0252xI",
+     "title": "مصر تكثف جهودها الميدانية لإغاثة نازحي غزة من تداعيات المنخفض الجوي | ساعة إخبارية",
+     "published": "2026-12-05T12:04:36+00:00",
+     "views": 8,
+     "embeddable": true
+    },
+    {
+     "id": "zsRdvLLx_vg",
+     "title": "مستشار الرئيس الفلسطينى : نتنياهو يسعى لفرض واقع الاحتلال والتهجير ولا يريد أي تقدم في غزة",
+     "published": "2026-12-05T11:58:54+00:00",
+     "views": 7,
+     "embeddable": true
+    },
+    {
+     "id": "yfy_HK-8C48",
+     "title": "أحمد خليفة : مخطط التهجير مستمر والموقف المصري الثابت يحول دون تنفيذه",
+     "published": "2026-12-05T11:44:45+00:00",
+     "views": 7,
+     "embeddable": true
+    },
+    {
+     "id": "g7NOVwCmVzk",
+     "title": "مونيكا وليم : خلاف حول الالتزامات والانسحاب يعرقل الانتقال للمرحلة الثانية من خطة غزة",
+     "published": "2026-12-05T11:38:56+00:00",
+     "views": 9,
+     "embeddable": true
+    },
+    {
+     "id": "CIkUmD45P-s",
+     "title": "أيمن غنيم : تراجع الوظائف فى أمريكا يقلص فرص رفع الفائدة ويدعم الذهب ويخفض تكلفة الدين الأمريكى",
+     "published": "2026-12-05T10:43:45+00:00",
+     "views": 20,
+     "embeddable": true
+    },
+    {
+     "id": "AFqseC_gtR8",
+     "title": "هانى فاروق : استهداف الحوثيين للمدنيين والمنشآت تصعيد مرفوض والسعودية تملك حق الرد",
+     "published": "2026-12-05T10:36:04+00:00",
+     "views": 64,
+     "embeddable": true
+    },
+    {
+     "id": "xx1-vYnazxQ",
+     "title": "السفير رخا أحمد حسن : منتدى الدوحة يناقش تداعيات التصعيد الإقليمي وسيناريوهات التسوية",
+     "published": "2026-12-05T10:34:58+00:00",
+     "views": 35,
+     "embeddable": true
+    }
+   ],
+   "sources": []
+  }
+ ],
+ "mostWatched": [
+  {
+   "show": "elhekaya",
+   "video": "TXrv31QXIoM"
+  },
+  {
+   "show": "elhekaya",
+   "video": "mAmbL_uGEoA"
+  },
+  {
+   "show": "yehdoth",
+   "video": "7AWExwECWHw"
+  },
+  {
+   "show": "elhekaya",
+   "video": "tM8t5iz5fzA"
+  },
+  {
+   "show": "elhekaya",
+   "video": "o6xLtJLCXVA"
+  },
+  {
+   "show": "elhekaya",
+   "video": "7c2rNNucvj8"
+  },
+  {
+   "show": "yehdoth",
+   "video": "bbXMU-8lJHk"
+  },
+  {
+   "show": "elhekaya",
+   "video": "-KACiVDqUm4"
+  },
+  {
+   "show": "sahebat-alsa3ada",
+   "video": "lIWsjHuIews"
+  },
+  {
+   "show": "ma3kom",
+   "video": "IJSf8MU9zPg"
+  }
+ ],
+ "buildErrors": []
+}
