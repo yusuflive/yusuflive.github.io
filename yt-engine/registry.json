@@ -1,0 +1,6985 @@
+{
+ "channels": [
+  {
+   "active": true,
+   "handle": "@AboFlah",
+   "id": "UCqq5n-Oe-r1EEHI3yvhVJcA",
+   "name": "AboFlah",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@toyorbabytv",
+   "id": "UCHAbNxkU837UAkZ-OPtdUUw",
+   "name": "toyorbabytv",
+   "projects": {
+    "arab-youtube": {
+     "cat": "kids",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@rotanamusic",
+   "id": "UCNhqvQMXIgRfjAGmxQqdNRw",
+   "name": "Rotana",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ArabGamesNetwork",
+   "id": "UCV2JkEBmtfSYGAIlprAhAyQ",
+   "name": "شبكة العاب العرب | Arab Games Network",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SHoNgxxBoNg",
+   "id": "UC5hnxbraFmMPxv63U4hCwTQ",
+   "name": "SHoNgxBоNg",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@aljazeera",
+   "id": "UCfiwzLy-8yKzIbsmZTzxDgw",
+   "name": "AlJazeera Arabic قناة الجزيرة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlArabiya",
+   "id": "UCahpxixMCwoANAftn6IxkTg",
+   "name": "AlArabiya العربية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@beINSPORTS",
+   "id": "UCJUCcJUeh0Cz2xyKwkw5Q1w",
+   "name": "beIN SPORTS",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@karameeshchannel",
+   "id": "UCZ7V5FSAdPkRjPf64pPx9-Q",
+   "name": "karameeshchannel",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@khalejiatv",
+   "id": "UCsVQJ4sjopcYEQHxWnS2Spg",
+   "name": "روتانا خليجية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Meloncityshow",
+   "id": "UCDwbDyYQGQuLcyr0_gv1IeQ",
+   "name": "Melon City Show - برنامج ولاية بطيخ",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Omar_Abdulrahman",
+   "id": "UCdYt25YVNOQET06LMlr54aA",
+   "name": "عمر عبدالرحمن | Omar Abdulrahman",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@majd_alzakout",
+   "id": "UC6kMgNWdqXlq8ut-XWoANhw",
+   "name": "Majd Alzakout",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alafasy",
+   "id": "UCmMcOjsVehVlEOteyrhjI2Q",
+   "name": "Alafasy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlarabyTv_News",
+   "id": "UC65i3Fyq91uiUkIS0i5GLNQ",
+   "name": "العربي - أخبار",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mjrmgames909",
+   "id": "UCesOgVkywcnbAtyNf-XZ4AA",
+   "name": "MjrmGames",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MBCShahid",
+   "id": "UCokgtRLAWKNPdfFMaSfLLbA",
+   "name": "MBC Shahid",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@aburob",
+   "id": "UCQB9yZWLvcSNI9ruw74iF8Q",
+   "name": "Aburob",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ennahartvonline",
+   "id": "UC57OCoLoU6zAtBdJOmwg2vA",
+   "name": "EnnaharTv",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@abirsaghir",
+   "id": "UCgoKH0e1n5II305aJamUnWA",
+   "name": "Abir El Saghir",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HussainAlJassmi",
+   "id": "UC3WI3Ut8Hvc6kzlLcG0IJHw",
+   "name": "Hussain Al Jassmi | حسين الجسمي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@2mtv",
+   "id": "UClozwh5URilIQpDFeXch8qw",
+   "name": "2MTV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alnahareg",
+   "id": "UCtpL6HyBK-z16GbJguHf3JQ",
+   "name": "Al Nahar TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    },
+    "egypt-tv": {
+     "tvId": "nahar"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "handle": "@thesaudireporters",
+   "id": "UCGA_iwc3t5I1dVFff54wYGA",
+   "name": "TheSaudiReporters | سعودي ريبورترز",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EttounsiaReplay",
+   "id": "UCXzmMkXaHxMVlutDBD8goHA",
+   "name": "Elhiwar Ettounsi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlHadath",
+   "id": "UCrj5BGAhtWxDfqbza9T9hqA",
+   "name": "AlHadath الحدث",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@assala",
+   "id": "UCkToh0AM-mn01WOT2TFR6JQ",
+   "name": "Assala Nasri",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@omr94",
+   "id": "UC7lfpgPpjx7YvuE12_UcGrg",
+   "name": "عمر فاروق Omar Farooq",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "BH"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Mazzika",
+   "id": "UCxIoihijwX4BvHjPGjKrovg",
+   "name": "Mazzika - مزيكا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Dyl3r",
+   "id": "UCi0LRhUrjY8tLx7GYFNSo_Q",
+   "name": "Dyler | دايلر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EstubeGaming",
+   "id": "UC8z_uxBRoIjSeVRIeVaE9hQ",
+   "name": "EstubeGaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EchoroukTVOfficiel",
+   "id": "UCd9ox6D3VbhNp3kJNTxQzCQ",
+   "name": "EchoroukTV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@cuisinehalimafilali",
+   "id": "UCg-N83OHoYpeA-cDb2VXodQ",
+   "name": "cuisine Halima Filali شهيوات داري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SkyNewsArabia",
+   "id": "UCIJXOvggjKtCagMfxvcCzAA",
+   "name": "سكاي نيوز عربية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MustafaHosny",
+   "id": "UCwttCEi9Fq1DgTd5Anil6rQ",
+   "name": "Mustafa Hosny",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@husamkwaik",
+   "id": "UCUj6JTV-lR_DK2CttPK6N_A",
+   "name": "Husam Kwaik",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AbdulbaasitAbdussamad",
+   "id": "UCoD5-Dk95rFMtk5iCXqak6w",
+   "name": "@AbdulbaasitAbdussamad",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@almashhadmedia",
+   "id": "UCWnBTuzUUDpKhJPGuDQMynA",
+   "name": "Al Mashhad المشهد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Kwili",
+   "id": "UCGnCvNgWZ3T7hJJajjGYucA",
+   "name": "Kwili",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ma3kom",
+   "id": "UCcucB5aJ0xmv5OEKQwzAUjw",
+   "name": "معكم منى الشاذلي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    },
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ElissaKh",
+   "id": "UCwVXB9hCnLiarr3pZLmnr2w",
+   "name": "Elissa",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AbulSadiq",
+   "id": "UCLB2b6r4jfV4vs6Hvv0YO2g",
+   "name": "Abulsadiq - ابو الصادق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@DjalilPalermo",
+   "id": "UCaj2GeIsW6Xll26js9o4seQ",
+   "name": "DJALIL PALERMO",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alghadtv",
+   "id": "UCH4UNKBHSNwstan99YDoCVg",
+   "name": "Alghad TV - قناة الغد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Jojo_roza",
+   "id": "UCqE5IxHATOT_guDdUwoYnmg",
+   "name": "جوجو و وروزا JOJO \\u0026 ROZA",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@GamingOneDaily",
+   "id": "UCOhC3bo5Fbs6gQoCAJrwFJQ",
+   "name": "العاب يوميات واحد كيمري - Gaming one daily",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlsharqiyaTube",
+   "id": "UC4wI0bNpRBauwbKgRaQyTVQ",
+   "name": "Alsharqiya Tube",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Faresashourofficial",
+   "id": "UCguZq3Wm3YP9-UnL7VufcfA",
+   "name": "Fares Ashour",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MalekMaktabi",
+   "id": "UCga4N76Fl4sgcn30iwBs7aQ",
+   "name": "Malek Maktabi l مالك مكتبي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@othmanalkamees",
+   "id": "UCWjCSGhmSGu0VLf2mPFS0Kg",
+   "name": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@youm7",
+   "id": "UCbnJMCY2WSvvGdqWrOjo8oQ",
+   "name": "VideoYoum7 | قناة اليوم السابع",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@saudbrothersgaming",
+   "id": "UCsx34Mgq868blrmlALy9lJQ",
+   "name": "Saud Brothers Gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HopeRima",
+   "id": "UCfYI9exf8BUHVgMSiAZWs2A",
+   "name": "HOPE Rima",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Coach_Hasan_Mansour",
+   "id": "UCdFl9GvTuBuYiaJOrp18SCw",
+   "name": "المدرب حسن منصور - Coach Hasan Mansour",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@POWR.Kmstka",
+   "id": "UC4kb-WfHhIQoKyd6ixL9kWw",
+   "name": "كمستكا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@thmanyahPodcasts",
+   "id": "UCwjLh640nGXSGa9iHRS31ag",
+   "name": "إذاعة ثمانية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@obadakawji",
+   "id": "UCIUJg0fczWP5y2iqB6_WddQ",
+   "name": "obada kauoge مستر كوميدي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@moatazmatar_",
+   "id": "UCum7DSqLYPc23jsyds-X97Q",
+   "name": "القناة الرسمية للإعلامي معتز مطر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ayle-Faniye-Family",
+   "id": "UC86FsR43ajXMvVaEqB8WYtw",
+   "name": "Ayle Faniye Family - عيلة فنية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@hespress",
+   "id": "UCvyivffb2WwNKonKiLwVAEQ",
+   "name": "Hespress",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SyriaTelevision",
+   "id": "UCJsZ22yL1IW0R2u0jnnyYog",
+   "name": "Syria TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ABOD-AMJAD",
+   "id": "UCUgngAJpHuDOMR_Pm6yMa6A",
+   "name": "عبود . Abod",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ahmadmahroom",
+   "id": "UCsheS2LTx_Q46wr_5lygTfg",
+   "name": "Ahmad Mahroom",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@rozzah03",
+   "id": "UC3OUJW7JMsV2K2NmrmVGl9w",
+   "name": "Rozzah",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MurtazaHarb",
+   "id": "UCxo2RHnwrKjYHPB9HoKR5Aw",
+   "name": "مرتضى حرب - Murtaza Harb",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Safert_Altabkh",
+   "id": "UC4T6rU5lum2Bp_kq7gc9y_A",
+   "name": "سفيرة الطبخ ام انوار",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TeamFalconsGG",
+   "id": "UC8tgxAxKG7vYG6F7FoZVi4A",
+   "name": "Falcons",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alsumaria",
+   "id": "UCWhdSvXarykqCL4fqS3rm1Q",
+   "name": "Alsumaria السومرية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@sirlaith",
+   "id": "UC_p0rmvFQx8nUsVYWyTLJYQ",
+   "name": "Sir Laith",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LBCILebanonOfficial",
+   "id": "UCpE6gpKewomi17XDyPfpFjA",
+   "name": "LBCI Lebanon",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@rashedalmajid",
+   "id": "UCpbRCTCwZHVQMqNRKCa8Wqw",
+   "name": "Rashed AlMajid | راشد الماجد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mortadaradawy",
+   "id": "UCZzAekV7LXD_uvBKa7My0jg",
+   "name": "Mortada Radawy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@IBNHATTUTA",
+   "id": "UCwX3zPzHYYxU3qqbH3KVdVw",
+   "name": "Ibn Hattuta Travels",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TVyemenshabab",
+   "id": "UC0tSaXfJ_YIXshmvFlEsUcg",
+   "name": "قناة يمن شباب الفضائية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@falhmrany",
+   "id": "UCR9SR-N3X8eKObeWdYYd6_g",
+   "name": "ابو طلال الحمراني - سوالف طريق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ABtalks",
+   "id": "UCUgpEOv92-iovYJWZi7tT6A",
+   "name": "#ABtalks",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@haltaalamtech",
+   "id": "UCqTkFz1f2q2-nwpTekI0_UQ",
+   "name": "هل تعلم؟ علوم وتكنولوجيا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlmahriahTV",
+   "id": "UCuP3I0KTQqLR0z9GT6mls9w",
+   "name": "قناة المهرية الفضائية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@cbcsofra",
+   "id": "UCCdCsHQRURiTXwDwwW6fx0w",
+   "name": "cbc Sofra",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@aljazeeradocumentary",
+   "id": "UC0LSnqrwqtMwl2YwfUpO66g",
+   "name": "Al Jazeera Documentary الجزيرة الوثائقية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@cuisineTima",
+   "id": "UCyhqIgshhPDSR-nYe8OHWBQ",
+   "name": "cuisine Tima مطبخ تيما",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Aljadeedprograms",
+   "id": "UC5f_fxJa5G9AR9L3J5Z2I4A",
+   "name": "AL Jadeed",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Chefolatashman",
+   "id": "UC68LF5318HGGRHz_YWkBi_g",
+   "name": "اطيب الوصفات ymiii",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Echourouk_news",
+   "id": "UCI1x-9TX2eCgrBzZGJLeyNQ",
+   "name": "Echorouk News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EFNETWORK",
+   "id": "UC8UMer6lHgbnj6XCNQIL-Pw",
+   "name": "وثائقية أحداث وحقائق روايات",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@muslimofficiall",
+   "id": "UCnbJEBPENQtBfUHcix1R6UQ",
+   "name": "MUSliM - مُسلِم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@iMADTechs",
+   "id": "UCK2dUwh9zCm6fwZhQoBDNfQ",
+   "name": "iMAD Tech",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@husseinyahya1",
+   "id": "UC7p4w3doAtAqKDOjevcHt8g",
+   "name": "Hussein Yahya | حسين يحيى",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@fadelchaker",
+   "id": "UCzKaBQDTjmqL1GLwJfxtqXg",
+   "name": "Fadel Chaker",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ObaydFox",
+   "id": "UC8F8MJyWevV2EzzLxZnSRLg",
+   "name": "Obayd Fox | عبيد فوكس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@PMNExtra",
+   "id": "UCVgZpLI9weAUFk9Y3OOtdyg",
+   "name": "PMN Extra",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Gaming_Center",
+   "id": "UCFx3j0DLkcCU3aTKJnb8-Ug",
+   "name": "جيمنج سنتار | Gaming Center",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlyTotyGaming",
+   "id": "UCkAMm0hAJ67ynwZxtxez32Q",
+   "name": "Aly \\u0026 Toty Gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@KhalidImranofficial",
+   "id": "UCZTFVMQGAVW-HhwkYa7gGcg",
+   "name": "Khalid Imran official",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@douziofficial",
+   "id": "UCAptYoIT2v03gxBVcZ1Qa6Q",
+   "name": "Douzi دوزي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MeM_",
+   "id": "UCySCw89th9lUBVXksTl4lKw",
+   "name": "MeM's Diy ميـم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@BilalFadili",
+   "id": "UCw81FIQlzaVxgiQKiqTuCBQ",
+   "name": "Bilal Fadili",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SahibetAlSaada",
+   "id": "UC1EU5UfXCmXNqvOy1OWFAAA",
+   "name": "صاحبة السعادة | Sahibet Al-Saada",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    },
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HatimAmmor",
+   "id": "UCX_lLBpYS7FtqmSSFs3esig",
+   "name": "Hatim Ammor l حاتم عمور",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%B3%D8%A7%D8%B9%D9%87.%D9%85%D8%B9.%D8%AD%D9%86%D9%81%D9%89",
+   "id": "UCJoqNuucWKEijoBvzLVXh6w",
+   "name": "hanfy alsayid",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MARWENNORDO",
+   "id": "UCIXt6QfV1V6fPmw7VGddWpg",
+   "name": "MARWEN NORDO",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@NoahAl-Huwaiti",
+   "id": "UCnPf2MC8w1unBAIUrr_qaPw",
+   "name": "Noah Al-Huwaiti",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@royatv",
+   "id": "UC_0F7pdI2lfiEGF0Lpa269Q",
+   "name": "Roya TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MUSAEDALFOUZAN",
+   "id": "UCqe2V_eejw-b5SeOw63TQNw",
+   "name": "M12 ALFOUZAN - قدم الكرة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@badralezzi",
+   "id": "UCtz7FuMKqRqjMgJCn2cqkpA",
+   "name": "badr Alezzi l بدر العزي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@DrHazemShouman",
+   "id": "UCPuLTQ4ftEgpxfdSlN3Guhg",
+   "name": "Dr. Hazem Shouman",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Elhekayashow",
+   "id": "UC1F59TWMyxxVKI-8sWaI5nA",
+   "name": "الحكاية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    },
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Maz",
+   "id": "UCYlIvkm-3gh_UWsHbrW8WUg",
+   "name": "Mazen - مازن",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MokhbirEqtisadi",
+   "id": "UC4kRorAXuIkyIX6vwXKaLWg",
+   "name": "المخبر الاقتصادي - Mokhbir Eqtisadi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ayzmnz",
+   "id": "UCk958btAWmF6wwPLtuZLhZg",
+   "name": "Ayman Az l ايمن",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ajplusarabi",
+   "id": "UCnVGseMUtv2yFNC-dQ2JdSw",
+   "name": "AJ+ عربي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ahmed_Said",
+   "id": "UChc0Yw9NkSb8Thy53MsM3gw",
+   "name": "المواطن سعيد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlaOfficial",
+   "id": "UCldUc3lPRbibHFOomDrypXA",
+   "name": "A.L.A",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Yazan_Shorts98",
+   "id": "UCBZgBWabmWhC55sMFb9W7fA",
+   "name": "يزن شورتس - Yazan Shorts",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaudiQuranTv",
+   "id": "UCos52azQNBgW63_9uDJoPDA",
+   "name": "The official channel of KSA Qur’an TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AmrKhaled",
+   "id": "UCjxcF4A7pCyWsuJcZOymF_g",
+   "name": "Amr Khaled | عمرو خالد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@koraplusegy",
+   "id": "UCoTREVo1yJwXXDY0TbTA4EQ",
+   "name": "kora plus",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D9%86%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A",
+   "id": "UCpPZKwayH_pWPF20Ls0hgVw",
+   "name": "الشيخ نبيل العوضي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MyriamFares",
+   "id": "UCMiPhkcJiT4Z7qgsO3FXQFg",
+   "name": "Myriam Fares",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@elkamali",
+   "id": "UCASAOTD6fMPEg8jmO4nPblQ",
+   "name": "قناة الشَّيخ سَعيد الكَمَلي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Mr_WARTA",
+   "id": "UCngPIMMDtIoMJznCqcB8PqQ",
+   "name": "Mr WARTA GAMING",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HusamAlRessam",
+   "id": "UCiUcGTeAIOdKPS8wIFHMjxg",
+   "name": "Hussam AlRassam - حسام الرسام",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@uaesupersport",
+   "id": "UCA6VNcthvobYO48O1AIMQQg",
+   "name": "Ali Al-Hamoudi On Cars",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Locobrothrs",
+   "id": "UCcWlB8MrLO4CHOd8HFiPGDg",
+   "name": "Loco brothers",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hibapresstv",
+   "id": "UC8iF3lsanJr6kAvkQXUhwZQ",
+   "name": "Hibapress",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AbdulMajeedAbdullah",
+   "id": "UCYQ3DAllJiVy0YZfUm9K6Xw",
+   "name": "عبدالمجيد عبدالله | Abdul Majeed Abdullah",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@aljazeera360",
+   "id": "UCWxc7ue-jGlL5ypOHX_i0Bg",
+   "name": "AJ360 - الجزيرة 360",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Da7ee7",
+   "id": "UCqW7G8SmyeEeQYzLOk5tdSg",
+   "name": "Da7ee7 - الدحيح",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@sasamh",
+   "id": "UC28lVUkaG6YR20p8uvKlD5Q",
+   "name": "مصطفى حسن sasamh",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Khoubai",
+   "id": "UCJgfj0DxWN0k1UuB5wiDf8A",
+   "name": "Khoubai",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaudiGamer",
+   "id": "UCdHyMy7pxEYUUEJYhAK7pwQ",
+   "name": "Saudi Gamer - سعودي جيمر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mmoshayagaming4620",
+   "id": "UCUF4V3uJH18tcU4Iomj-pMg",
+   "name": "mmoshaya gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaudiChannelOne",
+   "id": "UC2mWeEHv9IY6i74okFMkGPw",
+   "name": "السعودية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alsharawiofficial",
+   "id": "UCijSEIUA72pyzSNOf_lx5ng",
+   "name": "القناة الرسمية لفضيلة الشيخ محمد متولي الشعراوي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Balqees",
+   "id": "UCQd1_s2J6NvI-7YYN6MkIxA",
+   "name": "Balqees | بلقيس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "n",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@king-gta",
+   "id": "UCEcube7ROjRe__q3EfhE3fw",
+   "name": "King GTA - بلعيد سليطاني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%82%D9%88%D9%89_%D9%84%D8%A7%D8%B9%D8%A8",
+   "id": "UCC4bmioV8DXguc5iJCsWrZw",
+   "name": "نت IRAQ",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@GAMERSNACK",
+   "id": "UC1KysDNrX5h8f5Hid62wX_Q",
+   "name": "GAMER SNACK | جيمر سناك",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RayanShaded",
+   "id": "UChIFKrQlB30AF-u0w8F4BQQ",
+   "name": "ريان شديد | Rayan Shaded",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlAHLYTVCHANNEL",
+   "id": "UCmeqakSoEdmxEtTnCFSbunw",
+   "name": "Al AHLY TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D9%82%D9%85%D8%B1%D9%85%D8%B4%D8%B1%D9%81",
+   "id": "UCQA0zPBoESm_mr5ZRsNWCbw",
+   "name": "قمر مشرف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@laylajawadchannel",
+   "id": "UCoAFqg8GCC3l44hX2Fv02Cg",
+   "name": "layla jawad channel",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AHMED.WAHEED",
+   "id": "UCmGMxSwZwpvt8E3FQM1Svaw",
+   "name": "احمد وحيد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RoyaNews",
+   "id": "UCsDQbVxQjBuFOa98vxRlbVQ",
+   "name": "Roya News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@hamzaabdrzaq",
+   "id": "UC5rUhLWmnTZWtdd8rI9xiCw",
+   "name": "Hamza Abdrzaq",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ALJadeedNewslb",
+   "id": "UC4JCsTLFcHGk10qpiNMh0Ww",
+   "name": "AL Jadeed News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@cheb-hichem-tgv",
+   "id": "UCSYnccraclZuyv5Szd2ZU7Q",
+   "name": "Cheb Hichem - Tgv - الشاب هشام",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AtheerPlatform",
+   "id": "UCMQ18I4n6ccOSNDLfdhrUbQ",
+   "name": "Atheer - أثير",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Gamerawi",
+   "id": "UCmkIXsLPceFpim2-Cm4kZ-g",
+   "name": "Gamerawi - وسيم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Huna.Amman.Official1",
+   "id": "UCuhCg-204VOonpbgfVn92TA",
+   "name": "Strategy Live",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ElzeroWebSchool",
+   "id": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+   "name": "Elzero Web School",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ElHusamo",
+   "id": "UCBFnkaNDi57OD6O8Z4cFPXA",
+   "name": "El Husamo",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@BidonWaraq",
+   "id": "UC7mCgzz-LYRt-a3mCvUbccg",
+   "name": "بودكاست بدون ورق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@bohemiankitchen",
+   "id": "UCGeNnbrPXNJb5wfUfdjaWag",
+   "name": "Bohemian Kitchen",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Mariaqahtan.1",
+   "id": "UCJ738zkiBJnxpDQN-rlLh_A",
+   "name": "Maria Qahtan",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ali-asy",
+   "id": "UC78Fm6IFedzMdq4I8B1KV8Q",
+   "name": "القارئ علي عبدالسلام اليوسف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@shababalbumb",
+   "id": "UC-ItnXgSxjJXXyjifNBFSVw",
+   "name": "عامر | شباب البومب",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@zyadcomedy",
+   "id": "UCFM131Lvri3Cqod5PPeLc6g",
+   "name": "Zyad Comedy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RoyaComedy",
+   "id": "UC5G85jJLODwu50JYfE3x1BA",
+   "name": "Roya Comedy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ali_altolqanee",
+   "id": "UC-zM-uXAlX4UCQcfYD-G4Bg",
+   "name": "Mr. Ali Al-Talqani",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Riyadiyatv",
+   "id": "UCLo2xigvxv9ksxp78AyCBTw",
+   "name": "The official channel of KSA Sports TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaudiNewsTV",
+   "id": "UCV01ajGl6nt09h40iDoHDNg",
+   "name": "قناة الإخبارية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@wasafatomhaitam",
+   "id": "UCj56BllVAuxMJ9F2JpSqX2g",
+   "name": "وصفات أم هيثم wasafat oum haitam",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AsharqNews",
+   "id": "UCRJUVYt9gjg8MnlGacySUdg",
+   "name": "Asharq News - الشرق للأخبار",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LilaTV",
+   "id": "UCVjAUYDzNh8OxezgGf8Lb2g",
+   "name": "Lila TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "kids",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AJSyriaNow",
+   "id": "UCqPP4dbgr9Uddnzzuzr8qXQ",
+   "name": "SyriaNow - سوريا الآن",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@waelkfoury",
+   "id": "UC1F4CV2YjvxKgNOOFqd_dfQ",
+   "name": "Wael Kfoury | وائل كفوري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%B9%D9%84%D9%88%D9%85_%D8%B1%D8%AC%D8%A7%D9%84_%D8%A7%D8%A8%D9%88%D8%B9%D9%84%D9%8A",
+   "id": "UCltQuk46iR8PK0K8jlgP1qg",
+   "name": "علوم رجال - ابوعلي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "n",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlMasryAlYoum",
+   "id": "UCP4rilfFKdjXRC1guWNZ85g",
+   "name": "AlmasryAlyoum المصري اليوم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Haithamyousiftv",
+   "id": "UCEUmAqfqqqeMEtp4VF83oRA",
+   "name": "Haitham Yousif / هيثم يوسف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alaazeyd",
+   "id": "UC1nYxilriVfAsWdbz4cDjAw",
+   "name": "Alaa Zeyd",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Nebrqa",
+   "id": "UC00C64NvwMrb0mIjJ35YSlw",
+   "name": "نبراس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@almayadeennews",
+   "id": "UC9YbjpvsFZytS0DnO1FnTKw",
+   "name": "Al Mayadeen News - أخبار الميادين",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Alahly",
+   "id": "UCA86pBGxVPZGrTeTecOtjew",
+   "name": "Al Ahly SC - النادي الأهلي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@dalilk4ielts",
+   "id": "UCDJhR5ozxY4EFGbpz140EJw",
+   "name": "دليلك للايلتس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "edu",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@GodusBros",
+   "id": "UCvAIjY994MvAGnqHl930IKQ",
+   "name": "الأخوين قدس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Fahem.Podcast",
+   "id": "UCuIayeub56xP83u7u-_d-SQ",
+   "name": "فاهم بودكاست",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@tul8te",
+   "id": "UC5a1OK2lI0Q2x2jyJSDyc7A",
+   "name": "TUL8TE",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Eqkawkab",
+   "id": "UCjMdgUQQM68S7tdXspE45Ag",
+   "name": "اقتصاد الكوكب",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Joudykhaled75",
+   "id": "UCh3Xbot_92krEArAF7fPbDA",
+   "name": "Joudy Khaled",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ahmedsafwat87",
+   "id": "UCKlV-wum9O6dStdB49fJrlQ",
+   "name": "أحمد مبارك",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Dr.Haitham_Talaat",
+   "id": "UCLj8UFOcdFrvlh24Lw7jrgA",
+   "name": "د. هيثم طلعت Dr. Haitham Talaat",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@os.sksk94",
+   "id": "UCeNGmVWJkANlhB90TKvkQCA",
+   "name": "اسامة داود",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@zayedgaming451",
+   "id": "UC4TxgMqbSaNeWJAnp6aKbyQ",
+   "name": "Zayed Gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@jenjoon",
+   "id": "UC_SEdVk8EOw7COe9lfWThyg",
+   "name": "JenJoon",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@selfiesport",
+   "id": "UCrMd6lrIFEniqb_J1_p_Q7g",
+   "name": "سيلفي سبورت",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@onenewsiq",
+   "id": "UCrAVy9XscAjgeObPFg_ct9w",
+   "name": "وان نيوز One News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@thmanyah",
+   "id": "UCQPalfEYxVLs8nEB4LutApQ",
+   "name": "ثمانية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@raghebelsergany",
+   "id": "UCCFclvIzI-oqdzQcJ-OOhEg",
+   "name": "Dr. Ragheb El Sergany",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@DrAlSuwaidan",
+   "id": "UCTW4teojDBh2Bs2cDSMgztA",
+   "name": "د. طارق السويدان",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alsayyed_ah",
+   "id": "UC7AbKZa30XPMInZIsViiBOQ",
+   "name": "أحمد السيد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Bader",
+   "id": "UC7xBXp4oi8hzZrBFy-ijglQ",
+   "name": "بدر الشعيبي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@fedaaadeen",
+   "id": "UCMzbNvfJ4osPOxbjI0K5BeA",
+   "name": "Fedaadeen فداءالدين",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlArabiyaEgypt",
+   "id": "UCa-jN3rnNKQF_qawHCQTmBQ",
+   "name": "العربية مصر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Madrasa",
+   "id": "UCq0wtwcAmYtS3VUCgh1BWAg",
+   "name": "Madrasa",
+   "projects": {
+    "arab-youtube": {
+     "cat": "edu",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AdamOfficial",
+   "id": "UC3uOwAgmquYz0bPNcvXILzg",
+   "name": "Adam | آدم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ExtraComedyEG",
+   "id": "UCtQ4BLvqJlbewYWogDiCK_g",
+   "name": "Extra Comedy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Q8span",
+   "id": "UC47LGzsWJnd0D2jriVbtzdQ",
+   "name": "Q8spanish - ابو محمد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Angham",
+   "id": "UC1sr8dwdTQkMAUaKxOnBrWg",
+   "name": "Angham",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@yousef_ali212",
+   "id": "UC4Pc-9xCGTTlRfPg1xEDj_w",
+   "name": "بورياان",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1%D9%87%D9%85",
+   "id": "UC01O_nmkoyCOEm8GikoPqkA",
+   "name": "أسرارهم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Aimn_Al-Qasemi",
+   "id": "UC6A64rLRLwmk_ZOgdctgpNg",
+   "name": "زوايا مظلمة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@minanaderofficial",
+   "id": "UCfnmeEVx3CyWbUvSJLztQ7g",
+   "name": "Mina Nader مينا نادر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9%D9%84%D9%84%D8%B4%D9%8A%D8%AE%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D9%85%D8%AD%D9%85%D8%AF%D8%AD",
+   "id": "UCr4Kz8-cozLWzGYa1WICePw",
+   "name": "القناة الرسمية للشيخ الدكتور محمد حسان",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ne3rafChannel",
+   "id": "UC86A7w1XPf09P2ga9gViVUg",
+   "name": "Ne3raf | نعرف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@elamri.page.officielle",
+   "id": "UCFQWoC4qoKjr3Dm7Ead969w",
+   "name": "القناة الرسمية للأستاذ ياسين العمري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EidaAlMenhali",
+   "id": "UCeZXte1CWJI8QaO1t1fmBvQ",
+   "name": "عيضه المنهالي | Eida Al Menhali",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alfalkyalialees",
+   "id": "UCyYBIF8f3Ub_wecaPCUqhQg",
+   "name": "الفلكي علي العيس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AnwarPRO",
+   "id": "UCRPa99PnciHAIJZlRPTz-Ng",
+   "name": "anowyt",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D9%8A%D9%88%D9%851",
+   "id": "UCT0vBsxA2KFl9-QdEl7xH7g",
+   "name": "الجزائر اليوم | Algeria Today",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@messigaming10",
+   "id": "UCLKk-PWbcOTB3qyMWsfs8ag",
+   "name": "MessiGaming10",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@osgaweesh",
+   "id": "UCErgcFPND-Hagk8PkNIJvww",
+   "name": "أسامة جاويش - Osama Gaweesh",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D9%81%D8%B1%D9%8A%D9%82%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%84%D8%B3%D9%88%D9%85%D8%B1%D9%8A",
+   "id": "UC_yyeOqFIzKVVbvB8VoT6OQ",
+   "name": "فريق الفن السومري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@leilaabdellatif",
+   "id": "UCsXraAZI9oRV4YkHwz6Y1tQ",
+   "name": "Leila Abdellatif ليلى عبد اللطيف القناة الرسمية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SallyFouad",
+   "id": "UCm_eRHFbWG0U4q_E3mPyw8Q",
+   "name": "Sally Fouad",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D9%82%D8%B5%D8%A9%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1%D8%A9",
+   "id": "UC7tWcu7bd6x5UMmrxn_vEkA",
+   "name": "القصة الاخيرة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@kasoest1",
+   "id": "UCAn9A1IAaczaFpHmRZ7Z9uQ",
+   "name": "KasoEst",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RamyEissa",
+   "id": "UCtmm-CyvZw5XeJyNUf8_3yA",
+   "name": "رامي عيسى ( للمهتدين )",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AliAl-Mayahi8",
+   "id": "UCJxQByGJHN-6TB9oiIVlGCw",
+   "name": "الشيخ علي المياحي | Sheikh Ali Al-Mayahy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D8%A8%D8%AA%D9%87%D8%A7%D8%AC_%D9%83%D9%88%D9%85%D9%8A%D8%AF%D9%8A%D8%A7",
+   "id": "UC9C5EDlAtLgt1dzT1L7S1Ow",
+   "name": "Mohammad Al sharef",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A",
+   "id": "UCUmG2apz93ica-caK3eSlug",
+   "name": "ذو الفقار المغربي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@adsportstv",
+   "id": "UCF8Fpc7bPHC8Jrflci-mUiQ",
+   "name": "AD Sports",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@tabaakhayn.afrah.masr1",
+   "id": "UCPCuxivOGRsF7NEb3DY3_cQ",
+   "name": "طباخين افراح مصر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HatimAliraqiOfficial",
+   "id": "UCALGlKiq1qEIBgFbvN3GhVA",
+   "name": "Hatem Aliraqi - حاتم العراقي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "n",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AhmedAlshammari",
+   "id": "UCx_YHHML3lXhYq4fwp_XhsQ",
+   "name": "Ahmed Alshammari",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@bymahfoof",
+   "id": "UCABzsyFLLA-fKu05lR-49RA",
+   "name": "محفوف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@IRAQFOOTBALL",
+   "id": "UCqWirUc9YeLkzYA1LO9aj9g",
+   "name": "معرض الكرة العراقية المصور",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaudiSunnahTv",
+   "id": "UCROKYPep-UuODNwyipe6JMw",
+   "name": "قناة السنة النبوية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@atfalwamwaheb",
+   "id": "UCRjAdwVy1IHXAAi7O3wtrDg",
+   "name": "اطفال ومواهب atfalwamwaheb",
+   "projects": {
+    "arab-youtube": {
+     "cat": "kids",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@shymaaabdelwahab",
+   "id": "UCazu2Cg_IIw5d1xg0FnA2dw",
+   "name": "أطيب الوصفات العالمية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@nawarh.mohanad",
+   "id": "UC4pnNCA5AIsqVSIg7F-7Yeg",
+   "name": "يوميااات نواره \\u0026 مهند",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Saidani-Philo",
+   "id": "UCwy5nzYHV06XfP9iixv_BZA",
+   "name": "أستاذ الفلسفة. خليل سعيداني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@egychanal",
+   "id": "UCzi-lHRoixTjQDam-G1geyQ",
+   "name": "قناة مصر ـ Egypt Channel",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%AC%D9%88%D9%86",
+   "id": "UCbZh9AhtTJ3KkqoZS7Wxfcg",
+   "name": "جون المصرى",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hindchaouaou",
+   "id": "UCW09bDDZFA-sFS3GIAh5UiQ",
+   "name": "Hind chaouaou",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlQaheranewstv",
+   "id": "UCktyejXTxWaKfrgp1Oq7CMQ",
+   "name": "AlQahera News - القاهرة الإخبارية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    },
+    "egypt-tv": {
+     "tvId": "qahera"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "handle": "@royakitchen",
+   "id": "UCR5RnJywFDicUFcPlsQ0jFw",
+   "name": "Roya Kitchen",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@iraq.reciters",
+   "id": "UC9cTcZvU4dn5TOHyEnMk9XA",
+   "name": "قراء العراق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AL24newschannel",
+   "id": "UC2TJu-b6OCHIxW-TvoF5NSQ",
+   "name": "AL24news - قناة الجزائر الدولية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alzargatv",
+   "id": "UCLHX3ruk6OdL9WR6LLWc84g",
+   "name": "قناة الزرقاء - Alzrga TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@OmarsCooking",
+   "id": "UClclSLxRUbo15aSSUwuRXEw",
+   "name": "Omar's Cooking - عمر في المطبخ",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@yementarab",
+   "id": "UCQ-DwcEorLLexGzVlFSMT6A",
+   "name": "Yemen Tarab - يمن طرب",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alisaed",
+   "id": "UCbNtkXxdm4lCCWy79ngcsfg",
+   "name": "Ali Saed - علي سعيد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ammartaqi",
+   "id": "UCXJtxt7XVJLgxgU3s7Oqy5Q",
+   "name": "Ammar Taqi | عمار تقي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Mariom21",
+   "id": "UCe6OqSyguDkUvwwoCO90hig",
+   "name": "Mariom 21",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "BH"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AJplussaha",
+   "id": "UCEg4_mU2CqqtQxWwzL_uh-w",
+   "name": "AJ+ ساحة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@-saudiproleague",
+   "id": "UCqXAWrjSgLb0EPa_icPt-pw",
+   "name": "الدوري السعودي للمحترفين - Saudi Pro League",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@zaroutagaming",
+   "id": "UC4EjU4CPon8F6-s94pJVtSw",
+   "name": "ZAROUTA GAMING",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Alrashed1231",
+   "id": "UCzlegKGuJ7NNt-amwTC6Jhw",
+   "name": "قناة الشيخ خالد الراشد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Gossipsonline1",
+   "id": "UCc93ztBYTVmTY4Ej8MVOSbw",
+   "name": "Gossips",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Men3m2",
+   "id": "UCVGe4nrz_gpqvI-aI_gcuuQ",
+   "name": "منعم ❷",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@fareskatrya1",
+   "id": "UC-aMuQi3pZokBBQIN6paa9Q",
+   "name": "Fares Katrya - فارس قطريه",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Shrouk501",
+   "id": "UCHLJsqHk_EEULrcbVp9UV7A",
+   "name": "شروق علام",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@lessonssheikhbassamjarrar",
+   "id": "UCeM3H72v5rzf_4J5aZV8BmQ",
+   "name": "Lessons of Sheikh Bassam Jarrar",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "n",
+     "cc": "PS"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MohammadShehata-Official",
+   "id": "UCAUh5WfOqrTISTrdC3wq_sQ",
+   "name": "Shehata Deutsch الالمانية مع مستر شحاته",
+   "projects": {
+    "arab-youtube": {
+     "cat": "edu",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@lotfyzakaria",
+   "id": "UCAdCmTZIOcGfrRf0BLICDQw",
+   "name": "lotfy zakaria",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mamlakacuisinedz",
+   "id": "UCflvgEMrg5Bbvihal1FcQQw",
+   "name": "مطبخ مملكة أم جزائرية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@bilalfadililive",
+   "id": "UCEnGEr-aHM3uNFnWi77Mtnw",
+   "name": "BilalFadili LIVE",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlMamlakaTV",
+   "id": "UC0jiFAzTgl17k7awGbuoYew",
+   "name": "AlMamlaka TV - قناة المملكة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@saudiauto",
+   "id": "UCBWLmHxhLPM0APux1vOGD5w",
+   "name": "سعودي أوتو",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@walahumyahzanun",
+   "id": "UCVI1sGpJouRfnfilTK4brpQ",
+   "name": "(ولاهم يحزنون)_Walahum yahzanun",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC%D8%A7%D9%84%D8%B3%D9%84%D9%81%D9%8A%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
+   "id": "UC8semOV-MqT3enT4M0mS1ow",
+   "name": "المنهج السلفي بالسودان",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SD"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TheNationalUAEchannel",
+   "id": "UCGYf0VFdlSTzcJghW9z1DAA",
+   "name": "The National News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@chafia.maghribiya",
+   "id": "UCqELTacOtlZnBdSE7EAhHWw",
+   "name": "شافية المغربية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SharkTankEgypt",
+   "id": "UCBSl4HRsOyRY_dS72keHZDw",
+   "name": "Shark Tank Egypt",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ntflex",
+   "id": "UCS1P6y8aty3qc9ZCxVEBrJw",
+   "name": "نتفلكـس المساكين",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MashaEntertainment",
+   "id": "UC7Su1hPIl-1RSwI85X8-nEQ",
+   "name": "Masha Entertainment",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@msmarzx",
+   "id": "UC3wnNgECWNiz5dLq20x2_tA",
+   "name": "القرد مسمار",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LearnArabicKhasu",
+   "id": "UC9rnrMdYzfqdjiuNXV7q8oQ",
+   "name": "Learn Arabic with Khasu",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Fairuz1935",
+   "id": "UCKXmVTvVMQz_fggy66HlgQQ",
+   "name": "Fairuz",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MazHJGaming",
+   "id": "UCl9V1Ck41MZfBE38VM4Pa_A",
+   "name": "Maz Gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AsharqDoc",
+   "id": "UCArK7aSQ68vRCiJY2m7spkA",
+   "name": "Asharq Documentary الشرق الوثائقية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LibyaAlAhrartv",
+   "id": "UCVSdMOzC-V1baALMe5HaKiQ",
+   "name": "Libya Al-Ahrar",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "LY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Khamsint_ektesad",
+   "id": "UCegqXMgQA12ZF_G2BQFTjqw",
+   "name": "خمسينة اقتصاد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%85%D9%8A%D8%B1%D8%A9%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9%D8%A7%D9%84%D8%A8%D9%84%D9%8A%D8%AF%D9%8A%D8%A9",
+   "id": "UCQH4G5lJ8cn2qS1aBGnnYqQ",
+   "name": "اميرة المطبخ الجزائرية البليدية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@carsbymaged",
+   "id": "UCZie0DY6bpB7121M763-Qmw",
+   "name": "Cars By Maged",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ElheddafTVCompte",
+   "id": "UC9x5Chj61xxpXWgZ376pwjg",
+   "name": "Elheddaf TV Compte",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%AC%D8%A7%D8%B3%D9%85%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A",
+   "id": "UCPnW7QpAcBiviy-IPdWOJtA",
+   "name": "جاسم العوادي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@codeamraouimehdi",
+   "id": "UCx5lF5h15w86yxe3YcP5WRg",
+   "name": "Code Amraoui Mehdi لتعليم السياقة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "edu",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@_rimaro",
+   "id": "UCyzoYcza2mV74jjl0T3d9oQ",
+   "name": "ريمارو _ Rimaro gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HazzaAlblushi",
+   "id": "UCEiEQLs1HFaS4LXmRPdRYgA",
+   "name": "Hazza Alblushi l هزاع البلوشي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RotanaMousica",
+   "id": "UCM96e_r6hk9tRT0X_McU9pQ",
+   "name": "Rotana Mousica",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@tonygaming10",
+   "id": "UCtvsfbEiJmj3-54ACJH-Jxw",
+   "name": "TONY GAMING",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@elbotola",
+   "id": "UCeOK-Kblp7K-M9xbAPSL7VQ",
+   "name": "Elbotola",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@KhaliDasEC0",
+   "id": "UClZ6iiejnLTZlzrSzNsqx1Q",
+   "name": "KhaliDasEC0",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@riwaythom",
+   "id": "UCqt9jXul9KLcMvB5h1zraaw",
+   "name": "بودكاست روايتهم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8",
+   "id": "UCRx3E7iE9Sz33jw7jswIPtw",
+   "name": "أصحاب في الألعاب",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlekhbariahSY",
+   "id": "UClm30t2F4FHzzkN9Irtr-8A",
+   "name": "قناة الإخبارية السورية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@cyclingaroundafrica",
+   "id": "UCeV5u94OdihK5FNbo01ffig",
+   "name": "cycling around africa /عبر إفريقيا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@thmanyahsports",
+   "id": "UCj-2hfXdYPPNcLqcBeW3y8g",
+   "name": "رياضة ثمانية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@D-BOYofficial1",
+   "id": "UCsMBRAIsyF12BbmyLBvnqjw",
+   "name": "D-BOY",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mecaniquemoktartunsie",
+   "id": "UCB8WHef6qjldoieYZ9QjciQ",
+   "name": "Mokhtar Tunisia mechanics",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D9%82%D9%86%D8%A7%D9%87%D8%AF%D9%87%D8%AF%D9%87%D9%87%D8%AA%D9%8A%D9%88%D8%A8",
+   "id": "UCTQV2a4DbgMeRtoL6vS8opQ",
+   "name": "قناه دهدهه تيوب",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ThatsSoRachel",
+   "id": "UCRdJDcCYeElWuxbZ4IssI6w",
+   "name": "That's So Rachel",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@howiyapress",
+   "id": "UCSe5jomgbdEuMHhXhLdsXJA",
+   "name": "موقع هوية بريس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@hhh_1",
+   "id": "UCy__yJgbmsM7dn5qXCdtPFw",
+   "name": "هاشم الحرضي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TabkhDjazairiOfficiel",
+   "id": "UCsXHEwfPoaMSJHOoU60USvw",
+   "name": "طبخ جزائري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlrayyanTV",
+   "id": "UCK8LcweIXy4BGzTqjoj01DA",
+   "name": "AlrayyanTV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "kids",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@huda.1h1",
+   "id": "UC31LW1Z5toPlSU4st584HXQ",
+   "name": "HUDA KHALED هدى خالد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Mohammed.ALbosyle",
+   "id": "UCX7ES1dnlp7EB4XcKeQIVaQ",
+   "name": "محمد البصيلي - Mohamed Elbosely",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@3ABSI2",
+   "id": "UCNz2fkEMK6BT0g3682z7OCg",
+   "name": "3ABSI",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ComeToPalestine",
+   "id": "UC1_Zt0J940sz-t_dzc__bWA",
+   "name": "يلا معانا ع فلسطين Come to Palestine",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "n",
+     "cc": "PS"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EmadRashadOsman",
+   "id": "UCot8nKYIwoKrQGnEvhI4q7Q",
+   "name": "Emad Rashad Othman",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@1ststepgaming",
+   "id": "UC4XAMOquYBulhFF7H_1c9ng",
+   "name": "1st Step Gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Bashora_Dubai",
+   "id": "UC-IDEgmW9V1fymaBOE_CCCA",
+   "name": "بشورة دبي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ahmedamrembabi97",
+   "id": "UCvZKYQfNtoIDaEJ5HybMTZw",
+   "name": "Ahmed Embabi | أحمد إمبابي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@lebanonon",
+   "id": "UCDS9LgqCGoRGoW0Zpy2yWxw",
+   "name": "Lebanon On",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@WALIDHOPE",
+   "id": "UC7JxCUen-Z0bMxtRB2umktA",
+   "name": "WALID HOPE",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@moonnewss",
+   "id": "UCamiTFjbMWobZmjAnv9Mddw",
+   "name": "Moon newss",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@iqq",
+   "id": "UCkVzqBW40pbt7zxCSyGczVA",
+   "name": "Iraq News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@WafaAgency",
+   "id": "UCYvCdX-RomwcpzCsb8hpiFA",
+   "name": "Wafa Agency",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "n",
+     "cc": "PS"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@dramsi_nizwa",
+   "id": "UCcrPb3TBqVsMdp-dauBb0hw",
+   "name": "عاشق عُمان dramsi nizwa l",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AbdulazizLouis",
+   "id": "UCXVftzZjah7doWQ3hGrYZUQ",
+   "name": "Abdulaziz Louis l عبدالعزيز لويس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@farid.official",
+   "id": "UCsztG2dsqA2vbSb2N5RDFgg",
+   "name": "Farid - فريد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MohammedAbdoOfficial",
+   "id": "UCP5HUUGzH9TNDDghvmk7h2w",
+   "name": "Mohammed Abdo",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@uaevideos",
+   "id": "UC_5xwyTiWrLUf0cAO_MDmxA",
+   "name": "Emirates News Agency - وكالة أنباء الإمارات",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D8%B9%D9%88%D9%86%D9%8A",
+   "id": "UCcoRLj9MmvA-YjAkJqyt8Tw",
+   "name": "عبد الحميد العوني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@El-Meshwady",
+   "id": "UCy9ilwTu6eN_FOxSmfXcvng",
+   "name": "Ali El-Meshwady - علي المشوادي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Key_to_culture",
+   "id": "UCL4Uy3hz9LapAyGg28RGp6w",
+   "name": "مفتاح الثقافة 2",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Yementdy",
+   "id": "UC8__N8LvNWsdJFrxUCRS9Jw",
+   "name": "YEMEN TODAY",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@karamhalloumofficial",
+   "id": "UCJ6HLWziCx-HN0KDYvr_bnA",
+   "name": "Karam Halloum Official",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@CelebritiesOfIraq",
+   "id": "UC7aCTlQBUyFwoU8tC_t2p4A",
+   "name": "مجلة مشاهير العراق - Celebrities of Iraq",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@QuranRadio_ksa",
+   "id": "UCrZNAOv_KBLfb-3TFgxIZqg",
+   "name": "إذاعة القرآن الكريم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ChoubirDz",
+   "id": "UCW52hAHsbk6Ss0usFGW2WMw",
+   "name": "Choubir Dz",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@WadieAlymni",
+   "id": "UCRxAvmQLbRORKJTtfhqFY9Q",
+   "name": "قناة الشيخ وديع اليمني الرسمية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "n",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SounAlanzi",
+   "id": "UCz1Ikxw4yJFAOJmhuZ54ioQ",
+   "name": "سون العنزي - Soun Alanzi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@sultanmisr",
+   "id": "UCJjW-GZcfxH8u4vcmUc48uQ",
+   "name": "سلطان مصر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@sadeq.m.j",
+   "id": "UCmm95SrXdClyzqaSGgIkNxg",
+   "name": "صادق المروج",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AghaniAghani",
+   "id": "UCbBx-mwk4fGFYlmtdwplQ_Q",
+   "name": "Aghani Aghani -أغاني أغاني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@omar.diaa.aldeen1",
+   "id": "UCtU4a32r3E1-RLHI72u_JbA",
+   "name": "عمر بن ضياء الدين | Omar Bn DiaaAldeen",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AhmedYahia1999",
+   "id": "UCAfJsJojqLnE2z9d329W5Ug",
+   "name": "Ahmed Yahia",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LBCTV",
+   "id": "UCh6mcAlBy6v0GOdqRmjwuWQ",
+   "name": "LBC",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SudaneseNews",
+   "id": "UCEvi4cpKguXHwNBpAG_7cMg",
+   "name": "اخبار السودان السياسية والرياضية ⚽ Sudanese News🌍",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SD"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%A3%D8%A8%D9%88_%D9%85%D9%87%D8%AF%D9%8A1",
+   "id": "UCdGNDa7D8bJmFm7_zYORLew",
+   "name": "روحانيات الشيخ أبو مهدي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EhabSarmad",
+   "id": "UCHk5v6cLzoTiWXh4bJgPbJw",
+   "name": "Ehab Sarmad l ايهاب سرمد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EgyptDarAlIfta",
+   "id": "UCScGoaiJ7oNtJAnzaj5QVVA",
+   "name": "دار الإفتاء المصرية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@JFA-TV",
+   "id": "UCmXLDU8dDuHqZLRoIGVd6qg",
+   "name": "Jordan Football",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@kelmaakhera",
+   "id": "UC7fSllANIXkDtdzLxV1Gfcw",
+   "name": "كلمة أخيرة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    },
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "handle": "@fahadalkubaisi",
+   "id": "UCclxzDcDgvYeZNu3-uttJ1Q",
+   "name": "Fahad Al Kubaisi | فهد الكبيسي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlmajdQuranChannelofficial",
+   "id": "UCKg2dp4g9Y0VOmciYlwsR7g",
+   "name": "قناة المجد للقرآن الكريم - Almajd Quran Channel HD",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@OmarKhaled",
+   "id": "UCSJ_qelogDNJPktowB-SH0w",
+   "name": "Omar Khaled - عمر خالد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alaa_jaber_official",
+   "id": "UCTPIL6f7yNpK8yc-H3cEtFg",
+   "name": "Alaa Jaber - علاء جابر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@OualidKEBIR",
+   "id": "UCkjUXhhhlqSZUj0F3DAG8sw",
+   "name": "Oualid KEBIR - وليد كبير",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@QuranradioCairo",
+   "id": "UCE0xp8NLzN5H1mS66wNdmzA",
+   "name": "راديو القران Quran radio Cairo",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Sudan360_podcast",
+   "id": "UCmbEdRFM9Db2SKuzbnpnr5w",
+   "name": "بودكاست السودان ٣٦٠",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "n",
+     "cc": "SD"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@-happiness2957",
+   "id": "UCeqruy0UiEBaXC40778XWiQ",
+   "name": "السعادة - HAPPINESS",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LittleTiarasArabic",
+   "id": "UC-PYnjD16GLoPDplTqR01dQ",
+   "name": "ليتلتياراس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "kids",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@OmMohammedh",
+   "id": "UCgG3tnIcBWs-3A-YZKlmbqA",
+   "name": "OM MOHAMMED",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HikaGaming",
+   "id": "UCq8cjGVDfkiOtqpGeLZl6QQ",
+   "name": "HikaGaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@altl4240",
+   "id": "UC4yvJ5bGFIyo1E9djgNwBRQ",
+   "name": "الطيار ALT l",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ALAHLI_FC",
+   "id": "UCg4uM3Tqu9y-VDQKev3g-7Q",
+   "name": "النادي الأهلي السعودي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@chikhameur",
+   "id": "UCqV122G6RvilSeaSSO3kuAQ",
+   "name": "عامر الجزائري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Meshal_Alnami",
+   "id": "UCo0yPlNMUgBkIby7Xhxij-A",
+   "name": "Meshal_Alnami مشعل النامي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@zamanalhasnawi",
+   "id": "UCxIn3IbIMdlNW0btV5m9mhw",
+   "name": "زمان الحسناوي zaman alhasnawi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@IyadRimawiOfficial",
+   "id": "UCTBiKeEEvRNtqp_85fBD1VA",
+   "name": "Iyad Rimawi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@iraqalhadath_net",
+   "id": "UC1UT-8bsQs8K9GdX2l7YQLw",
+   "name": "عراق الحدث - Iraq alhadath",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@nour.alwadawi",
+   "id": "UCWweU6L3CkX7u38wa5tZCSg",
+   "name": "أستاذ الرياضيات نور الوداوي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "LY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Akhbar_Maroc",
+   "id": "UC85up-r8mG6leG9EJh8l_2Q",
+   "name": "أخبار المغرب - Akhbar Maroc",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Games2Egypt",
+   "id": "UCGfjjYy2Z4kLMZuALzQVktw",
+   "name": "Games 2 Egypt",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hameed_MAS",
+   "id": "UCQg9Gfe-KuKZh67uB_ChG4Q",
+   "name": "Hameed MAS",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaberRebaiChannel",
+   "id": "UC45zuiBjgLuNhOYtUDk9z1A",
+   "name": "Saber Rebai",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@bagdons",
+   "id": "UCp-0YMEYDPjnwEP6-6Gp_nw",
+   "name": "بقدونس | BAGDONS",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "BH"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@sudannewsagency",
+   "id": "UC7b2LAM3NlGdVR504ScOgug",
+   "name": "Sudan News Agency وكالة السودان للأنباء",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "n",
+     "cc": "SD"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@PhoeniciaEntertainment-Movies",
+   "id": "UCUaiZ6SaHM6S2osDyXU5TZQ",
+   "name": "Phoenicia Entertainment | أفلام فينيسيا للترفيه",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MidouTraveler",
+   "id": "UCIs8zs4ThnHjt9xScNDWbSQ",
+   "name": "Midou Traveler",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_%D9%85%D8%A8%D8%A7%D8%B4%D8%B1",
+   "id": "UCPpsM0VmD3nuj915nMydkWQ",
+   "name": "السعودية مباشر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@almasrfie",
+   "id": "UC6Xa9qxwYdLxV8hnV-3sVVQ",
+   "name": "Almasrfie المصرفي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SyrianRubik",
+   "id": "UCBpAE7L870l9WbIXOLlILQg",
+   "name": "Syrian Rubik | المكعب السوري",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@almasjidalaqsa",
+   "id": "UCqZSTOX5S638tX_zLk2lIkQ",
+   "name": "Sermons and lessons of Al-Aqsa Mosque",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@abdulaziz_choukri",
+   "id": "UCM2oYqB_GmiDVGDxvSmJiSw",
+   "name": "عبد العزيز شوكري | Abdulaziz Choukri",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@travelerharith",
+   "id": "UCQOj9SMtfoW7h_RexYDoBuw",
+   "name": "حارث الشريقي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@yemencars",
+   "id": "UCrMugY1nvfmXn1ccj1RBUZg",
+   "name": "Yemen Cars",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@DR.Mahmoud-salah",
+   "id": "UC9ke8iom8mbREDmhUp8sfiw",
+   "name": "دكتور محمود صلاح",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@utviraqnews",
+   "id": "UC_jIptnGMOKkzdHPLXPGH2w",
+   "name": "Utv News",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@podcastKSA",
+   "id": "UCsmwKzWi65I0aBlxREFtFMA",
+   "name": "عبدالعزيز الخمعلي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@PodcastChimansi",
+   "id": "UC3z_dU35JWgNM9XNJnFHZ5Q",
+   "name": "بودكاست شي منسي podcast chimansi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
+   "id": "UC0GUkn-LQQgbCIc_sZTELhg",
+   "name": "الثقافة العسكرية و الوعي الأمني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@jusur_almahaba",
+   "id": "UCqMoRWJA3Cg3JVa11AELZpw",
+   "name": "جسور المحبة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "family",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@OmanTVNews",
+   "id": "UC6s4eLQAMHZtf3Or4sKV5Tw",
+   "name": "Oman News Center مركز الأخبار",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@yemenart1",
+   "id": "UCxV52Y4_pxrCarUzNsMYONg",
+   "name": "الفن اليمني Yemeni Art MUSIC",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Emaratnews1",
+   "id": "UCqfR97DID-dGhDJArzMEB3Q",
+   "name": "emirates news",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@iraq_cars1",
+   "id": "UCP1dH_YUZC2EoLcvR9_e7Jw",
+   "name": "سيارات العراق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@YousefAlomani",
+   "id": "UCeZY2dSkuHwiHKJfJWKkMuA",
+   "name": "Yousef Alomani | يوسف العماني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Akhbar_Misr",
+   "id": "UCDY_CT9lGpCUjArjMyzArpQ",
+   "name": "أخبار مصر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Jamra",
+   "id": "UCiByO0NR06nLiV3rKuSHBzg",
+   "name": "Jamra",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Algerian4kids",
+   "id": "UCT3xFaronffxk28ZuaqTAeg",
+   "name": "Algerian 4kids",
+   "projects": {
+    "arab-youtube": {
+     "cat": "kids",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@fishingtriip",
+   "id": "UCYhom12KdtTNy9M-I46_iHg",
+   "name": "Fishing trip رحلة الصيد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@syriapodcast",
+   "id": "UCit5RbYKPteZgylsgXpZgbQ",
+   "name": "سوريا بودكاست",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@esraalita",
+   "id": "UCX-rQETVqHxq8FGo25dDPCQ",
+   "name": "EsraaLita",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "n",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Dhiaagaming",
+   "id": "UCqY1CoFo6_l7ii9HHUP6O-Q",
+   "name": "Dhiaa gaming",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@pepsielfananofficial",
+   "id": "UCK7sVujires7Y4HVLU488oQ",
+   "name": "pepsi elfanan official",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Cuisinetunisiennezakia",
+   "id": "UCCNSdCs5iNaSdV3DOdSNwPg",
+   "name": "Tunisian Cuisine Zakia",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SbahAlsudiaSBA",
+   "id": "UCIKBFQSuQ248VYaSmgVWp5w",
+   "name": "برنامج صباح السعودية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hassan_Ali.1997",
+   "id": "UCGnIeYArhBazhdUde033Ohg",
+   "name": "حسن علي \\u0026 Hassan Ali",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@al_Maqrami",
+   "id": "UC_0LNCisiIGMBqX13SGTIdw",
+   "name": "الشيخ(المهندس) | محمد المقرمي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mh_rashed",
+   "id": "UCfXwWnIfByJp3tWGyzXe3ww",
+   "name": "Rashed - راشد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%B5%D9%88%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%A9",
+   "id": "UCg_SjY3wRo1SISmPXUNEpQQ",
+   "name": "voice",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Mashal7",
+   "id": "UC88ZfSz_6tKlpZxApTzVvLw",
+   "name": "مشعل الدوسري || MSH3LEL",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@3degypttube",
+   "id": "UCL01q8aYKuTrHsF3Antr3XQ",
+   "name": "3D EgypT Tube",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@aljadide24",
+   "id": "UCvlgyqbt63n_GjtyUyywssA",
+   "name": "Aljadide24.ma-24 الجديد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Tunisianstreetfood",
+   "id": "UCm-_6gtVNaluvqk9a7-DU8A",
+   "name": "Tunisian Street Food",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MuhammedAshrafOfficial",
+   "id": "UCoIOavUlECfheFLmAMK4e3g",
+   "name": "صفر علي اليمين",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TouilTalks",
+   "id": "UCuDFLMw9eky9-o3PxLK5pEA",
+   "name": "TOUIL TALKS",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@haithamrafi_",
+   "id": "UCeKfDtCXSXGFLdHuPXsws1A",
+   "name": "Haitham Rafi - هيثم رافي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1_%D8%AA%D9%88%D9%86%D8%B3",
+   "id": "UCwBCUA3Qh3dhKZDlHbgHvdQ",
+   "name": "أخبار تونس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RudawArabia",
+   "id": "UCBqO0WsS8SMzntZdc07jINA",
+   "name": "Rudaw Arabic",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@WAHABFREESTYLER",
+   "id": "UCjxXZOS6NQoOEfymmiY63bQ",
+   "name": "WahabFreestyler // بطل الكويت",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mustafaa242",
+   "id": "UCx-wIYMQNtnhn1PUj6A5ZCg",
+   "name": "مصطفى الشرعبي و امين كوميديا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@JadaL",
+   "id": "UCRgg-xikydVXprYmlVjmqEg",
+   "name": "JadaL | جدل",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ArabReading",
+   "id": "UCRjLq_NSqdZ4gvJb1464IWA",
+   "name": "تحدي القراءة العربي Arab Reading",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@autoallodz",
+   "id": "UCAmEeClYvGReWdq5KCd2ccA",
+   "name": "Auto Allo dz",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Haam_Deen_Official",
+   "id": "UCBurIQqoZM3eKIaCBjjQ7SQ",
+   "name": "Haam Deen Official",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@moazsyam",
+   "id": "UCGvbP-UdJ0DIwr3eLCCZe0Q",
+   "name": "معاذ صيام | Moaz Syam",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@asadalbathari",
+   "id": "UCDjcvSB1LPoQN8slkQBPmxQ",
+   "name": "أسعد البطحري - Asad Albathari",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AhmedAl-iraqi",
+   "id": "UCh0lfrz0nsNzXR_nh4gFYqw",
+   "name": "احمد العراقي - Ahmed Aliraqi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@channel8corp",
+   "id": "UCyiCoV4uQyjfhdu3EmQpJEg",
+   "name": "Channel 8",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AnnaharLeb",
+   "id": "UCnth4XtNirwas7jH8Q7eyaA",
+   "name": "Annahar",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EgyptCars",
+   "id": "UCVWTV5cCrHttomsU2d73oWw",
+   "name": "Egypt Cars",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@PodcastElMasyada",
+   "id": "UCcjo-PzMKtCD0jX8d_7X7vQ",
+   "name": "Podcast El Masyada",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@anasgamezzz",
+   "id": "UCb2OQFt10dvvXdW74ySi_dw",
+   "name": "ANAS GAMEZZZ",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@soudanisami",
+   "id": "UC5quhUAgS3oO4oHyYHPrMGA",
+   "name": "sami soudani",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SleepDocumentaries",
+   "id": "UCA-YHMj056hUZcgoXYHZhfg",
+   "name": "وثائقيات للنوم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Songstarabyemen",
+   "id": "UCtgODXegvosrY6U3z58uIrQ",
+   "name": "Channel Yemeni Music",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@LiveSa3dola",
+   "id": "UCg66rz9UyiK0aI2oR6IthLQ",
+   "name": "LiveSa3dola",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EGYGames11",
+   "id": "UCIO_3DrXTlF0SbPVwW6RSBw",
+   "name": "إيجــي جيـمز - EGY Games",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D9%87%D8%B4%D8%A7%D9%85_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
+   "id": "UCW5AxhWvMskQs18C9q-lVug",
+   "name": "قضية راي عام",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@PodiumPlus",
+   "id": "UC-DbhY2AXIdelhftMF858uQ",
+   "name": "Podium Plus",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@%D9%85%D8%B7%D8%A8%D8%AE_%D8%A7%D9%85_%D8%A7%D9%84%D9%88%D9%84",
+   "id": "UC39UooE5gC-YxJT-wNxD1gA",
+   "name": "مطبخ أم اللول",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MeowlyvaVODs",
+   "id": "UCfV1W4B6VwDn3kF6KWROQNQ",
+   "name": "Meowlyva VODs",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@bta3ektsad",
+   "id": "UC21Fvlzs4C91jRjuheSe7_w",
+   "name": "بتاع اقتصاد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlDueto",
+   "id": "UCDhKlEDHiUOQdGJgC_5Nq9Q",
+   "name": "بودكاست الدويتو",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TakkatChess",
+   "id": "UC47EVx9ZvfVWhM-y2RCxYzA",
+   "name": "Takkat Chess",
+   "projects": {
+    "arab-youtube": {
+     "cat": "edu",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RotanaCinema_KSA",
+   "id": "UCgDOoM3UddKJZqrz455A_2Q",
+   "name": "Rotana Cinema KSA",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@lebneniyel1625",
+   "id": "UC2Ap_PgozlwxLjS3reogR2A",
+   "name": "لبنانيـة Lebneniye l",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlHadath.Palestine",
+   "id": "UCYA9rrRSYT4L5FMdy1IEcxA",
+   "name": "Al Hadath Palestine الحدث الفلسطيني",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "n",
+     "cc": "PS"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@MarCo-Offic",
+   "id": "UChAYsU0iPeTtX6Hmdyzuohw",
+   "name": "MarCo",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@narjissamir",
+   "id": "UCkG1Ghslqot8Wj675DQyftw",
+   "name": "Narjissamiri",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@meshal550",
+   "id": "UCEengMEQVOVTK_zZsmhoAMg",
+   "name": "مشعل هايف - ابو نورا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@saudi-news",
+   "id": "UCQyn_KpCqZQki3BDd8-wvow",
+   "name": "أخبار السعودية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Sharafa50",
+   "id": "UC_ycS-RIj7dOq6GTwJ04iaQ",
+   "name": "شرف الدين الخصاونة",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "JO"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlWathaeqya",
+   "id": "UCs1XyCCdk9q15Lec94zd5JQ",
+   "name": "الوثائقية - AlWathaeqya",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@M.J",
+   "id": "UCqqufcr3xQBBXKWGwIvdz_Q",
+   "name": "ام جيه قيمر - MJ Gamer",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@YaqeenDZ",
+   "id": "UCMoPzCBaBIFoJWEn017Myhg",
+   "name": "يقين",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@GammalTech",
+   "id": "UC0nV62Hk1I4WfVTFNszyl9w",
+   "name": "Gammal Tech",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@agencies_kw",
+   "id": "UClR93iz0lVY3ArCoo0LI_yg",
+   "name": "وكالات الكويت",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Syrianarabnewsagency-SANA",
+   "id": "UCOdpeidso85hQh1fvxcVwjw",
+   "name": "Syrianarabnewsagency",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "n",
+     "cc": "SY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AkhbarAlEmarat",
+   "id": "UCRhxxdYgh4Bc0R27NDpCWsA",
+   "name": "أخبار الإمارات - Akhbar Al Emarat",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@zamalek2",
+   "id": "UCdAhTG0veqop8m_QkpTpaoQ",
+   "name": "أخبار نادي الزمالك اليوم",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@SaadAlgahmy",
+   "id": "UCjuM-PQm3ALAChZLrjtyvLA",
+   "name": "Abo Saged_أبو ساجد",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@GodyAbdelhamed",
+   "id": "UCihMUBsUUZ-L_qG3xdlzJzA",
+   "name": "جودي الليبيه - Gody Ellibya",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "n",
+     "cc": "LY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@wasaft_jamal2022",
+   "id": "UCVM8_3A9bg_0x8qw8qIO-Ww",
+   "name": "زهرة المغربية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@KonoozTravel",
+   "id": "UClXNV-V3G04tuETacLOIIeQ",
+   "name": "كنوز السفر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "QA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alayam",
+   "id": "UC8ReOrxl8tprGqXOuVl6D0Q",
+   "name": "Alayam Newspaper- صحيفة الأيام",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "BH"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ahmedihabgaming",
+   "id": "UCVfp6C1NfTdaMPAZelJ59VA",
+   "name": "Ahmed Ihab Gaming - احمد ايهاب جيمينج",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlraiTube",
+   "id": "UCTny7s_VPsTS_TtnWIlJF6w",
+   "name": "Alrai",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@podcastwithnayla",
+   "id": "UCuFoQSvhN_NOWLuHqVSI1pw",
+   "name": "Podcast With Nayla",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@sportsnewsa3r",
+   "id": "UCajDkQiB0Hzi2FaG82l6k0w",
+   "name": "الخبر الرياضية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ArabianAiSchool",
+   "id": "UCDqp23rTdCo_tXsuHLYF47Q",
+   "name": "مدرسة الذكاء الاصطناعي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "tech",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@t3miya",
+   "id": "UCVgqbb0qAGi5ZnruCtf5Vjw",
+   "name": "t3miya طعمية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@EhabTawfikSinger",
+   "id": "UCxqsTKQbUTlAukuor_V79mA",
+   "name": "Ehab Tawfik",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@rudawkurdi",
+   "id": "UCzbSo3zChR2LK7Fwmanro7A",
+   "name": "Rûdaw Kurdî",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alsudanpodcast",
+   "id": "UCBJCwb_p2uqOl4JQpFnbN4Q",
+   "name": "السودان بودكاست",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "n",
+     "cc": "SD"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@TahaBaker",
+   "id": "UC3SQut85EVorS64uQa32c1A",
+   "name": "طه باكر Taha Baker",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@alimohammed",
+   "id": "UCzPpTNHAMkxq3IlttoTB6kA",
+   "name": "علي محمد ali mohammed",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@qurrae_maghrib",
+   "id": "UCHlDyiTxROC-W2H0rQ7HLnA",
+   "name": "قراء وعلماء المملكة المغربية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@HarkaLopchan",
+   "id": "UC5qC4CaoAhJnqrL4NaJWHrw",
+   "name": "Harka Podcast",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@BeboTocaboca",
+   "id": "UClhp0MU0wsBtrE2H0m_vHvA",
+   "name": "بيبو | toca ⭐️",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AhmedElSory",
+   "id": "UCxok_03q8moU7J_c39VyMgw",
+   "name": "Ahmed ElSory",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@CarsTime",
+   "id": "UCap-x_s-4vK0AKmBvDNLCVw",
+   "name": "Cars Time - وقت السيارات",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mostafaamarofficial",
+   "id": "UCx3qijHo_Ey7aYerbb3tKcw",
+   "name": "Mostafa Amar - مصطفى قمر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ibrahim-alabdli",
+   "id": "UCZRas2pAxtSgbbuAyfg0yPw",
+   "name": "الرحال إبراهيم جحاف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hanif_Boys",
+   "id": "UCr_HexxQzX9Sh12wvxNUoRg",
+   "name": "عوال حنيف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@streetsLebanon",
+   "id": "UCy1FbI8QI52GYEyMyWjlf2g",
+   "name": "من شوارع لبنان",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "LB"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@UTVPrograms",
+   "id": "UCF-YqgkDneSe1IsSCw6jIZQ",
+   "name": "برامج UTV IRAQ",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@ALMAGHRIBIGAMER",
+   "id": "UChY__tOWKMX2r2hH0FloxXg",
+   "name": "AL MAGHRIBI GAMER – المغربي قيمر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "games",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AichaTachinouite",
+   "id": "UC7aadezZQ6761BpLODlLVTg",
+   "name": "Aicha Tachinouite l عائشة تاشينويت",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hudaingredients",
+   "id": "UCCJz8SlfqQHkUGrNJ3oC9qQ",
+   "name": "Huda_ingredients (هدى صالح حرسي)مكونات هدى",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "n",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mohamadkaissofficial",
+   "id": "UC3LsDvTAXGQywslz4KXZCIg",
+   "name": "Mohamad Kaiss",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@quran-ktv",
+   "id": "UCqAbG6ft9Px-wNrCs0lBIHw",
+   "name": "قناة القران الكريم الفضائية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Tftish",
+   "id": "UCoZF2rVMmStl__4TXhJxOAw",
+   "name": "Tftish",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@abdulwahalmaghribi",
+   "id": "UCt5ZnyuEqxxf1HwhuE2dw7A",
+   "name": "عبد الواحد المغربي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mohamedkhammessi",
+   "id": "UCCbuNkqm58JK3doLzOpe52Q",
+   "name": "Mohamed Khammessi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "TN"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@YallaDocs",
+   "id": "UCUtZ8fc1TMMAYrC_dH24YiA",
+   "name": "يلا وثائقيات",
+   "projects": {
+    "arab-youtube": {
+     "cat": "film",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@abwaabirq",
+   "id": "UCRwKYKvTDMoa_XcD8mDLApA",
+   "name": "Abwaab Iraq أبواب العراق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Maghreb.mochri9",
+   "id": "UCleLUX5iUXQn1-dQfLOleKg",
+   "name": "المغرب المُشرق",
+   "projects": {
+    "arab-youtube": {
+     "cat": "travel",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@olamaealmaghrib",
+   "id": "UC3w5D8B_hVAOcyMX5CS6i0w",
+   "name": "علماء المغرب",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sci",
+     "cb": "y",
+     "cc": "MA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AboaliTV",
+   "id": "UC5skFJpOJNuNYKo8MHoALUw",
+   "name": "Abo ali TV",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@actsadmowzee",
+   "id": "UCpH_qlKdyyjBk4mLAZTEKAA",
+   "name": "Parallel Economy",
+   "projects": {
+    "arab-youtube": {
+     "cat": "biz",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Sh-alsagheer",
+   "id": "UC38pCh31tiisU_gfm5WO9zw",
+   "name": "الشيخ جلال الدين الصغير",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "IQ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@omancars",
+   "id": "UCZYYNgHPHVlW82FSY-5_cwQ",
+   "name": "oman cars ياسر الفارسي",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AlArabiyaKSA",
+   "id": "UCGhLb5290mYW8Q__XFD5NfQ",
+   "name": "العربية السعودية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "news",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@AhmedAlsunaidar",
+   "id": "UCHCNa-bXqMwPQc33y83EAZA",
+   "name": "Ahmed Alsunaidar I الفنان - احمد السنيدار",
+   "projects": {
+    "arab-youtube": {
+     "cat": "music",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@prixvoitureDZ884",
+   "id": "UCR4-Rk5OfZHULxVMMTTE8TQ",
+   "name": "أسعار السيارات في الجزائر",
+   "projects": {
+    "arab-youtube": {
+     "cat": "auto",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@RWAPodcast",
+   "id": "UC452L96EaYLzAYTPAiRxKdA",
+   "name": "RWA Podcast حوارات مع عباس",
+   "projects": {
+    "arab-youtube": {
+     "cat": "podcast",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@chefbader",
+   "id": "UCw1AzJz6r9CslWgdfJuxibQ",
+   "name": "Chef Bader",
+   "projects": {
+    "arab-youtube": {
+     "cat": "food",
+     "cb": "y",
+     "cc": "KW"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@FOOTBALLSAUDI",
+   "id": "UCbONp6sW6bsvADMwQQtRECA",
+   "name": "رحلة رياضية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "sport",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Kessas_Rasha",
+   "id": "UCadZLoPromZ5KZi67RKq1sA",
+   "name": "قصص رشا",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Ja3er_mo7amad",
+   "id": "UCyWEqsHccSTxic6kA3SbepQ",
+   "name": "توك شوو Talk Show",
+   "projects": {
+    "arab-youtube": {
+     "cat": "talk",
+     "cb": "y",
+     "cc": "SA"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@serinetv.Exclusive",
+   "id": "UCcxq7LmbJNSfrSANxNce9lQ",
+   "name": "⭐ Sérine TV | محاضرات و دروس دينية",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "DZ"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@CHEX65",
+   "id": "UCWhF6MXXJ7AAi5lVoUnXAkQ",
+   "name": "Cheikh Reflex",
+   "projects": {
+    "arab-youtube": {
+     "cat": "religion",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@thisizwave1",
+   "id": "UCOqj1Robs8AZT1Dxu6JGMGw",
+   "name": "WAVE - ويف",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "LY"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Hafez-alaroui",
+   "id": "UCb5_MuTtqwsURuly3fQt42A",
+   "name": "hafez laroui",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "EG"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Colo.mp3",
+   "id": "UCv9j6uuDDvB6YAaUUiu0jYA",
+   "name": "Colo",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "OM"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@Haneen_Hussain",
+   "id": "UCXqamUkO7-uYaxtam65bV5A",
+   "name": "Haneen l حنين",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "AE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "handle": "@mohammedhammoudalharthi",
+   "id": "UC_2_GRxbzbme1xbnHkzUcfA",
+   "name": "محمد حمود الحارثي Mohammed Hammoud Al-Harthi",
+   "projects": {
+    "arab-youtube": {
+     "cat": "fun",
+     "cb": "y",
+     "cc": "YE"
+    }
+   }
+  },
+  {
+   "active": true,
+   "id": "UCB6sc84dcg6VQGB_d89sx2g",
+   "name": "CBC Egypt",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "cbc"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCpuCos88YFmYxjHamHhEJhA",
+   "name": "ON",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "on"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCEeFa7t5I0fqpcLGF-36TEw",
+   "name": "dmc",
+   "playlists": [
+    {
+     "id": "PLFdSgX7HwSFE",
+     "projects": [
+      "egypt-tv"
+     ],
+     "title": "مساء dmc - ديسمبر 2026"
+    }
+   ],
+   "projects": {
+    "egypt-tv": {
+     "tvId": "dmc"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCGyS7uRX_tmdfAgf-4tsUlg",
+   "name": "eXtra news",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "extra"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCnjNNx-gJM7IAaPsqJ2x5Vw",
+   "name": "صدى البلد",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "sada"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCWuj6cpZL_T1U508Y082u3g",
+   "name": "Alhayah TV Network",
+   "playlists": [
+    {
+     "id": "PLPlZPh8kPKy8",
+     "projects": [
+      "egypt-tv"
+     ],
+     "title": "الحياة اليوم - الحلقات الكاملة - ديسمبر 2026"
+    }
+   ],
+   "projects": {
+    "egypt-tv": {
+     "tvId": "hayah"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCqNEIF-M6df1pAth2pUVFdQ",
+   "name": "Nile News",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "nile"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCsHdPPJXT-yKVTLGkn3DSvQ",
+   "name": "CNBC Arabia TV",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "cnbc"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UC0mthbFRIm_uYkkzMX09sJw",
+   "name": "العربية Business",
+   "projects": {
+    "egypt-tv": {
+     "tvId": "arabiyabiz"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCnFKsbAof9fRv614I4wJX_w",
+   "name": "MBC مصر",
+   "playlists": [
+    {
+     "id": "PL4UpjxLgAyAXZ7TAwIqebV0Tsu6S41sIE",
+     "projects": [
+      "egypt-tv"
+     ],
+     "title": "يحدث في مصر 2026"
+    }
+   ],
+   "projects": {
+    "egypt-tv": {
+     "tvId": "mbcmasr"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCzWdc0aUo0IDk5ysLrt04hw",
+   "name": "القاهرة والناس",
+   "playlists": [
+    {
+     "id": "PLSGDd5gbFlls",
+     "projects": [
+      "egypt-tv"
+     ],
+     "title": "حديث القاهرة | مع كريمة عوض - نوفمبر حلقات كاملة"
+    }
+   ],
+   "projects": {
+    "egypt-tv": {
+     "tvId": "cairopeople"
+    },
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCvCujaBHfOVexZnRctRreZQ",
+   "name": "على مسئوليتي مع أحمد موسى",
+   "projects": {
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCe6wODuoC6FRbsglwp81xoA",
+   "name": "عمرو الليثى - Amr Ellissy",
+   "projects": {
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UCRukeVa-CYD4A4R1XvgAb_w",
+   "name": "Al Setat - الستات مايعرفوش يكدبوا",
+   "projects": {
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  },
+  {
+   "active": true,
+   "id": "UC8Xnw1MuMyUPMgoAgAG7TOw",
+   "name": "الصورة مع لميس الحديدي ",
+   "projects": {
+    "egypt-tv": {},
+    "mawj": {}
+   }
+  }
+ ],
+ "projects": {
+  "arab-youtube": {
+   "adapter": "arab-youtube/data.json",
+   "name": "YouTube العربي",
+   "per_channel": 8,
+   "url": "https://yusuflive.github.io/arab-youtube/"
+  },
+  "egypt-tv": {
+   "adapter": "egypt-tv/data.json",
+   "name": "البرامج المصرية",
+   "per_show": 8,
+   "url": "https://yusuflive.github.io/egypt-tv/"
+  },
+  "mawj": {
+   "adapter": null,
+   "name": "Yusuf Mawj",
+   "note": "consumes yt-api/v1/projects/mawj.json",
+   "url": "https://yusufmawj.github.io/"
+  }
+ },
+ "shows": [
+  {
+   "channel": "UC1F59TWMyxxVKI-8sWaI5nA",
+   "id": "elhekaya",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCnFKsbAof9fRv614I4wJX_w",
+   "id": "yehdoth",
+   "kind": "show",
+   "playlist": "PL4UpjxLgAyAXZ7TAwIqebV0Tsu6S41sIE",
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCvCujaBHfOVexZnRctRreZQ",
+   "id": "ala-mas2ulity",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UC7fSllANIXkDtdzLxV1Gfcw",
+   "id": "kelma-akhira",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCEeFa7t5I0fqpcLGF-36TEw",
+   "id": "masaa-dmc",
+   "kind": "show",
+   "playlist": "PLFdSgX7HwSFE",
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCWuj6cpZL_T1U508Y082u3g",
+   "id": "alhayah-alyoum",
+   "kind": "show",
+   "playlist": "PLPlZPh8kPKy8",
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCzWdc0aUo0IDk5ysLrt04hw",
+   "id": "hadeeth-cairo",
+   "kind": "show",
+   "playlist": "PLSGDd5gbFlls",
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCcucB5aJ0xmv5OEKQwzAUjw",
+   "id": "ma3kom",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UC1EU5UfXCmXNqvOy1OWFAAA",
+   "id": "sahebat-alsa3ada",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCe6wODuoC6FRbsglwp81xoA",
+   "id": "wahed-men-elnas",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": "برنامج واحد من الناس"
+  },
+  {
+   "channel": "UCRukeVa-CYD4A4R1XvgAb_w",
+   "id": "elsetat",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UC8Xnw1MuMyUPMgoAgAG7TOw",
+   "id": "elsoura",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCsHdPPJXT-yKVTLGkn3DSvQ",
+   "id": "cnbc-arabia",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UC0mthbFRIm_uYkkzMX09sJw",
+   "id": "arabiya-business",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCGyS7uRX_tmdfAgf-4tsUlg",
+   "id": "extra-economy",
+   "kind": "show",
+   "playlist": null,
+   "searchQuery": "مال وأعمال إنجي طاهر",
+   "titleMatch": null
+  },
+  {
+   "channel": "UCGyS7uRX_tmdfAgf-4tsUlg",
+   "id": "n-extra",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCpuCos88YFmYxjHamHhEJhA",
+   "id": "n-on",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCB6sc84dcg6VQGB_d89sx2g",
+   "id": "n-cbc",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCEeFa7t5I0fqpcLGF-36TEw",
+   "id": "n-dmc",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCnjNNx-gJM7IAaPsqJ2x5Vw",
+   "id": "n-sada",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCWuj6cpZL_T1U508Y082u3g",
+   "id": "n-hayah",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCktyejXTxWaKfrgp1Oq7CMQ",
+   "id": "n-qahera",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  },
+  {
+   "channel": "UCqNEIF-M6df1pAth2pUVFdQ",
+   "id": "n-nile",
+   "kind": "channel",
+   "playlist": null,
+   "searchQuery": null,
+   "titleMatch": null
+  }
+ ],
+ "version": 1
+}
