@@ -1,0 +1,67 @@
+name: Yusuf Live YouTube Sync Engine
+on:
+  schedule:
+    - cron: '*/5 * * * *'     # discover new videos on every channel
+    - cron: '23 */6 * * *'    # wider sweep: uploads-playlist pagination, missing-video detection (rotates through all channels)
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'sync-new | sync-full | retry-failed | sync-channel | sync-project | add-channel | sync-all'
+        required: true
+        default: 'sync-new'
+      target:
+        description: 'channel id/handle (sync-channel, add-channel URL) or project id (sync-project)'
+        required: false
+      project:
+        description: 'project for add-channel (arab-youtube, egypt-tv, mawj)'
+        required: false
+      category:
+        description: 'category id for add-channel (optional)'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: yt-sync          # one sync at a time: a new run waits instead of overlapping
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bootstrap database on first run
+        run: |
+          if [ ! -f yt-engine/db/state.json ]; then python3 yt-engine/engine.py bootstrap; fi
+      - name: Run engine
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}      # optional: when set the engine uses YouTube Data API v3
+          SCHEDULE: ${{ github.event.schedule }}
+          ACTION: ${{ github.event.inputs.action }}
+          TARGET: ${{ github.event.inputs.target }}
+          PROJ: ${{ github.event.inputs.project }}
+          CAT: ${{ github.event.inputs.category }}
+        run: |
+          set -e
+          E="python3 -u yt-engine/engine.py"
+          if [ "$SCHEDULE" = "23 */6 * * *" ]; then $E sync --mode full --limit 140 --build
+          elif [ -n "$ACTION" ]; then
+            case "$ACTION" in
+              sync-new) $E sync --mode new --build ;;
+              sync-full) $E sync --mode full --limit 140 --build ;;
+              sync-all) $E sync --mode full --build ;;
+              retry-failed) $E sync --mode new --retry-failed --build ;;
+              sync-channel) $E sync --mode full --channel "$TARGET" --build ;;
+              sync-project) $E sync --mode full --project "$TARGET" --build ;;
+              add-channel) $E add-channel "$TARGET" --project "$PROJ" ${CAT:+--category "$CAT"} ;;
+              *) echo "unknown action"; exit 2 ;;
+            esac
+          else $E sync --mode new --build; fi
+      - name: Commit changes
+        run: |
+          git config user.name "yusuf-live-sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add yt-engine yt-api arab-youtube/data.json egypt-tv/data.json
+          if git diff --cached --quiet; then echo "no changes"; else
+            git commit -q -m "YouTube sync $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+          fi
