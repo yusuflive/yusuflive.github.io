@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>لوحة محرك مزامنة يوتيوب | Yusuf Live</title>
+<style>body{margin:0;font:15px system-ui;background:#0b0b1a;color:#eee;padding:16px}h1{font-size:20px}h2{font-size:16px;margin:22px 0 8px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.c{background:#15152b;border:1px solid #ffffff1c;border-radius:12px;padding:12px}.c b{display:block;font-size:22px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px;border-bottom:1px solid #ffffff18;text-align:start}.bad{color:#ff7b7b}.ok{color:#7be28f}
+button,input,select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid #ffffff30;background:#1b1b3a;color:#fff}button{background:#e50914;border:0;cursor:pointer}
+.card{background:#15152b;border:1px solid #ffffff1c;border-radius:12px;padding:12px;margin-top:10px}small{color:#aaa}</style></head><body>
+<h1>لوحة محرك مزامنة يوتيوب</h1><small id="gen"></small>
+<h2>الحالة العامة (للقراءة فقط)</h2><div class="g" id="tot"></div>
+<h2>المشاريع</h2><table id="proj"></table>
+<h2>آخر عمليات المزامنة</h2><table id="runs"></table>
+<h2>القنوات الفاشلة <span id="fc"></span></h2><table id="fail"></table>
+<h2>سجل الأخطاء والعمليات</h2><table id="log"></table>
+<h2>أدوات الإدارة</h2>
+<div class="card"><p>الأوامر الحساسة (مزامنة قناة أو مشروع، إعادة المحاولة، إضافة قناة) لا تعمل من هذه الصفحة للزوار. تُنفذ عبر GitHub Actions ولا يقدر عليها إلا صاحب المستودع. الصق رمز GitHub الخاص بك هنا لتشغيلها من المتصفح. يبقى الرمز في هذا التبويب فقط (sessionStorage) ولا يُحفظ في أي ملف أو مستودع.</p>
+<input id="tok" type="password" placeholder="GitHub token (workflow)" size="30"> 
+<p><select id="act"><option>sync-new</option><option>sync-full</option><option>sync-all</option><option>retry-failed</option><option>sync-channel</option><option>sync-project</option><option>add-channel</option></select>
+<input id="tgt" placeholder="channel id / project id / channel URL"> <input id="prj" placeholder="project (add-channel)" size="14"> <input id="cat" placeholder="category" size="8"> <button id="go">تشغيل</button></p><pre id="res"></pre>
+<p><a style="color:#8ab4ff" id="gha" target="_blank" rel="noopener">فتح صفحة Actions على GitHub</a></p></div>
+<script>
+var REPO='yusuflive/yusuflive.github.io', WF='yt-sync.yml';
+function t(s){var d=document.createElement('div');d.textContent=s==null?'':s;return d.innerHTML}
+function rows(el,h,r){el.innerHTML='<tr>'+h.map(function(x){return'<th>'+t(x)+'</th>'}).join('')+'</tr>'+r.map(function(x){return'<tr>'+x.map(function(y){return'<td>'+t(y)+'</td>'}).join('')+'</tr>'}).join('')}
+fetch('../yt-api/v1/status.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(s){
+ document.getElementById('gen').textContent='آخر مزامنة: '+(s.lastSync||'-')+' · المصدر: '+s.backend;
+ var T=s.totals,q=s.quota||{},ca=[['المشاريع',s.projects.length],['إجمالي القنوات',T.channels],['القنوات النشطة',T.active],['إجمالي الفيديوهات',T.videos],['جديد خلال 24 ساعة',s.newInLast24h],['فيديوهات مفقودة/محذوفة',T.removed],['غير مفحوصة',T.unchecked],['تمنع التضمين',T.embed_blocked],['قنوات فاشلة',s.failedCount],['طلبات اليوم',q.http||0],['وحدات API اليوم',(q.api_units||0)+(q.api_limit?' / '+q.api_limit:'')]];
+ document.getElementById('tot').innerHTML=ca.map(function(x){return'<div class="c"><small>'+t(x[0])+'</small><b>'+t(x[1])+'</b></div>'}).join('');
+ rows(document.getElementById('proj'),['المشروع','القنوات','الحالة'],s.projects.map(function(p){return[p.name,p.channels,'مرتبط']}));
+ rows(document.getElementById('runs'),['الوقت','النوع','النطاق','نجح','فشل','جديد','فيديوهات قبل/بعد','ثوان'],s.recentRuns.slice().reverse().map(function(r){return[r.t,r.mode,r.scope,r.ok,r.failed,r.new,r.videos_before+' / '+r.videos_after,r.secs]}));
+ document.getElementById('fc').textContent='('+s.failedCount+')';
+ rows(document.getElementById('fail'),['القناة','محاولات فاشلة','الخطأ'],s.failedChannels.map(function(f){return[f.name||f.id,f.err,f.error||'لم تتم مزامنتها بعد']}));
+ rows(document.getElementById('log'),['الوقت','النوع','الرسالة'],s.recentLog.slice().reverse().map(function(l){return[l.t,l.k,l.m]}));
+}).catch(function(e){document.getElementById('gen').textContent='تعذر تحميل الحالة: '+e});
+var tok=document.getElementById('tok');tok.value=sessionStorage.getItem('ylse-tok')||'';
+document.getElementById('gha').href='https://github.com/'+REPO+'/actions/workflows/'+WF;
+document.getElementById('go').onclick=function(){
+ var k=tok.value.trim();if(!k){document.getElementById('res').textContent='الصق رمز GitHub أولا';return}
+ sessionStorage.setItem('ylse-tok',k);
+ fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/'+WF+'/dispatches',{method:'POST',headers:{Authorization:'Bearer '+k,Accept:'application/vnd.github+json'},
+  body:JSON.stringify({ref:'main',inputs:{action:document.getElementById('act').value,target:document.getElementById('tgt').value,project:document.getElementById('prj').value,category:document.getElementById('cat').value}})})
+ .then(function(r){document.getElementById('res').textContent=r.status===204?'تم إرسال الأمر. ستظهر النتيجة بعد دقائق في الحالة أعلاه.':'رفضه GitHub: '+r.status})
+ .catch(function(e){document.getElementById('res').textContent='فشل: '+e});
+};
+</script></body></html>
