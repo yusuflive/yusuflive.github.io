@@ -10,6 +10,9 @@
   var CACHE_KEY = 'egtv:data:v1';
   var state = { data: null, cat: 'all', q: '', byId: {}, chById: {} };
   var lastFocus = null, modal = null;
+  var AP_KEY = 'egtv:autoplay';
+  function apOn() { try { return localStorage.getItem(AP_KEY) !== '0'; } catch (e) { return true; } }
+  function apSave(v) { try { localStorage.setItem(AP_KEY, v ? '1' : '0'); } catch (e) {} }
 
   function el(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -172,6 +175,44 @@
     var epsBox = el('div', { class: 'eg-eps' });
     var actions = el('div', { class: 'eg-actions' });
     var live = s.live && s.live.embeddable ? s.live : null;
+    var apBar = el('div', { class: 'eg-ap', 'aria-live': 'polite' });
+    var ap = { saw: false, timer: null, msg: '', restart: false, retry: null };
+    function epIndex() { for (var i = 0; i < s.episodes.length; i++) if (s.episodes[i].id === cur.id) return i; return -1; }
+    function nextIndex(i) { var j = i + 1; while (j < s.episodes.length && !s.episodes[j].embeddable) j++; return j; }
+    function firstIndex() { for (var i = 0; i < s.episodes.length; i++) if (s.episodes[i].embeddable) return i; return -1; }
+    function renderAp() {
+      var i = epIndex();
+      if (cur.type !== 'video' || i < 0 || s.episodes.length < 2) { apBar.replaceChildren(); apBar.style.display = 'none'; return; }
+      apBar.style.display = '';
+      var on = apOn();
+      var kids = [
+        el('button', { class: 'eg-btn eg-ap-toggle' + (on ? ' on' : ''), role: 'switch', 'aria-checked': String(on), title: 'تشغيل الحلقة التالية تلقائيا عند انتهاء الحالية',
+          text: 'التشغيل التلقائي: ' + (on ? 'مفعّل' : 'متوقف'),
+          onclick: function () { apSave(!apOn()); if (!apOn()) { clearTimeout(ap.timer); ap.msg = ''; ap.restart = false; ap.retry = null; } renderAp(); } }),
+        el('span', { class: 'eg-ap-now', text: 'الحلقة ' + (i + 1) + ' من ' + s.episodes.length + (on && !ap.msg ? ' · ستُشغَّل الحلقة التالية تلقائيا' : '') })
+      ];
+      if (ap.msg) kids.push(el('span', { class: 'eg-ap-msg', role: 'status', text: ap.msg }));
+      if (ap.restart) kids.push(el('button', { class: 'eg-btn', text: 'إعادة التشغيل من الحلقة الأولى', onclick: function () { var k = firstIndex(); if (k >= 0) play('video', s.episodes[k].id, true); } }));
+      if (ap.retry) kids.push(el('button', { class: 'eg-btn', text: 'تشغيل الحلقة التالية الآن', onclick: function () { var r = ap.retry; ap.retry = null; if (r) play('video', r.id, r.embeddable); } }));
+      apBar.replaceChildren.apply(apBar, kids);
+    }
+    function markCurrent() {
+      Array.prototype.forEach.call(epsBox.children, function (c) {
+        var on = c.getAttribute('data-id') === cur.id; c.setAttribute('aria-current', String(on));
+        if (on && c.scrollIntoView) try { c.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {}
+      });
+    }
+    function advance() {
+      var i = epIndex(), j = nextIndex(i);
+      if (j >= s.episodes.length) { ap.msg = 'انتهت قائمة التشغيل. لن تُعاد تلقائيا.'; ap.restart = true; renderAp(); return; }
+      var e = s.episodes[j], f = player.querySelector('iframe');
+      cur = { type: 'video', id: e.id }; ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null;
+      markCurrent(); renderActions(); renderAp();
+      try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'loadVideoById', args: [e.id] }), '*'); }
+      catch (err) { ap.msg = 'تعذّر تشغيل الحلقة التالية تلقائيا.'; ap.retry = e; renderAp(); return; }
+      clearTimeout(ap.timer);
+      ap.timer = setTimeout(function () { if (!ap.saw && cur.id === e.id) { ap.msg = 'الحلقة التالية لم تبدأ بعد. لم تتم محاولة أخرى تلقائيا.'; ap.retry = e; renderAp(); } }, 15000);
+    }
 
     function fallback(msg, href) {
       player.replaceChildren(el('div', { class: 'eg-fallback' }, [el('p', { text: msg }),
@@ -179,8 +220,9 @@
     }
     function play(type, vid, emb) {
       cur = { type: type, id: vid };
-      Array.prototype.forEach.call(epsBox.children, function (c) { c.setAttribute('aria-current', String(c.getAttribute('data-id') === vid)); });
-      renderActions();
+      clearTimeout(ap.timer); ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null;
+      markCurrent();
+      renderActions(); renderAp();
       if (emb === false) { fallback('صاحب القناة لا يسمح بتشغيل هذا المقطع داخل المواقع. يمكنك مشاهدته على يوتيوب.', ytWatch(vid)); return; }
       var f = el('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '?autoplay=1&rel=0&playsinline=1&enablejsapi=1',
         title: s.name, allow: 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen', allowfullscreen: '', referrerpolicy: 'strict-origin-when-cross-origin' });
@@ -189,7 +231,16 @@
     }
     function onMsg(ev) {
       if (!modal || ev.origin.indexOf('youtube') === -1) return;
+      var pf = player.querySelector('iframe'); if (pf && ev.source && ev.source !== pf.contentWindow) return;
       var d = ev.data; try { if (typeof d === 'string') d = JSON.parse(d); } catch (e) { return; }
+      if (d && d.event === 'onStateChange' || (d && d.event === 'infoDelivery' && d.info && typeof d.info.playerState === 'number')) {
+        var st = d.event === 'onStateChange' ? d.info : d.info.playerState;
+        if (st === 1) { ap.saw = true; clearTimeout(ap.timer); if (ap.msg || ap.retry) { ap.msg = ''; ap.retry = null; renderAp(); } }
+        else if (st === 0 && ap.saw && cur.type === 'video' && apOn()) { ap.saw = false; advance(); }
+        else if (st === 0) ap.saw = false;
+        return;
+      }
+      if (d && d.event === 'onError') { clearTimeout(ap.timer); ap.saw = false; if (ap.msg === '' && epIndex() > 0 && apOn()) { var ni = nextIndex(epIndex()); ap.retry = ni < s.episodes.length ? s.episodes[ni] : null; } renderAp(); }
       if (d && d.event === 'onError') fallback('تعذّر تشغيل هذا المقطع داخل الموقع (محذوف أو غير متاح للتضمين). يمكنك فتحه على يوتيوب.', cur.id ? ytWatch(cur.id) : s.youtube.url);
     }
     window.addEventListener('message', onMsg);
@@ -209,7 +260,7 @@
     var box = el('div', { class: 'eg-box', role: 'dialog', 'aria-modal': 'true', 'aria-label': s.name }, [
       el('div', { class: 'eg-mh' }, [el('h3', { text: s.name + (s.host ? ' · ' + s.host : '') + (tv && s.kind !== 'channel' ? ' · ' + tv.name : '') }),
         el('div', null, [el('button', { class: 'eg-btn', onclick: function () { closeModal(); }, text: 'رجوع' })])]),
-      player, actions,
+      player, apBar, actions,
       s.hostNote ? el('p', { class: 'eg-sub', text: s.hostNote }) : null,
       staleNote(s),
       !s.live && s.kind === 'channel' ? el('p', { class: 'eg-sub', text: 'لا يوجد بث مباشر رسمي لهذه القناة على يوتيوب الآن. هذه آخر مقاطعها.' }) : null,
