@@ -176,7 +176,8 @@
     var actions = el('div', { class: 'eg-actions' });
     var live = s.live && s.live.embeddable ? s.live : null;
     var apBar = el('div', { class: 'eg-ap', 'aria-live': 'polite' });
-    var ap = { saw: false, timer: null, msg: '', restart: false, retry: null };
+    var MAXTRY = 3;
+    var ap = { saw: false, timer: null, msg: '', restart: false, retry: null, failEp: null, tries: 0, offlineWait: false, advancing: false };
     function epIndex() { for (var i = 0; i < s.episodes.length; i++) if (s.episodes[i].id === cur.id) return i; return -1; }
     function nextIndex(i) { var j = i + 1; while (j < s.episodes.length && !s.episodes[j].embeddable) j++; return j; }
     function firstIndex() { for (var i = 0; i < s.episodes.length; i++) if (s.episodes[i].embeddable) return i; return -1; }
@@ -193,7 +194,14 @@
       ];
       if (ap.msg) kids.push(el('span', { class: 'eg-ap-msg', role: 'status', text: ap.msg }));
       if (ap.restart) kids.push(el('button', { class: 'eg-btn', text: 'إعادة التشغيل من الحلقة الأولى', onclick: function () { var k = firstIndex(); if (k >= 0) play('video', s.episodes[k].id, true); } }));
-      if (ap.retry) kids.push(el('button', { class: 'eg-btn', text: 'تشغيل الحلقة التالية الآن', onclick: function () { var r = ap.retry; ap.retry = null; if (r) play('video', r.id, r.embeddable); } }));
+      if (ap.failEp) {
+        var fe = ap.failEp;
+        if (ap.tries < MAXTRY) kids.push(el('button', { class: 'eg-btn eg-ap-retry', text: 'إعادة المحاولة (' + (MAXTRY - ap.tries) + ' متبقية)', onclick: function () { retryFail(); } }));
+        var fi = -1; for (var q = 0; q < s.episodes.length; q++) if (s.episodes[q].id === fe.id) fi = q;
+        var nj = fi < 0 ? s.episodes.length : nextIndex(fi);
+        if (cur.id !== fe.id && fi >= 0) { /* failed episode is the pending next one: manual jump to it is the retry; offer the one after it */ }
+        if (nj < s.episodes.length) kids.push(el('button', { class: 'eg-btn eg-ap-next', text: 'تشغيل الحلقة التالية الآن', onclick: function () { var t = s.episodes[nj]; play('video', t.id, t.embeddable); } }));
+      }
       apBar.replaceChildren.apply(apBar, kids);
     }
     function markCurrent() {
@@ -202,25 +210,41 @@
         if (on && c.scrollIntoView) try { c.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {}
       });
     }
+    function failWith(e, msg, offline) {
+      clearTimeout(ap.timer); ap.advancing = false; ap.saw = false;
+      ap.failEp = e; ap.msg = msg; ap.restart = false; ap.offlineWait = !!offline; renderAp();
+    }
+    function retryFail() {
+      var e = ap.failEp; if (!e || ap.tries >= MAXTRY) return;
+      if (navigator.onLine === false) { failWith(e, 'لا يوجد اتصال بالإنترنت الآن. ستُحاول الصفحة تلقائيا عند عودته.', true); return; }
+      var t = ap.tries + 1; play('video', e.id, e.embeddable, true); ap.tries = t; renderAp();
+    }
     function advance() {
       var i = epIndex(), j = nextIndex(i);
-      if (j >= s.episodes.length) { ap.msg = 'انتهت قائمة التشغيل. لن تُعاد تلقائيا.'; ap.restart = true; renderAp(); return; }
-      var e = s.episodes[j], f = player.querySelector('iframe');
-      cur = { type: 'video', id: e.id }; ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null;
+      if (j >= s.episodes.length) { ap.msg = 'انتهت قائمة التشغيل. لن تُعاد تلقائيا.'; ap.restart = true; ap.failEp = null; renderAp(); return; }
+      var e = s.episodes[j], f = player.querySelector('iframe'), skipped = j - i - 1;
+      ap.tries = 0; ap.failEp = null; ap.restart = false;
+      if (navigator.onLine === false) { failWith(e, 'انقطع الاتصال بالإنترنت، لم تبدأ الحلقة التالية. ستُحاول الصفحة تلقائيا عند عودته.', true); return; }
+      cur = { type: 'video', id: e.id }; ap.saw = false; ap.advancing = true; ap.retry = null;
+      ap.msg = skipped > 0 ? 'تم تخطي ' + skipped + ' حلقة غير قابلة للتضمين (لا يمكن تشغيلها داخل الموقع).' : '';
       markCurrent(); renderActions(); renderAp();
       try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'loadVideoById', args: [e.id] }), '*'); }
-      catch (err) { ap.msg = 'تعذّر تشغيل الحلقة التالية تلقائيا.'; ap.retry = e; renderAp(); return; }
+      catch (err) { failWith(e, 'تعذّر تشغيل الحلقة التالية تلقائيا.'); return; }
       clearTimeout(ap.timer);
-      ap.timer = setTimeout(function () { if (!ap.saw && cur.id === e.id) { ap.msg = 'الحلقة التالية لم تبدأ بعد. لم تتم محاولة أخرى تلقائيا.'; ap.retry = e; renderAp(); } }, 15000);
+      ap.timer = setTimeout(function () { if (!ap.saw && cur.id === e.id) failWith(e, 'الحلقة التالية لم تبدأ. قد يكون المتصفح منع التشغيل التلقائي (اضغط تشغيل على المشغل) أو المصدر غير متاح. لم تتم محاولة أخرى تلقائيا.'); }, 15000);
     }
+    function onOnline() { if (modal && ap.offlineWait && ap.failEp && ap.tries < MAXTRY) { ap.offlineWait = false; retryFail(); } }
+    window.addEventListener('online', onOnline);
 
     function fallback(msg, href) {
       player.replaceChildren(el('div', { class: 'eg-fallback' }, [el('p', { text: msg }),
         href ? el('a', { class: 'eg-btn yt', href: href, target: '_blank', rel: 'noopener noreferrer', text: 'افتح على يوتيوب' }) : null]));
     }
-    function play(type, vid, emb) {
+    function play(type, vid, emb, keepTries) {
       cur = { type: type, id: vid };
-      clearTimeout(ap.timer); ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null;
+      clearTimeout(ap.timer); ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null; ap.advancing = false; ap.offlineWait = false;
+      if (!keepTries) { ap.tries = 0; ap.failEp = null; }
+      else ap.failEp = null;
       markCurrent();
       renderActions(); renderAp();
       if (emb === false) { fallback('صاحب القناة لا يسمح بتشغيل هذا المقطع داخل المواقع. يمكنك مشاهدته على يوتيوب.', ytWatch(vid)); return; }
@@ -235,12 +259,12 @@
       var d = ev.data; try { if (typeof d === 'string') d = JSON.parse(d); } catch (e) { return; }
       if (d && d.event === 'onStateChange' || (d && d.event === 'infoDelivery' && d.info && typeof d.info.playerState === 'number')) {
         var st = d.event === 'onStateChange' ? d.info : d.info.playerState;
-        if (st === 1) { ap.saw = true; clearTimeout(ap.timer); if (ap.msg || ap.retry) { ap.msg = ''; ap.retry = null; renderAp(); } }
-        else if (st === 0 && ap.saw && cur.type === 'video' && apOn()) { ap.saw = false; advance(); }
+        if (st === 1) { ap.saw = true; ap.advancing = false; clearTimeout(ap.timer); ap.tries = 0; ap.failEp = null; if (ap.msg || ap.retry) { ap.msg = ''; ap.retry = null; renderAp(); } else renderAp(); }
+        else if (st === 0 && ap.saw && !ap.advancing && cur.type === 'video' && apOn()) { ap.saw = false; advance(); }
         else if (st === 0) ap.saw = false;
         return;
       }
-      if (d && d.event === 'onError') { clearTimeout(ap.timer); ap.saw = false; if (ap.msg === '' && epIndex() > 0 && apOn()) { var ni = nextIndex(epIndex()); ap.retry = ni < s.episodes.length ? s.episodes[ni] : null; } renderAp(); }
+      if (d && d.event === 'onError') { var ce = s.episodes[epIndex()]; clearTimeout(ap.timer); ap.saw = false; ap.advancing = false; ap.failEp = ce || null; ap.msg = ce ? (ap.tries >= MAXTRY ? 'استُنفدت محاولات الإعادة (' + MAXTRY + '). لم يتم الانتقال تلقائيا، اختر حلقة يدويا.' : 'تعذّر تشغيل هذه الحلقة. لم يتم الانتقال تلقائيا.') : ''; renderAp(); }
       if (d && d.event === 'onError') fallback('تعذّر تشغيل هذا المقطع داخل الموقع (محذوف أو غير متاح للتضمين). يمكنك فتحه على يوتيوب.', cur.id ? ytWatch(cur.id) : s.youtube.url);
     }
     window.addEventListener('message', onMsg);
@@ -269,7 +293,7 @@
     modal = el('div', { class: 'eg-modal' }, [box]);
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
     var origRemove = modal.remove.bind(modal);
-    modal.remove = function () { window.removeEventListener('message', onMsg); origRemove(); };
+    modal.remove = function () { clearTimeout(ap.timer); window.removeEventListener('message', onMsg); window.removeEventListener('online', onOnline); origRemove(); };
     root.appendChild(modal); document.body.style.overflow = 'hidden';
     if (!noPush) history.pushState({ egtv: id }, '', '#show=' + id);
     var first = videoId ? s.episodes.filter(function (e) { return e.id === videoId; })[0] : null;
