@@ -10,9 +10,10 @@
   var CACHE_KEY = 'egtv:data:v1';
   var state = { data: null, cat: 'all', q: '', byId: {}, chById: {} };
   var lastFocus = null, modal = null;
-  var AP_KEY = 'egtv:autoplay';
-  function apOn() { try { return localStorage.getItem(AP_KEY) !== '0'; } catch (e) { return true; } }
-  function apSave(v) { try { localStorage.setItem(AP_KEY, v ? '1' : '0'); } catch (e) {} }
+  /* إعداد التشغيل التلقائي مشترك لكل أقسام الموقع عبر الوحدة المركزية YLAP (yl-autoplay.js)،
+     مع ترحيل القيمة القديمة egtv:autoplay داخل الوحدة نفسها. */
+  function apOn() { return window.YLAP ? YLAP.isOn() : true; }
+  function apSave(v) { if (window.YLAP) YLAP.setOn(v); }
 
   function el(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -189,7 +190,7 @@
       var kids = [
         el('button', { class: 'eg-btn eg-ap-toggle' + (on ? ' on' : ''), role: 'switch', 'aria-checked': String(on), title: 'تشغيل الحلقة التالية تلقائيا عند انتهاء الحالية',
           text: 'التشغيل التلقائي: ' + (on ? 'مفعّل' : 'متوقف'),
-          onclick: function () { apSave(!apOn()); if (!apOn()) { clearTimeout(ap.timer); ap.msg = ''; ap.restart = false; ap.retry = null; } renderAp(); } }),
+          onclick: function () { apSave(!apOn()); if (!apOn()) { if (sess) sess.cancelWatchdog(); ap.msg = ''; ap.restart = false; ap.retry = null; } renderAp(); } }),
         el('span', { class: 'eg-ap-now', text: 'الحلقة ' + (i + 1) + ' من ' + s.episodes.length + (on && !ap.msg ? ' · ستُشغَّل الحلقة التالية تلقائيا' : '') })
       ];
       if (ap.msg) kids.push(el('span', { class: 'eg-ap-msg', role: 'status', text: ap.msg }));
@@ -211,7 +212,7 @@
       });
     }
     function failWith(e, msg, offline) {
-      clearTimeout(ap.timer); ap.advancing = false; ap.saw = false;
+      if (sess) sess.cancelWatchdog(); ap.advancing = false; ap.saw = false;
       ap.failEp = e; ap.msg = msg; ap.restart = false; ap.offlineWait = !!offline; renderAp();
     }
     function retryFail() {
@@ -222,16 +223,14 @@
     function advance() {
       var i = epIndex(), j = nextIndex(i);
       if (j >= s.episodes.length) { ap.msg = 'انتهت قائمة التشغيل. لن تُعاد تلقائيا.'; ap.restart = true; ap.failEp = null; renderAp(); return; }
-      var e = s.episodes[j], f = player.querySelector('iframe'), skipped = j - i - 1;
+      var e = s.episodes[j], skipped = j - i - 1;
       ap.tries = 0; ap.failEp = null; ap.restart = false;
       if (navigator.onLine === false) { failWith(e, 'انقطع الاتصال بالإنترنت، لم تبدأ الحلقة التالية. ستُحاول الصفحة تلقائيا عند عودته.', true); return; }
       cur = { type: 'video', id: e.id }; ap.saw = false; ap.advancing = true; ap.retry = null;
       ap.msg = skipped > 0 ? 'تم تخطي ' + skipped + ' حلقة غير قابلة للتضمين (لا يمكن تشغيلها داخل الموقع).' : '';
       markCurrent(); renderActions(); renderAp();
-      try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'loadVideoById', args: [e.id] }), '*'); }
-      catch (err) { failWith(e, 'تعذّر تشغيل الحلقة التالية تلقائيا.'); return; }
-      clearTimeout(ap.timer);
-      ap.timer = setTimeout(function () { if (!ap.saw && cur.id === e.id) failWith(e, 'الحلقة التالية لم تبدأ بعد. قد يكون هناك إعلان قبل الفيديو، أو منع التشغيل التلقائي من المتصفح (اضغط تشغيل على المشغل)، أو المصدر غير متاح. لم تتم محاولة أخرى تلقائيا.'); }, 15000);
+      if (!sess || !sess.load(e.id, true)) { failWith(e, 'تعذّر تشغيل الحلقة التالية تلقائيا.'); return; }
+      sess.watchdog(15000, function () { if (!ap.saw && cur.id === e.id) failWith(e, 'الحلقة التالية لم تبدأ بعد. قد يكون هناك إعلان قبل الفيديو، أو منع التشغيل التلقائي من المتصفح (اضغط تشغيل على المشغل)، أو المصدر غير متاح. لم تتم محاولة أخرى تلقائيا.'); });
     }
     function onOnline() { if (modal && ap.offlineWait && ap.failEp && ap.tries < MAXTRY) { ap.offlineWait = false; retryFail(); } }
     window.addEventListener('online', onOnline);
@@ -242,7 +241,7 @@
     }
     function play(type, vid, emb, keepTries) {
       cur = { type: type, id: vid };
-      clearTimeout(ap.timer); ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null; ap.advancing = false; ap.offlineWait = false;
+      if (sess) sess.cancelWatchdog(); ap.saw = false; ap.msg = ''; ap.restart = false; ap.retry = null; ap.advancing = false; ap.offlineWait = false;
       if (!keepTries) { ap.tries = 0; ap.failEp = null; }
       else ap.failEp = null;
       markCurrent();
@@ -250,24 +249,22 @@
       if (emb === false) { fallback('صاحب القناة لا يسمح بتشغيل هذا المقطع داخل المواقع. يمكنك مشاهدته على يوتيوب.', ytWatch(vid)); return; }
       var f = el('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '?autoplay=1&rel=0&playsinline=1&enablejsapi=1',
         title: s.name, allow: 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen', allowfullscreen: '', referrerpolicy: 'strict-origin-when-cross-origin' });
-      f.addEventListener('load', function () { try { f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 1 }), '*'); } catch (e) {} });
+      if (sess) sess.attach(f);
       player.replaceChildren(f);
     }
-    function onMsg(ev) {
-      if (!modal || ev.origin.indexOf('youtube') === -1) return;
-      var pf = player.querySelector('iframe'); if (pf && ev.source && ev.source !== pf.contentWindow) return;
-      var d = ev.data; try { if (typeof d === 'string') d = JSON.parse(d); } catch (e) { return; }
-      if (d && d.event === 'onStateChange' || (d && d.event === 'infoDelivery' && d.info && typeof d.info.playerState === 'number')) {
-        var st = d.event === 'onStateChange' ? d.info : d.info.playerState;
-        if (st === 1) { ap.saw = true; ap.advancing = false; clearTimeout(ap.timer); ap.tries = 0; ap.failEp = null; if (ap.msg || ap.retry) { ap.msg = ''; ap.retry = null; renderAp(); } else renderAp(); }
-        else if (st === 0 && ap.saw && !ap.advancing && cur.type === 'video' && apOn()) { ap.saw = false; advance(); }
-        else if (st === 0) ap.saw = false;
-        return;
+    /* جلسة التشغيل التلقائي المركزية: ترشّح أحداث يوتيوب (END حقيقي بعد PLAYING حقيقي فقط،
+       بلا END مكرر، وبلا مؤقتات لتخمين النهاية) وتمررها لمنطق هذا القسم. */
+    var sess = window.YLAP ? YLAP.createSession({
+      onPlaying: function () { ap.saw = true; ap.advancing = false; ap.tries = 0; ap.failEp = null; if (ap.msg || ap.retry) { ap.msg = ''; ap.retry = null; } renderAp(); },
+      onEnded: function () { ap.saw = false; advance(); },
+      onEndedBlocked: function () { ap.saw = false; },
+      shouldAdvance: function () { return cur.type === 'video'; },
+      onError: function () {
+        var ce = s.episodes[epIndex()]; ap.saw = false; ap.advancing = false; ap.failEp = ce || null;
+        ap.msg = ce ? (ap.tries >= MAXTRY ? 'استُنفدت محاولات الإعادة (' + MAXTRY + '). لم يتم الانتقال تلقائيا، اختر حلقة يدويا.' : 'تعذّر تشغيل هذه الحلقة. لم يتم الانتقال تلقائيا.') : ''; renderAp();
+        fallback('تعذّر تشغيل هذا المقطع داخل الموقع (محذوف أو غير متاح للتضمين). يمكنك فتحه على يوتيوب.', cur.id ? ytWatch(cur.id) : s.youtube.url);
       }
-      if (d && d.event === 'onError') { var ce = s.episodes[epIndex()]; clearTimeout(ap.timer); ap.saw = false; ap.advancing = false; ap.failEp = ce || null; ap.msg = ce ? (ap.tries >= MAXTRY ? 'استُنفدت محاولات الإعادة (' + MAXTRY + '). لم يتم الانتقال تلقائيا، اختر حلقة يدويا.' : 'تعذّر تشغيل هذه الحلقة. لم يتم الانتقال تلقائيا.') : ''; renderAp(); }
-      if (d && d.event === 'onError') fallback('تعذّر تشغيل هذا المقطع داخل الموقع (محذوف أو غير متاح للتضمين). يمكنك فتحه على يوتيوب.', cur.id ? ytWatch(cur.id) : s.youtube.url);
-    }
-    window.addEventListener('message', onMsg);
+    }) : null;
     function renderActions() {
       actions.replaceChildren.apply(actions, [
         el('a', { class: 'eg-btn yt', href: cur.id ? ytWatch(cur.id) : s.youtube.url, target: '_blank', rel: 'noopener noreferrer', text: 'شاهد على يوتيوب' }),
@@ -293,7 +290,7 @@
     modal = el('div', { class: 'eg-modal' }, [box]);
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
     var origRemove = modal.remove.bind(modal);
-    modal.remove = function () { clearTimeout(ap.timer); window.removeEventListener('message', onMsg); window.removeEventListener('online', onOnline); origRemove(); };
+    modal.remove = function () { if (sess) sess.detach(); window.removeEventListener('online', onOnline); origRemove(); };
     root.appendChild(modal); document.body.style.overflow = 'hidden';
     if (!noPush) history.pushState({ egtv: id }, '', '#show=' + id);
     var first = videoId ? s.episodes.filter(function (e) { return e.id === videoId; })[0] : null;
