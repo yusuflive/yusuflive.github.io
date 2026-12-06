@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /yt-admin/
 
 Sitemap: https://yusuflive.github.io/sitemap.xml
