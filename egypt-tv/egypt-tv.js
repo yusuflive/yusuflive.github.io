@@ -52,10 +52,10 @@
   function load() {
     root.replaceChildren(el('div', { class: 'eg-msg', text: 'جارٍ تحميل المكتبة…' }));
     fetch(SRC, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { try { localStorage.setItem(CACHE_KEY, JSON.stringify(d)); } catch (e) {} start(d, false); })
+      .then(function (d) { try { localStorage.setItem(CACHE_KEY, JSON.stringify(d)); } catch (e) {} start(window.YLC && YLC.egypt ? YLC.egypt(d) : d, false); })
       .catch(function () {
         var c = null; try { c = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
-        if (c) start(c, true);
+        if (c) start(window.YLC && YLC.egypt ? YLC.egypt(c) : c, true);
         else root.replaceChildren(el('div', { class: 'eg-msg' }, [
           el('p', { text: 'تعذّر تحميل بيانات المكتبة الآن. جرّب مرة أخرى بعد قليل.' }),
           el('button', { class: 'eg-btn', onclick: load, text: 'إعادة المحاولة' })]));
