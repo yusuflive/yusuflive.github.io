@@ -17,7 +17,7 @@
   | `arab-youtube/data.json` | 505 قنوات مع آخر فيديو وتصنيف |
   | `egypt-tv/data.json` | 23 برنامجاً (name/host/hostNote/image/category/tv/episodes/youtube.channelId) |
   | `data/ep-*.json` | 627 ملف حلقات بودكاست |
-  | `.github/workflows/yt-sync.yml` | مزامنة كل 5 دقائق + كل 6 ساعات |
+  | `.github/workflows/yt-sync.yml` | مزامنة مجدولة (GitHub ينفذها تقريبًا كل ساعة فعليًا) + كل 6 ساعات + تشغيل يدوي |
   | `.github/workflows/podcasts.yml` | تحديث البودكاست |
 - `yt-admin/index.html`: صفحة قراءة فقط قائمة، تشغّل workflows بتوكن يُلصق يدوياً (لا تُعدّ لوحة إدارة حقيقية).
 - `yl-autoplay.js`: وحدة التشغيل التلقائي YLAP.
