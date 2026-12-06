@@ -14,5 +14,5 @@
 5. **نشر ملفات الموقع** عبر محرر GitHub (wedding3-a11y) على `yusuflive/yusuflive.github.io`:
    - جديدة: `yl-runtime.js`, `config/yl-config.js`, `config/yl-config.json`, `config/admin-api.txt`, `admin/*` (index.html, admin.css, admin.js, config.js), `scripts/pull_admin_config.py`, `docs/*`
    - معدلة: `index.html` (سكربتان + bump app.js)، `app.js` (~11 سطراً), `egypt-tv/index.html` (سكربتان + v4), `egypt-tv/egypt-tv.js` (خطاف YLC), `arab-youtube/index.html` (سكربتان), `.github/workflows/yt-sync.yml` (خطوة السحب + التسجيل)
-6. **التحقق الحي**: `/public/config.json` يعمل، دخول Super Admin وتغيير كلمة المرور، تعديل تجريبي → معاينة → نشر → تأكيد وصوله للموقع خلال ~5 دقائق، ثم التراجع عنه.
+6. **التحقق الحي**: `/public/config.json` يعمل، دخول Super Admin وتغيير كلمة المرور، تعديل تجريبي → معاينة → نشر → تأكيد وصوله للموقع خلال ساعة تقريبًا أو بعد الضغط على Run workflow، ثم التراجع عنه.
 7. **التوثيق النهائي للوالد**: جدول المربوط/غير المربوط، بيانات الدخول عبر رابط القبو، دليل الاستخدام.
