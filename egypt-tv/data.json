@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-06T19:14:05Z",
+ "generatedAt": "2026-12-06T19:25:54Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -377,7 +377,7 @@
      "id": "ab8xMVD3Lrs",
      "published": "2026-11-18T20:30:27+00:00",
      "title": "يحدث في مصر| يحدث في مصر يرصد سوق المحمول.. التاجر والمواطن في ورطة بسبب قفل التليفونات",
-     "views": 11283
+     "views": 11284
     },
     {
      "embeddable": true,
@@ -590,7 +590,7 @@
      "id": "YZqnobib_H8",
      "published": "2026-12-03T22:22:02+00:00",
      "title": "مساء dmc - كايرو خيال شو.. تجربة مصرية تفتح آفاقا جديدة أمام صناعة الأفلام بالذكاء الاصطناعي",
-     "views": 783
+     "views": 792
     },
     {
      "embeddable": true,
@@ -661,6 +661,13 @@
   {
    "category": "political",
    "episodes": [
+    {
+     "embeddable": true,
+     "id": "gRrl91lIbcI",
+     "published": "2026-12-06T19:20:57+00:00",
+     "title": "الحياة اليوم | لبنى عسل | الأحد 6 ديسمبر 2026 | الحلقة الكاملة",
+     "views": 0
+    },
     {
      "embeddable": true,
      "id": "fmf4slaea9w",
@@ -980,52 +987,24 @@
     },
     {
      "embeddable": true,
-     "id": "8yphEqVO9us",
-     "published": "2026-11-30T21:53:35+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء4",
-     "views": 1022
-    },
-    {
-     "embeddable": true,
-     "id": "qsiBIGFKotE",
-     "published": "2026-11-30T21:40:12+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء3",
-     "views": 699
-    },
-    {
-     "embeddable": true,
-     "id": "kmPTwWyt4Nk",
-     "published": "2026-11-30T21:40:07+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء2",
-     "views": 398
-    },
-    {
-     "embeddable": true,
-     "id": "y6oBuuHt_vQ",
-     "published": "2026-11-30T21:40:02+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - الجزء1",
-     "views": 643
-    },
-    {
-     "embeddable": true,
      "id": "ON2Iqq9rxFA",
      "published": "2026-11-30",
      "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 451 - الجزء3",
-     "views": 8500
+     "views": 8900
     },
     {
      "embeddable": true,
      "id": "GDNt3DyMLg4",
      "published": "2026-11-23",
      "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 449 - كاملة",
-     "views": 730
+     "views": 732
     },
     {
      "embeddable": true,
      "id": "HD9sZqHFoy0",
      "published": "2026-11-21",
      "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 445 - كاملة",
-     "views": 659
+     "views": 660
     }
    ],
    "host": "عمرو الليثي",
@@ -1056,7 +1035,7 @@
      "id": "YnvLp7ubocI",
      "published": "2026-12-06T17:54:16+00:00",
      "title": "استعراض لآخر الأخبار..ومتابعة تصدر برنامج \"دولة التلاوة\" منصات السوشيال ميديا في ضيافة الستات| كاملة",
-     "views": 17
+     "views": 23
     },
     {
      "embeddable": true,
@@ -1069,14 +1048,14 @@
      "embeddable": true,
      "id": "kQKQHmO41s8",
      "published": "2026-12-06T16:36:30+00:00",
-     "title": "الستات مايعرفوش يكدبوا | المشرف على مشروعات الإسكان البديل: لاتوجد حالة سرقة واحدة في حي الأسمرات",
+     "title": "Women Can't Lie | Supervisor of Alternative Housing Projects: There Is Not a Single Case of Theft...",
      "views": 11
     },
     {
      "embeddable": true,
      "id": "xgHRMh5KiZk",
      "published": "2026-12-06T16:32:46+00:00",
-     "title": "الستات مايعرفوش يكدبوا | المهندس حسن الغندورهيخليك تنبهر بالإنجاز الكبير اللي حصل في حي الأسمرات",
+     "title": "The Ladies Don't Know How to Lie | Engineer Hassan El-Ghandour will leave you amazed by the major...",
      "views": 26
     },
     {
@@ -1084,28 +1063,28 @@
      "id": "NKeSHGYDHg8",
      "published": "2026-12-06T16:29:36+00:00",
      "title": "الستات مايعرفوش يكدبوا | رئيس حي الأسمرات: المواطنون في حي الأسمرات استلموا الشقق مفروشة بالكامل",
-     "views": 35
+     "views": 43
     },
     {
      "embeddable": true,
      "id": "R7tykU1600Q",
      "published": "2026-12-06T16:25:35+00:00",
      "title": "الستات مايعرفوش يكدبوا |  رئيس حي الأسمرات يكشف عن الجهود المبذولة لتوفير حياة أفضل للمقيمين بالحي",
-     "views": 19
+     "views": 21
     },
     {
      "embeddable": true,
      "id": "3_IXLccBRJ4",
      "published": "2026-12-06T16:22:40+00:00",
-     "title": "الستات مايعرفوش يكدبوا | أول ما استلمت شقتي سجدت لربنا..اسمع من الست هنية إزاي عايشة في حي الأسمرات",
-     "views": 53
+     "title": "Women Can't Lie | As Soon as I Received My Apartment, I Prostrated to God.. Listen to Mrs. Haniya...",
+     "views": 55
     },
     {
      "embeddable": true,
      "id": "iZUBZKPwuMY",
      "published": "2026-12-06T16:16:28+00:00",
-     "title": "الستات مايعرفوش يكدبوا | حي الأسمرات.. تجربة تعيد رسم خريطة الحياة في المناطق غير الآمنة",
-     "views": 24
+     "title": "Women Can't Lie | Asmarat District: An Experience Redrawing the Map of Life in Unsafe Areas",
+     "views": 27
     }
    ],
    "host": null,
@@ -1130,6 +1109,13 @@
   {
    "category": "social",
    "episodes": [
+    {
+     "embeddable": true,
+     "id": "eFHV55wh7Pw",
+     "published": "2026-12-06T19:16:15+00:00",
+     "title": "بث مباشر | سر الثروة الحقيقية مش في الشغل بس.. شريف المغربي يوجه رسالة صادمة عن البيت والزوجة",
+     "views": 0
+    },
     {
      "embeddable": true,
      "id": "bbdBubekm3I",
@@ -1178,13 +1164,6 @@
      "published": "2026-12-05T07:13:20+00:00",
      "title": "بث مباشر |بث مباشر |  نجوم فيلم السادة الأفاضل في حوار خاص مع لميس الحديدي",
      "views": 489
-    },
-    {
-     "embeddable": true,
-     "id": "g9tC7aoGAyY",
-     "published": "2026-12-04T22:17:13+00:00",
-     "title": "لماذا تغرق بعض المدن الجديدة سنويًا في المطر والمناطق القديمة لأ؟ | الصورة | الجمعة 4 ديسمبر 2026",
-     "views": 3767
     }
    ],
    "host": "لميس الحديدي",
@@ -1212,28 +1191,28 @@
      "id": "SiYSScCw6ZM",
      "published": "2026-12-06T18:30:20+00:00",
      "title": "وزير الطاقة القطري يتمنى لو استطاع محو 2026 من ذاكرته",
-     "views": 15
+     "views": 20
     },
     {
      "embeddable": true,
      "id": "hrzr3Ete_HY",
      "published": "2026-12-06T17:30:30+00:00",
      "title": "أبوظبي تتهيأ لعصر جديد من التداول.. 24 ساعة يومياً",
-     "views": 72
+     "views": 92
     },
     {
      "embeddable": true,
      "id": "yBHrX6FSJNo",
      "published": "2026-12-06T17:00:11+00:00",
      "title": "قانون الصكوك الإسلامية في فلسطين.. هل يرى النور قريباً؟",
-     "views": 23
+     "views": 26
     },
     {
      "embeddable": true,
      "id": "4feAzuXbOKM",
      "published": "2026-12-06T16:15:09+00:00",
      "title": "صندوق مصر السيادي.. مليارات الدولارات لتطوير صفقات جديدة",
-     "views": 16
+     "views": 168
     },
     {
      "embeddable": true,
@@ -1247,14 +1226,14 @@
      "id": "bGyV4tkcGQs",
      "published": "2026-12-06T15:15:01+00:00",
      "title": "نمو متواصل في سوق التأمين السعودي.. والرقمنة تعزز خيارات المستهلكين",
-     "views": 119
+     "views": 126
     },
     {
      "embeddable": true,
      "id": "Y9q1I6T_mKg",
      "published": "2026-12-06T14:30:39+00:00",
      "title": "المتحدث الرسمي باسم وزارة البلديات والإسكان السعودية: نسبة تملك الأسر السعودية للمساكن تجاوزت 67%",
-     "views": 199
+     "views": 204
     },
     {
      "embeddable": true,
@@ -1293,56 +1272,56 @@
      "id": "Efg2sKvssYA",
      "published": "2026-12-06T19:00:26+00:00",
      "title": "مديرك لم يعد يحدد راتبك وحده.. الذكاء الاصطناعي يدخل على الخط",
-     "views": 11
+     "views": 24
     },
     {
      "embeddable": true,
      "id": "8AltNTPsK5A",
      "published": "2026-12-06T18:00:43+00:00",
-     "title": "بعد 17 عاماً من السكون.. حيتان بتكوين تستيقظ خوفاً من الاختراق",
-     "views": 284
+     "title": "After 17 Years of Silence.. Bitcoin Whales Wake Up Fearing a Breach",
+     "views": 319
     },
     {
      "embeddable": true,
      "id": "CM-0DefAzOw",
      "published": "2026-12-06T17:00:35+00:00",
      "title": "أشباح السبعينيات تعود.. أزمات تلتهم دخول المستهلكين وتصنع ثروات المضاربين",
-     "views": 384
+     "views": 417
     },
     {
      "embeddable": true,
      "id": "H-PZKYckgrg",
      "published": "2026-12-06T16:09:28+00:00",
-     "title": "البتكوين تقفز 6% لتتجاوز مستويات 46 ألف دولار",
-     "views": 385
+     "title": "Bitcoin Jumps 6% to Surpass $46,000 Levels",
+     "views": 410
     },
     {
      "embeddable": true,
      "id": "Uq5z6hFXOUU",
      "published": "2026-12-06T16:00:30+00:00",
-     "title": "هوانغ يعترف بتهريب الرقائق للصين.. ودعاوى الاحتيال تلاحق إنفيديا",
-     "views": 1021
+     "title": "Huang Admits to Chip Smuggling to China.. Fraud Lawsuits Dog Nvidia",
+     "views": 1090
     },
     {
      "embeddable": true,
      "id": "BZhO_KsR6TE",
      "published": "2026-12-06T15:59:19+00:00",
-     "title": "قراصنة يستخدمون أدوات الذكاء الاصطناعي لاستهداف مؤسسات البنية التحتية",
-     "views": 173
+     "title": "Hackers are using AI tools to target infrastructure organizations",
+     "views": 186
     },
     {
      "embeddable": true,
      "id": "Hr0WpliUDqQ",
      "published": "2026-12-06T15:53:35+00:00",
-     "title": "شركة Transnet تعلن حالة القوة القاهرة إثر حادث سيبراني",
-     "views": 167
+     "title": "Transnet declares force majeure following a cyber incident",
+     "views": 191
     },
     {
      "embeddable": true,
      "id": "sLqQjdoAx04",
      "published": "2026-12-06T15:51:30+00:00",
-     "title": "ماسك: قدرة \"Colossus 2\" التشغيلية ستصل إلى 1776 ميغاواط في يناير 2027",
-     "views": 102
+     "title": "Musk: \"Colossus 2\" operational capacity to reach 1776 MW in January 2027",
+     "views": 108
     }
    ],
    "host": null,
@@ -1456,10 +1435,17 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "mAQQ-MHI27o",
+     "published": "2026-12-06T19:15:43+00:00",
+     "title": "الصادرات الزراعية المصرية تتجاوز 11.5 مليار دولار وتصل إلى 160 دولة.. ما سر هذا الانتشار؟",
+     "views": 7
+    },
+    {
+     "embeddable": true,
      "id": "GjH-icgr_v4",
      "published": "2026-12-06T19:02:13+00:00",
      "title": "\"واشنطن - طهران\".. ما السيناريوهات المستقبلية للحرب الأمريكية الإيرانية؟",
-     "views": 3
+     "views": 7
     },
     {
      "embeddable": true,
@@ -1473,21 +1459,21 @@
      "id": "_v-oNATYepw",
      "published": "2026-12-06T19:00:16+00:00",
      "title": "تغطية خاصة| متابعة تطورات ومستجدات التوتر بين واشنطن وطهران مع ناردين حبيب",
-     "views": 2
+     "views": 4
     },
     {
      "embeddable": true,
      "id": "jIwT7XT7XEE",
      "published": "2026-12-06T18:59:21+00:00",
      "title": "د. حامد فارس: ضربة أمريكية إسرائيلية محدودة ضد إيران واردة لإنهاء الحرب وحفظ ماء الوجه",
-     "views": 20
+     "views": 32
     },
     {
      "embeddable": true,
      "id": "D1Xx1lRnQgM",
      "published": "2026-12-06T18:58:12+00:00",
      "title": "سقوط المقاتلة الأمريكية قرب هرمز.. هل يعكس تحولًا في التكتيك الإيراني؟.. د. سعيد الزغبي يوضح",
-     "views": 8
+     "views": 16
     },
     {
      "embeddable": true,
@@ -1500,15 +1486,8 @@
      "embeddable": true,
      "id": "3HWIGNBHjP8",
      "published": "2026-12-06T18:53:57+00:00",
-     "title": "نقيب المهن الموسيقية: الفنان محمد منير بخير وفي تحسن ملحوظ ويستجيب للعلاج",
-     "views": 4
-    },
-    {
-     "embeddable": true,
-     "id": "RK-7_Xx-6WQ",
-     "published": "2026-12-06T18:48:10+00:00",
-     "title": "نقيب المهن الموسيقية: أطالب المجلس الأعلى لتنظيم الإعلام بمحاسبة كل من روج لشائعة وفاة محمد منير",
-     "views": 13
+     "title": "Musicians Syndicate Head: Artist Mohamed Mounir is doing well, showing marked improvement, and re...",
+     "views": 6
     }
    ],
    "host": null,
@@ -1536,56 +1515,56 @@
      "id": "2FYW56NU_pk",
      "published": "2026-12-06T14:43:49+00:00",
      "title": "أحلى أكلة - شوف طريقة عمل \"حواوشي ضاني بالجبن والخضار\" مع الشيف علاء الشربيني",
-     "views": 298
+     "views": 304
     },
     {
      "embeddable": true,
      "id": "esj1_WL3iq8",
      "published": "2026-12-06T14:43:13+00:00",
      "title": "أحلى أكلة - شوف منيو حلقة النهاردة مع الشيف علاء الشربيني #SHORTS",
-     "views": 1040
+     "views": 1057
     },
     {
      "embeddable": true,
      "id": "ckgV8Z0Glpk",
      "published": "2026-12-06T14:40:54+00:00",
      "title": "أحلى أكلة - شوف طريقة عمل \"صينية كبدة بالخضار وبيستو الكزبرة\" مع الشيف علاء الشربيني",
-     "views": 527
+     "views": 544
     },
     {
      "embeddable": true,
      "id": "U_mBFVI_QN4",
      "published": "2026-12-06T14:40:50+00:00",
      "title": "أحلى أكلة - شوف طريقة عمل \"سلطة بطاطس حارة بالكزبرة\" مع الشيف علاء الشربيني",
-     "views": 244
+     "views": 266
     },
     {
      "embeddable": true,
      "id": "HRSu4G5pdr4",
      "published": "2026-12-06T13:39:57+00:00",
      "title": "أحلى أكلة - الشيف علاء الشربيني | الأحد 6 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 300
+     "views": 306
     },
     {
      "embeddable": true,
      "id": "aMZzxFRh72I",
      "published": "2026-12-06T13:15:15+00:00",
      "title": "عظة الأحد | القمص جورجيوس يوضح معنى كلمة التبعية #shorts",
-     "views": 249
+     "views": 251
     },
     {
      "embeddable": true,
      "id": "WWK-IVB98HU",
      "published": "2026-12-06T13:04:56+00:00",
      "title": "عظة الأحد | القمص جورجيوس: مهم جدًا أعرف علاقتي بالآخر هتكون شكلها إيه",
-     "views": 147
+     "views": 171
     },
     {
      "embeddable": true,
      "id": "ezJd3axm5Jo",
      "published": "2026-12-06T12:55:46+00:00",
      "title": "عظة الأحد | القمص جورجيوس: ربنا مش عايزنا يكون عندنا تعلق بالأمور المادية في هذه الدنيا",
-     "views": 103
+     "views": 127
     }
    ],
    "host": null,
@@ -1619,50 +1598,50 @@
      "embeddable": true,
      "id": "jMc0iaMf7k8",
      "published": "2026-12-06T17:41:59+00:00",
-     "title": "الرئيس السيسي يستقبل مؤسس مجموعة \"دانجوتي\" النيجيرية ويستعرض خطة خفض دين أجهزة الموازنة",
+     "title": "President Sisi Welcomes the Founder of Nigeria's Dangote Group and Reviews the Plan to Reduce Bud...",
      "views": 33
     },
     {
      "embeddable": true,
      "id": "3AdGW-SiKMc",
      "published": "2026-12-06T17:41:39+00:00",
-     "title": "160 سوقًا حول العالم.. الصادرات الزراعية المصرية تعزز حضورها الدولي وتدعم موارد النقد الأجنبي",
+     "title": "REP 7asad eltasder",
      "views": 18
     },
     {
      "embeddable": true,
      "id": "mizNMOLMneY",
      "published": "2026-12-06T17:34:24+00:00",
-     "title": "إجلاء العائلات وتأمين الإيواء.. اللجنة المصرية تواصل جهود الإنقاذ وإزالة المباني الخطرة في غزة",
-     "views": 17
+     "title": "81 REP 7emaya w en2az",
+     "views": 22
     },
     {
      "embeddable": true,
      "id": "QPbXrSHmv_k",
      "published": "2026-12-06T17:27:20+00:00",
-     "title": "دقيقة أخبار | الرئيس السيسي يبحث خطة مستدامة لخفض دين الموازنة ويوجه بمتابعة أسواق البترول",
-     "views": 93
+     "title": "CBC NEWS 06",
+     "views": 104
     },
     {
      "embeddable": true,
      "id": "bmSEflhOjyQ",
      "published": "2026-12-06T17:00:36+00:00",
-     "title": "لعبة نيوتن | هنا مصدومة عشان حازم طلقها وبتحاول تدي فرصة لمؤنس وهو مش مصدق نفسه",
-     "views": 136
+     "title": "Newton's Game | Here she is shocked because Hazem divorced her and she's trying to give Mo'nes a ...",
+     "views": 205
     },
     {
      "embeddable": true,
      "id": "FTz42cvnx_M",
      "published": "2026-12-06T16:45:05+00:00",
      "title": "لعبة نيوتن | هنا كانت هتقع من طولها في الشارع أول ما شافت ورقة طلاقها رسمي من حازم.. هي لسه بتحبه!",
-     "views": 248
+     "views": 302
     },
     {
      "embeddable": true,
      "id": "h8cAu_-REHA",
      "published": "2026-12-06T16:30:06+00:00",
-     "title": "لعبة نيوتن | \"هي دي مامتك بجد؟\" .. مؤنس وشه جاب ألوان أول ما هنا عرفت مين هي أمه الحقيقية",
-     "views": 345
+     "title": "Newton's Game | \"Is this really your mom?\" .. Mo'nes turned pale the moment Hana found out who he...",
+     "views": 410
     }
    ],
    "host": null,
@@ -1690,7 +1669,7 @@
      "id": "K08Wsg6QnAI",
      "published": "2026-12-06T18:42:07+00:00",
      "title": "ست ستات - \"أسرار اختيار اللون الأحمر لإطلالة جذابة\"| الأحد 6/12/2026 | الحلقة الكاملة",
-     "views": 15
+     "views": 19
     },
     {
      "embeddable": true,
@@ -1703,42 +1682,42 @@
      "embeddable": true,
      "id": "J-k0T_23swo",
      "published": "2026-12-06T18:34:43+00:00",
-     "title": "ست ستات - الشوكولاتة خارج المألوف.. أفكار جديدة للتشكيل ومزج النكهات",
-     "views": 52
+     "title": "Sit Sittat - Chocolate Beyond the Ordinary.. New Ideas for Molding and Flavor Infusions",
+     "views": 55
     },
     {
      "embeddable": true,
      "id": "hhBovJedlDk",
      "published": "2026-12-06T17:56:41+00:00",
-     "title": "صاحبة السعادة - لأول مرة الفنان مروان عبد الحميد يتحدث عن علاقته القوية بالشاب خالد",
-     "views": 250
+     "title": "Sahibat Al-Saada - For the first time, artist Marwan Abdelhamid talks about his strong relationsh...",
+     "views": 266
     },
     {
      "embeddable": true,
      "id": "IvkqgLE8IUg",
      "published": "2026-12-06T17:56:35+00:00",
-     "title": "صاحبة السعادة - سانت ليفانت يشعل أجواء مسرح صاحبة السعادة بأغنية \"سنيورة\"",
-     "views": 329
+     "title": "Sahibat Al-Saada - Saint Levant sets the Sahibat Al-Saada stage on fire with the song \"Senorita\"",
+     "views": 362
     },
     {
      "embeddable": true,
      "id": "_5BDn-KPRLU",
      "published": "2026-12-06T14:21:12+00:00",
-     "title": "اليوم \"اللجنة المصرية في غزة تدخلات عاجلة لحماية النازحين \" | الأحد 6/12/2026 | الحلقة الكاملة",
-     "views": 409
+     "title": "Al-Youm: \"The Egyptian Committee in Gaza: Urgent Interventions to Protect Displaced Persons\" | Su...",
+     "views": 426
     },
     {
      "embeddable": true,
      "id": "bYOWBFNPne4",
      "published": "2026-12-06T14:15:06+00:00",
-     "title": "اليوم - فخامة الرئيس السيسي يطلب تقريرا طبيا عن حالة الفنان محمد منير ويوجه برعايته",
+     "title": "Today - President Sisi requests a medical report on the condition of artist Mohamed Mounir and di...",
      "views": 233
     },
     {
      "embeddable": true,
      "id": "Yfw-fRkKJEU",
      "published": "2026-12-06T14:14:23+00:00",
-     "title": "اليوم - فخامة الرئيس السيسي يستقبل رئيس مجموعة دانجوتي النيجيرية",
+     "title": "Today: President El-Sisi receives the Chairman of the Nigerian Dangote Group",
      "views": 302
     }
    ],
@@ -1767,56 +1746,56 @@
      "id": "aLuOuEyhhKU",
      "published": "2026-12-06T19:05:23+00:00",
      "title": "بمقدم 50 ألف جنيه..امتلك شقة كاملة التشطيب في سكن لكل المصريين",
-     "views": 2
+     "views": 17
     },
     {
      "embeddable": true,
      "id": "cEX1NnrcRu4",
      "published": "2026-12-06T18:46:40+00:00",
      "title": "السماء تمطر من جديد   تساقط أمطار متوسطة على مطروح وسط ارتفاع الأمواج واضطراب حالة البحر",
-     "views": 52
+     "views": 77
     },
     {
      "embeddable": true,
      "id": "y-20Kmlw8nQ",
      "published": "2026-12-06T18:38:07+00:00",
      "title": "أجواء مباراة الأهلي وأسكو كارا بكأس الكونفدرالية على قهاوي الجيزة",
-     "views": 36
+     "views": 47
     },
     {
      "embeddable": true,
      "id": "T3MkZzHJR2U",
      "published": "2026-12-06T18:34:13+00:00",
      "title": "ماذا حدث داخل مدرسة بالتجمع؟.. أم تستغيث بعد واقعة لعبة الدودة والصرصار",
-     "views": 29
+     "views": 41
     },
     {
      "embeddable": true,
      "id": "RjrV2Nq_ui0",
      "published": "2026-12-06T16:26:21+00:00",
      "title": "محافظ المنيا يشاهد مراحل التصنيع والتعبئة والتغليف للتغذية المدرسية..تعرف عليها",
-     "views": 113
+     "views": 116
     },
     {
      "embeddable": true,
      "id": "bomm3VgUHWE",
      "published": "2026-12-06T16:12:24+00:00",
      "title": "مصروفات المدارس اليابانية للعام الدراسي 2027/ 2028",
-     "views": 212
+     "views": 246
     },
     {
      "embeddable": true,
      "id": "87uTbnL5ezk",
      "published": "2026-12-06T16:10:51+00:00",
      "title": "أسرة الفنان محمد منير توجه الشكر للرئيس السيسي على دعمه",
-     "views": 436
+     "views": 468
     },
     {
      "embeddable": true,
      "id": "GJRjpyJRcA0",
      "published": "2026-12-06T16:10:34+00:00",
      "title": "لحظة النطق بالحكم على 26 متهما بانهاء حياة إبني عمومة بالدلنجات أمام جنايات دمنهور",
-     "views": 251
+     "views": 271
     }
    ],
    "host": null,
@@ -1841,59 +1820,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "gRrl91lIbcI",
+     "published": "2026-12-06T19:20:57+00:00",
+     "title": "الحياة اليوم | لبنى عسل | الأحد 6 ديسمبر 2026 | الحلقة الكاملة",
+     "views": 0
+    },
+    {
+     "embeddable": true,
      "id": "CgEg2YX0MfE",
      "published": "2026-12-06T19:07:58+00:00",
      "title": "الحياة اليوم يستعرض تنفيذ الحكومة لتوصيات منتدى مصر 2026",
-     "views": 4
+     "views": 16
     },
     {
      "embeddable": true,
      "id": "pcmb8Qi3l44",
      "published": "2026-12-06T19:03:56+00:00",
      "title": "د/ محمد الباز: أتمنى أن يصدر تقرير بتطورات الحالة الصحية للفنان محمد منير لإطلاع الرأي العام عليها👇",
-     "views": 16
+     "views": 29
     },
     {
      "embeddable": true,
      "id": "s5eOpNgdtPg",
      "published": "2026-12-06T19:00:12+00:00",
      "title": "لما أهلك يحاولوا يسفروك عشان تبعد عن طليقت أخوك - وتقابل حبيب",
-     "views": 15
+     "views": 72
     },
     {
      "embeddable": true,
      "id": "k2ED_N9x9r0",
      "published": "2026-12-06T18:20:27+00:00",
      "title": "د. وجدي زين الدين: الرئيس عبد الفتاح السيسي حريص كل الحرص على أهمية جذب الإستثمارات داخل مصر",
-     "views": 30
+     "views": 32
     },
     {
      "embeddable": true,
      "id": "jYQwVJy5OU0",
      "published": "2026-12-06T18:14:33+00:00",
      "title": "الحياة اليوم - مصر تواصل جهودها الإنسانية والإغاثية لدعم الأشقاء الفلسطينيـ ـين في قطاع غـ ـزة",
-     "views": 24
+     "views": 28
     },
     {
      "embeddable": true,
      "id": "ZLIdbm7uaIk",
      "published": "2026-12-06T18:11:53+00:00",
      "title": "د/ وجدي زين الدين الكاتب الصحفي في لقاء خاص مع \"الحياة اليوم\"",
-     "views": 104
+     "views": 109
     },
     {
      "embeddable": true,
      "id": "jxQhmuoMQ08",
      "published": "2026-12-06T18:05:16+00:00",
      "title": "فخامة الرئيس السيسي يطلب تقرير طبي عن حالة الفنان محمد منير ويوجه وزير الصحة بتوفير أقصى رعاية طبية",
-     "views": 200
-    },
-    {
-     "embeddable": true,
-     "id": "XioHJknzerg",
-     "published": "2026-12-06T18:00:47+00:00",
-     "title": "الحياة اليوم يرصد خريطة زيادات أسعار الوقود في الدول العربية ونسب الارتفاع خلال عام 2026",
-     "views": 94
+     "views": 209
     }
    ],
    "host": null,
@@ -2002,14 +1981,14 @@
      "id": "AfVwg47BpTs",
      "published": "2026-12-06T18:53:46+00:00",
      "title": "توقيع اتفاقية لدعم الاستثمار بين شركات مصرية وبرنامج \"لدائن\" للصناعات البلاستيكية العُمانية",
-     "views": 6
+     "views": 8
     },
     {
      "embeddable": true,
      "id": "qpdnmsZ6WhU",
      "published": "2026-12-06T18:46:42+00:00",
-     "title": "السفير د. هشام حمدان : تمسك أمريكا وإيران بمواقفهما أدى إلى تراجع اللغة الدبلوماسية",
-     "views": 6
+     "title": "Ambassador Dr. Hisham Hamdan: U.S. and Iranian intransigence has led to the erosion of diplomacy",
+     "views": 11
     },
     {
      "embeddable": true,
@@ -2022,36 +2001,36 @@
      "embeddable": true,
      "id": "rJlguzK3Y1A",
      "published": "2026-12-06T18:37:14+00:00",
-     "title": "د. نجاة عون صليبة : سيطرة الميليشيات مجددًا على الطريق تخالف القانون وتستوجب فرض سيطرة الدولة",
-     "views": 5
+     "title": "Dr. Najat Aoun Saliba: Militia control of the road again violates the law and requires state enfo...",
+     "views": 10
     },
     {
      "embeddable": true,
      "id": "8asYXe_u5ek",
      "published": "2026-12-06T18:32:04+00:00",
-     "title": "عون : التعبير عن الرأى حق مشروع لكن لا يمكن أن يكون على حساب أمن الوطن واستقرارة",
+     "title": "Aoun: Expressing an opinion is a legitimate right, but it cannot come at the expense of the natio...",
      "views": 3
     },
     {
      "embeddable": true,
      "id": "nJwSycFQ208",
      "published": "2026-12-06T18:28:28+00:00",
-     "title": "بسام زقوت: تواجه غزة أزمة صعبة بسبب سوء الأحوال الجوية ونفاد المساعدات",
-     "views": 4
+     "title": "بسام زقوت : سوء الأحوال الجوية ونقص المساعدات يفاقمان الأزمة الإنسانية في غزة",
+     "views": 8
     },
     {
      "embeddable": true,
      "id": "-ABQqke0Z74",
      "published": "2026-12-06T18:21:41+00:00",
-     "title": "اغتيال نافذ صبيح وتصاعد العسكرية فى قطاع غزة",
-     "views": 3
+     "title": "Gaza Strip: Assassination of Nafed Sabih and ongoing military escalation",
+     "views": 4
     },
     {
      "embeddable": true,
      "id": "DDJP5mGR9Jo",
      "published": "2026-12-06T17:52:12+00:00",
-     "title": "مستقبل الوجود الدولي في جنوب لبنان بعد انتهاء ولاية «يونيفيل» | ساعة إخبارية",
-     "views": 16
+     "title": "The Future of International Presence in Southern Lebanon After the End of the UNIFIL Mandate | Ne...",
+     "views": 20
     }
    ],
    "host": null,
