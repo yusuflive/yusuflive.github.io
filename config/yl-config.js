@@ -1,4 +1,1 @@
-window.YL_CFG={"schema":1,"version":0,"publishedAt":null,"publishedBy":null,
-"features":{},"player":{},"home":{},"settings":{},
-"stations":{"hidden":{},"patches":{},"custom":[]},"categories":[],"shows":{},
-"youtube":{"channels":{},"add":[],"syncRequest":null}};
+window.YL_CFG={"categories":[],"features":{},"home":{},"player":{},"publishedAt":"2026-12-06T10:22:11.515Z","publishedBy":"yusuf","schema":1,"settings":{"cacheTtlMin":10,"contactUrl":"","defaultLang":"ar","languages":["ar","en"],"maintenance":{"enabled":false,"message":""},"privacyUrl":"","seo":{"description":"YL-ADMIN-TEST-1","favicon":"","ogImage":"","title":""},"siteName":"","timezone":"Asia/Riyadh"},"shows":{},"stations":{"custom":[],"hidden":{},"order":[],"patches":{}},"version":1,"youtube":{"add":[],"channels":{}}};
