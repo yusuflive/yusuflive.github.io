@@ -1,6 +1,7 @@
 :root{--bg:#0b0b1a;--c:#15152b;--c2:#1d1d3b;--tx:#ececff;--mut:#9a9acb;--p:#8b5cf6;--ok:#34d399;--err:#f87171;--warn:#fbbf24;--br:#ffffff1f}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 a{color:#8ab4ff}.mut{color:var(--mut)}.err{color:var(--err);min-height:1.2em}.ok{color:var(--ok)}.warn{color:var(--warn)}.sp{flex:1}
+[hidden]{display:none!important}
 .login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}.login .card{width:100%;max-width:380px}
 .card{background:var(--c);border:1px solid var(--br);border-radius:14px;padding:16px;margin:0 0 14px}
 label{display:block;margin:10px 0;color:var(--mut);font-size:13px}
