@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>لوحة إدارة يوسف لايف | Yusuf Live Admin</title>
+<link rel="stylesheet" href="admin.css?v=1"></head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="lf" class="card"><h1>يوسف لايف · لوحة الإدارة</h1><p class="mut">تسجيل الدخول / Sign in</p>
+    <label>اسم المستخدم / Username<input id="lu" autocomplete="username" required></label>
+    <label>كلمة المرور / Password<input id="lp" type="password" autocomplete="current-password" required></label>
+    <button class="btn p" type="submit">دخول / Sign in</button><p id="le" class="err"></p></form>
+</div>
+<div id="chg" class="login" hidden>
+  <form id="cf" class="card"><h1>تغيير كلمة المرور / Change password</h1><p class="mut">مطلوب قبل المتابعة. 10 أحرف على الأقل مع أرقام وحروف.</p>
+    <label>الحالية / Current<input id="cp" type="password" autocomplete="current-password" required></label>
+    <label>الجديدة / New<input id="np" type="password" autocomplete="new-password" required minlength="10"></label>
+    <button class="btn p" type="submit">حفظ / Save</button><p id="ce" class="err"></p></form>
+</div>
+<div id="shell" hidden>
+  <header class="top"><button id="menu" class="btn" aria-label="menu">☰</button><b id="ttl">Yusuf Live</b>
+    <span id="dirty" class="pill" hidden></span><span class="sp"></span>
+    <button id="undo" class="btn">↶ تراجع / Undo</button><button id="prev" class="btn">👁 معاينة / Preview</button>
+    <button id="disc" class="btn">✖ تجاهل المسودة</button><button id="pub" class="btn p">🚀 نشر / Publish</button>
+    <button id="lang" class="btn">EN</button><span id="who" class="mut"></span><button id="out" class="btn">خروج</button></header>
+  <nav id="nav" class="side"></nav>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast" hidden></div>
+<dialog id="dlg"></dialog>
+<script src="config.js"></script><script src="admin.js?v=1"></script>
+</body></html>
