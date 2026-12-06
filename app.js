@@ -67,13 +67,13 @@ const T = {
   }
 };
 let lang = LS.get('lang', 'ar');
-const t = k => (T[lang] && T[lang][k]) ?? T.ar[k] ?? k;
+const t = k => (window.YLC && YLC.msg(lang, k)) || ((T[lang] && T[lang][k]) ?? T.ar[k] ?? k);
 function applyLang() {
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = t(e.dataset.i18n));
   document.querySelectorAll('[data-i18n-ph]').forEach(e => e.placeholder = t(e.dataset.i18nPh));
   $('#langbtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
-  document.title = lang === 'ar' ? 'Yusuf Live | استمع إلى الإذاعات العربية مباشرة' : 'Yusuf Live | Listen to Arabic Radio Live';
+  document.title = lang === 'ar' ? ((window.YLC && YLC.defaultTitle) || 'Yusuf Live | استمع إلى الإذاعات العربية مباشرة') : 'Yusuf Live | Listen to Arabic Radio Live';
 }
 
 /* ---------- content filters: secure (HTTPS) streams only, no non-Islamic religious content ---------- */
@@ -111,7 +111,7 @@ function fetchTO(url, ms = 10000) {
   return fetch(url, { signal: c.signal, headers: { Accept: 'application/json' } }).finally(() => clearTimeout(id));
 }
 const memCache = new Map();
-async function api(path, params = {}, { ttl = 600e3 } = {}) {
+async function api(path, params = {}, { ttl = ((window.YLC && YLC.cfg.settings && YLC.cfg.settings.cacheTtlMin * 60e3) || 600e3) } = {}) {
   const qs = new URLSearchParams();
   for (const [k, v] of Object.entries(params)) if (v !== '' && v != null && v !== false) qs.set(k, v);
   const key = path + '?' + qs;
@@ -137,7 +137,7 @@ async function api(path, params = {}, { ttl = 600e3 } = {}) {
 }
 const secure = s => location.protocol !== 'https:' || isHttps(s.url_resolved) || isHttps(s.url);
 const DEAD_URL = /alifalifjobs\.com/i; // confirmed dead (HTTP 404, 2026-12-01)
-const okStation = s => secure(s) && !DEAD_URL.test((s.url_resolved || '') + ' ' + (s.url || '')) && !nonIslamicReligious(s.name, s.tags, s.homepage, s.url_resolved, s.url) && !REL_URL_BLOCK.test((s.url_resolved || '') + ' ' + (s.url || ''));
+const okStation = s => !(window.YLC && YLC.isHidden(s)) && secure(s) && !DEAD_URL.test((s.url_resolved || '') + ' ' + (s.url || '')) && !nonIslamicReligious(s.name, s.tags, s.homepage, s.url_resolved, s.url) && !REL_URL_BLOCK.test((s.url_resolved || '') + ' ' + (s.url || ''));
 const playBtn = (s, id) => `<button class="btn" data-play="${esc(id)}">▶ ${t('play')}</button>`;
 /* Server-side search cannot filter by https or religion, so scan raw pages in order, keep only allowed stations, and serve offset/limit over the kept list. */
 const ssCache = new Map();
@@ -215,6 +215,7 @@ function stationsSearch(p, o) {
   st.lock = run.catch(() => {});
   return run;
 }
+if (window.YLC) stationsSearch = YLC.wrapSearch(stationsSearch); // admin overrides: hidden / edited / custom / featured stations
 
 /* ---------- constants ---------- */
 const ARAB = [['AE', 'الإمارات', 'UAE'], ['KW', 'الكويت', 'Kuwait'], ['QA', 'قطر', 'Qatar'], ['BH', 'البحرين', 'Bahrain'], ['OM', 'عمان', 'Oman'], ['JO', 'الأردن', 'Jordan'], ['LB', 'لبنان', 'Lebanon'], ['SY', 'سوريا', 'Syria'], ['IQ', 'العراق', 'Iraq'], ['PS', 'فلسطين', 'Palestine'], ['MA', 'المغرب', 'Morocco'], ['DZ', 'الجزائر', 'Algeria'], ['TN', 'تونس', 'Tunisia'], ['SD', 'السودان', 'Sudan'], ['YE', 'اليمن', 'Yemen'], ['LY', 'ليبيا', 'Libya']];
@@ -494,8 +495,8 @@ async function renderCatChips(host, max) {
   try {
     const tags = await api('/json/tags', { order: 'stationcount', reverse: true, hidebroken: true, limit: 400 }, { ttl: 6 * 3600e3 });
     const m = Object.fromEntries(tags.map(x => [x.name.toLowerCase(), x.stationcount]));
-    const list = CAT_TAGS.filter(k => m[k] > 0).slice(0, max || 99);
-    host.innerHTML = list.map(k => `<a class="chip" href="#/tag/${k}">${t('cat_' + k)}<small>${m[k].toLocaleString()}</small></a>`).join('');
+    const list = (window.YLC ? YLC.catList(CAT_TAGS) : CAT_TAGS).filter(k => m[k] > 0).slice(0, max || 99);
+    host.innerHTML = list.map(k => `<a class="chip" href="#/tag/${k}">${(window.YLC && YLC.catLabel(k, lang)) || t('cat_' + k)}<small>${m[k].toLocaleString()}</small></a>`).join('');
     return tags;
   } catch { host.innerHTML = errBox(); return []; }
 }
@@ -647,8 +648,8 @@ function pageFavorites() {
 
 async function pageStation(uuid) {
   app.innerHTML = `<div class="detail"><div class="skel" style="height:200px"></div><div class="skel" style="height:200px"></div></div>`;
-  let s = reg.get(uuid);
-  try { const r = await api('/json/stations/byuuid/' + encodeURIComponent(uuid), {}, { ttl: 300e3 }); if (r[0]) s = r[0]; } catch { if (!s) { app.innerHTML = errBox(); return; } }
+  let s = reg.get(uuid) || (window.YLC && YLC.customById(uuid));
+  try { if (!(s && s.__custom)) { const r = await api('/json/stations/byuuid/' + encodeURIComponent(uuid), {}, { ttl: 300e3 }); if (r[0]) s = window.YLC ? YLC.patch(r[0]) : r[0]; } } catch { if (!s) { app.innerHTML = errBox(); return; } }
   if (!s || !okStation(s)) { app.innerHTML = `<div class="msg">${t('not_found')}</div>`; return; }
   reg.set(uuid, s);
   const tags = tagList(s).map(x => `<a class="tag" href="#/tag/${encodeURIComponent(x)}">${esc(x)}</a>`).join(' ');
@@ -1117,7 +1118,7 @@ function playStation(s) {
   const lg = $('#pLogo'); const ch = ((s.name || '?').trim().charAt(0) || '?').toUpperCase(); const ph = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"><defs><linearGradient id="g"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><rect width="44" height="44" rx="10" fill="url(#g)"/><text x="22" y="30" font-size="22" font-family="sans-serif" font-weight="700" fill="#fff" text-anchor="middle">${ch.replace(/[<>&]/g,'')}</text></svg>`); lg.src = ph; lg.style.visibility = 'visible';
   if (s.favicon && /^https?:/.test(s.favicon)) { lg.referrerPolicy = 'no-referrer'; lg.onerror = () => { lg.onerror = null; lg.src = ph; }; lg.src = s.favicon; }
   recents = [snap(s), ...recents.filter(x => x.stationuuid !== s.stationuuid)].slice(0, 12); LS.set('recents', recents);
-  urls = [...new Set([s.url_resolved, s.url].filter(Boolean))]; tryIdx = 0;
+  urls = [...new Set([...(s.__sources || []), s.url_resolved, s.url].filter(Boolean))]; tryIdx = 0;
   fetch(`https://${(hosts || FALLBACK_HOSTS)[0]}/json/url/${encodeURIComponent(s.stationuuid)}`, { mode: 'no-cors' }).catch(() => {}); // polite click count
   attempt();
   document.querySelectorAll('[data-card]').forEach(c => c.classList.toggle('now', c.dataset.card === s.stationuuid));
@@ -1165,7 +1166,7 @@ audio.addEventListener('error', () => { if (cur && audio.getAttribute('src')) ne
 // Keep radio playing in the background: reconnect on stalls, resume after the OS pauses us.
 let waitT = null, recon = 0;
 const clearWatch = () => { clearTimeout(waitT); waitT = null; };
-const startWatch = () => { if (waitT || !cur || userPaused) return; waitT = setTimeout(() => { waitT = null; if (!cur || userPaused) return; if (audio.readyState >= 3 && !audio.paused) return; if (recon < 8) { recon++; attempt(); } else { recon = 0; next(); } }, 12000); };
+const startWatch = () => { if (waitT || !cur || userPaused) return; waitT = setTimeout(() => { waitT = null; if (!cur || userPaused) return; if (audio.readyState >= 3 && !audio.paused) return; if (recon < ((window.YLC && YLC.cfg.player && YLC.cfg.player.reconnectMax) ?? 8)) { recon++; attempt(); } else { recon = 0; if (window.YLC && YLC.cfg.player && YLC.cfg.player.autoFallback === false) fail(); else next(); } }, 12000); };
 const msState = st => { try { if ('mediaSession' in navigator) navigator.mediaSession.playbackState = st; } catch {} };
 let msKind = 'radio';
 function msResume() {
