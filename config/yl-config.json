@@ -3,7 +3,7 @@
  "features": {},
  "home": {},
  "player": {},
- "publishedAt": "2026-12-06T10:22:11.515Z",
+ "publishedAt": "2026-12-06T10:33:48.423Z",
  "publishedBy": "yusuf",
  "schema": 1,
  "settings": {
@@ -20,7 +20,7 @@
   },
   "privacyUrl": "",
   "seo": {
-   "description": "YL-ADMIN-TEST-1",
+   "description": "",
    "favicon": "",
    "ogImage": "",
    "title": ""
@@ -35,7 +35,7 @@
   "order": [],
   "patches": {}
  },
- "version": 1,
+ "version": 2,
  "youtube": {
   "add": [],
   "channels": {}
