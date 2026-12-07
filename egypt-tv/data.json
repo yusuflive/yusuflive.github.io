@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-07T00:33:17Z",
+ "generatedAt": "2026-12-07T01:51:13Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -222,6 +222,10 @@
    "video": "7AWExwECWHw"
   },
   {
+   "show": "elhekaya",
+   "video": "FA8OpXeewmc"
+  },
+  {
    "show": "yehdoth",
    "video": "bbXMU-8lJHk"
   },
@@ -231,11 +235,15 @@
   },
   {
    "show": "elhekaya",
-   "video": "FA8OpXeewmc"
+   "video": "y2U6dI5TWg8"
   },
   {
    "show": "ma3kom",
    "video": "IJSf8MU9zPg"
+  },
+  {
+   "show": "elhekaya",
+   "video": "L8n4u4yjWWE"
   },
   {
    "show": "yehdoth",
@@ -243,15 +251,7 @@
   },
   {
    "show": "elhekaya",
-   "video": "L8n4u4yjWWE"
-  },
-  {
-   "show": "elhekaya",
-   "video": "y2U6dI5TWg8"
-  },
-  {
-   "show": "yehdoth",
-   "video": "ab8xMVD3Lrs"
+   "video": "ZgugAUCSftI"
   }
  ],
  "shows": [
@@ -263,56 +263,56 @@
      "id": "ZgugAUCSftI",
      "published": "2026-12-06T22:59:31+00:00",
      "title": "السلاح النووي عالميًا.. قدرات أمريكا وروسيا والملف الإيراني مع العميد سمير راغب (الجزء الأول)",
-     "views": 4429
+     "views": 15059
     },
     {
      "embeddable": true,
      "id": "ez5giE2z-Ws",
      "published": "2026-12-06T22:58:49+00:00",
-     "title": "السلاح النووي عالميًا.. قدرات أمريكا وروسيا والملف الإيراني مع العميد سمير راغب (الجزء الثاني)",
-     "views": 558
+     "title": "Global Nuclear Weapons: US and Russian Capabilities, and the Iran Dossier with Brigadier General ...",
+     "views": 1379
     },
     {
      "embeddable": true,
      "id": "n8sKtobJc70",
      "published": "2026-12-06T21:53:15+00:00",
      "title": "بعد فيديوهات العسل المغشوش.. ازاي نعرف العسل الأبيض سليم ولا مغشوش؟ .. د. أسماء أنور تكشف",
-     "views": 3606
+     "views": 6560
     },
     {
      "embeddable": true,
      "id": "y2U6dI5TWg8",
      "published": "2026-12-06T21:42:27+00:00",
-     "title": "حقيقة إصابة 71 سائح انجليزي عائد من مصر ببكتيريا الإيكولاي .. د. حسام عبدالغفار يكشف التفاصيل",
-     "views": 16933
+     "title": "The Truth Behind the 71 English Tourists Who Returned from Egypt with E. coli .. Dr. Hossam Abdel...",
+     "views": 33954
     },
     {
      "embeddable": true,
      "id": "L8n4u4yjWWE",
      "published": "2026-12-06T21:21:47+00:00",
-     "title": "نتنياهو سقط وراح في ٦٠ داهية وهيتحاكم في قضايا فساد.. د. محمد عبود أستاذ اللغة العبرية يكشف التفاصيل",
-     "views": 18151
+     "title": "Netanyahu Has Fallen and Is Done For; He Will Face Trial for Corruption.. Dr. Mohamed Abboud, Pro...",
+     "views": 28696
     },
     {
      "embeddable": true,
      "id": "FA8OpXeewmc",
      "published": "2026-12-06T20:58:16+00:00",
-     "title": "الحكاية | عمرو أديب: ارجوك قولي في مؤتمر ١٢ ديسمبر قولي (مش هنقدر تعمل ايه).. احنا مش هنتكسف من بعض",
-     "views": 43888
+     "title": "El Hekaya | Amr Adib: Please, tell us at the December 12th conference what you \"can't do\"... Let'...",
+     "views": 66686
     },
     {
      "embeddable": true,
      "id": "05WqXPHaD2A",
      "published": "2026-12-05T23:15:59+00:00",
      "title": "هل نسبة الدين هتقل من نسبة الدخل القومي؟ .. اعرف د. محمد فؤاد قال ايه",
-     "views": 44200
+     "views": 44662
     },
     {
      "embeddable": true,
      "id": "tpg4A21pbrQ",
      "published": "2026-12-05T22:37:23+00:00",
      "title": "اتباع ولا حق انتفاع ؟ .. حقيقة صفقة محطات رياح جبل الزيت .. د. محمد فؤاد الخبير الاقتصادي يحسم الجدل",
-     "views": 97820
+     "views": 98660
     }
    ],
    "host": "عمرو أديب",
@@ -825,7 +825,7 @@
      "id": "IJSf8MU9zPg",
      "published": "2026-12-03T22:00:30+00:00",
      "title": "ويل أحمد في أول ظهور إعلامي مصري.. والسباح زين هشام صاحب الـ3 ميداليات ذهبية | الحلقة الكاملة ",
-     "views": 31172
+     "views": 31274
     },
     {
      "embeddable": true,
@@ -901,59 +901,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "1NZblnh9lMg",
-     "published": "2026-12-07T00:31:53+00:00",
-     "title": "\"فلسطين هتكون متحررة\" 🕊️🇵🇸 رد عفوي وجميل من #صاحبة_السعادة ❤️",
-     "views": 0
+     "id": "R8Xg4tAIm9A",
+     "published": "2026-12-07T01:32:43+00:00",
+     "title": "الفنان العالمي سانت ليفانت في ضيافة صاحبة السعادة - الحلقة الكاملة 6/12/2026",
+     "views": 36
     },
     {
      "embeddable": true,
-     "id": "vAaBAb73_F0",
-     "published": "2026-12-07T00:11:24+00:00",
-     "title": "سانت ليفانت حقق حلم الطفولة ووقف على المسرح جنب مثله الأعلى الشاب خالد.. لحظة عمره ما هينساها 🎤❤️",
-     "views": 72
+     "id": "LysPv9xAsQk",
+     "published": "2026-12-07T00:49:04+00:00",
+     "title": "Saint Levant and his father send messages of love to Palestine, Algeria, and Egypt ❤️",
+     "views": 20
     },
     {
      "embeddable": true,
-     "id": "ZGZDvmVMX70",
-     "published": "2026-12-07T00:11:04+00:00",
-     "title": "إسعاد يونس: الفن سلاح مهم لإثبات القضايا.. سانت ليفانت استخدم نجاحه العالمي عشان يوصل صوت فلسطين 🇵🇸🎤",
-     "views": 44
+     "id": "CD7etfjj4rI",
+     "published": "2026-12-07T00:49:02+00:00",
+     "title": "We Egyptians are something else when it comes to being on time.. our reputation precedes us 😂",
+     "views": 815
     },
     {
      "embeddable": true,
-     "id": "652WMCuwpHk",
-     "published": "2026-12-06T23:35:00+00:00",
-     "title": "سانت ليفانت يتألق بأداء مليان إحساس لأغنية \"ليل السهرانين\" 🎶❤️",
-     "views": 104
+     "id": "-M3jRPP1ec4",
+     "published": "2026-12-07T00:48:10+00:00",
+     "title": "Essad Younes tries to find out who the \"opportunist\" is that Saint Levant sang about 😂👀",
+     "views": 253
     },
     {
      "embeddable": true,
-     "id": "ev6BCFGTPlQ",
-     "published": "2026-12-06T23:07:10+00:00",
-     "title": "سانت ليفانت يتألق بأداء أغنية \"كلمنتينا\" لايف على أنغام الساكسفون 🎶🔥🎷",
-     "views": 325
+     "id": "16IZMrRQNaE",
+     "published": "2026-12-07T00:48:09+00:00",
+     "title": "Saint Levant's father shares how he learned to DJ during the pandemic—until he stood next to his ...",
+     "views": 9
     },
     {
      "embeddable": true,
-     "id": "JNP-LuUgTrY",
-     "published": "2026-12-06T22:21:51+00:00",
-     "title": "رفعوا راس كل الأمة العربية 🇪🇬💪.. كلام جميل من سانت ليفانت عن المنتخب المصري ❤️",
-     "views": 2258
+     "id": "C42_fUGY1Ng",
+     "published": "2026-12-07T00:47:53+00:00",
+     "title": "From Architect to Producer and Actor at Cannes… The Inspiring Story of Saint Levant’s Father! 🎥👏",
+     "views": 9
     },
     {
      "embeddable": true,
-     "id": "b-9KgxPYr48",
-     "published": "2026-12-06T21:56:55+00:00",
-     "title": "سانت ليفانت بيحكي إزاي قدر يتعلم عربي رغم إن الفرنسية لغته في البيت 🗣️",
-     "views": 2172
+     "id": "T0YVe7rWlXw",
+     "published": "2026-12-07T00:46:01+00:00",
+     "title": "5",
+     "views": 9
     },
     {
      "embeddable": true,
-     "id": "7j1Cg9GkVPg",
-     "published": "2026-12-06T21:15:16+00:00",
-     "title": "مواليد القدس واتربى في غزة.. سانت ليفانت هيقولنا أسرار عن طفولته 🇵🇸❤️",
-     "views": 879
+     "id": "AsQ56ZW7gJk",
+     "published": "2026-12-07T00:45:36+00:00",
+     "title": "4",
+     "views": 12
     }
    ],
    "host": "إسعاد يونس",
