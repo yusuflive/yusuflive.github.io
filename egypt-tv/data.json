@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-08T07:47:19Z",
+ "generatedAt": "2026-12-08T07:51:19Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1942,14 +1942,14 @@
      "id": "lj4NL97i-6E",
      "published": "2026-12-08T07:34:47+00:00",
      "title": "نشرة أخبار السابعة صباحا من القاهرة الإخبارية",
-     "views": 8
+     "views": 9
     },
     {
      "embeddable": true,
      "id": "1W3V8cQQ8C8",
      "published": "2026-12-08T07:34:38+00:00",
      "title": "متحف جديد في حي هارلم بنيويورك يوثق أربعة قرون من تاريخ الحقوق المدنية",
-     "views": 0
+     "views": 1
     },
     {
      "embeddable": true,
@@ -1963,28 +1963,28 @@
      "id": "aHqYBy3qGcU",
      "published": "2026-12-08T07:22:04+00:00",
      "title": "موجز أخبار التاسعة صباحًا من القاهرة الإخبارية",
-     "views": 12
+     "views": 13
     },
     {
      "embeddable": true,
      "id": "2r4AMGUBMOM",
      "published": "2026-12-08T07:18:50+00:00",
-     "title": "قمة أوروبية في كامب نو.. برشلونة يصطدم بمانشستر سيتي",
+     "title": "European Summit at Camp Nou.. Barcelona Clashes with Manchester City",
      "views": 1
     },
     {
      "embeddable": true,
      "id": "rlYTiB6uaB0",
      "published": "2026-12-08T07:15:02+00:00",
-     "title": "دوري أبطال آسيا.. النصر السعودي في اختبار قوي أمام الغرافة القطري",
-     "views": 16
+     "title": "AFC Champions League: Al-Nassr faces a tough test against Al-Gharafa",
+     "views": 17
     },
     {
      "embeddable": true,
      "id": "4aSS8R3_wSQ",
      "published": "2026-12-08T07:10:27+00:00",
-     "title": "الدفاع الروسية: استهدفنا سفينة شحن تحمل أسلحة لأوكرانيا بمقاطعة أوديسا",
-     "views": 22
+     "title": "Russian Defense Ministry: We targeted a cargo ship carrying weapons to Ukraine in Odesa Oblast",
+     "views": 24
     }
    ],
    "host": null,
