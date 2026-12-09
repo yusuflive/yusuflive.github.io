@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-09T18:42:45Z",
+ "generatedAt": "2026-12-09T19:32:37Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -263,56 +263,56 @@
      "id": "iubaUCtn4cM",
      "published": "2026-12-07T22:58:46+00:00",
      "title": "الدولة العثمانية استحدثت مصطلح عالم وعوام من أجل السيطرة... د. سعد الدين الهلالي: تجديد الفكر ضرورة",
-     "views": 10575
+     "views": 10657
     },
     {
      "embeddable": true,
      "id": "wXHiF0ia9Rg",
      "published": "2026-12-07T22:53:43+00:00",
      "title": "الإجماع الفقهي والتاريخي ولماذا يظل الإجماع التاريخي ثابتاً لا يلغيه أحد.. د. سعد الدين الهلالي",
-     "views": 8073
+     "views": 8147
     },
     {
      "embeddable": true,
      "id": "GQTbyfJA9xM",
      "published": "2026-12-07T21:59:08+00:00",
      "title": "هل الزمالك عليه ديون مليار و200 مليون جنيه؟ ..وليه الأهلي بيجيب فلوس والزمالك لأ؟.. م. هشام نصر يكشف",
-     "views": 75983
+     "views": 76339
     },
     {
      "embeddable": true,
      "id": "Q62VU5TW1zU",
      "published": "2026-12-07T21:19:11+00:00",
-     "title": "أسباب ارتفاع أسعار السيارات رغم الركود ؟ .. أسامة أبو المجد رئيس رابطة تجار السيارات",
-     "views": 43461
+     "title": "Why Car Prices Are Rising Despite the Slump? .. Osama Abu El-Magd, Head of the Automotive Dealers...",
+     "views": 43636
     },
     {
      "embeddable": true,
      "id": "13gfXNdYbuY",
      "published": "2026-12-07T21:06:19+00:00",
      "title": "الحكاية | عمرو أديب عن تطوير ميناء السخنة: بنتكلم عن ٦٠ مليار اتحطوا ومن هنا تيجي اهمية مؤتمر يوم ١٢",
-     "views": 118842
+     "views": 119370
     },
     {
      "embeddable": true,
      "id": "ZgugAUCSftI",
      "published": "2026-12-06T22:59:31+00:00",
-     "title": "السلاح النووي عالميًا.. قدرات أمريكا وروسيا والملف الإيراني مع العميد سمير راغب (الجزء الأول)",
-     "views": 159657
+     "title": "Nuclear Weapons Globally: US and Russian Capabilities and the Iran File with Brigadier General Sa...",
+     "views": 159924
     },
     {
      "embeddable": true,
      "id": "ez5giE2z-Ws",
      "published": "2026-12-06T22:58:49+00:00",
-     "title": "السلاح النووي عالميًا.. قدرات أمريكا وروسيا والملف الإيراني مع العميد سمير راغب (الجزء الثاني)",
-     "views": 18842
+     "title": "Global Nuclear Weapons: US and Russian Capabilities, and the Iran Dossier with Brigadier General ...",
+     "views": 18905
     },
     {
      "embeddable": true,
      "id": "n8sKtobJc70",
      "published": "2026-12-06T21:53:15+00:00",
      "title": "بعد فيديوهات العسل المغشوش.. ازاي نعرف العسل الأبيض سليم ولا مغشوش؟ .. د. أسماء أنور تكشف",
-     "views": 62984
+     "views": 63215
     }
    ],
    "host": "عمرو أديب",
@@ -663,10 +663,17 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "ejvJgb75jJs",
+     "published": "2026-12-09T19:26:44+00:00",
+     "title": "الحياة اليوم | محمد مصطفى شردي | الأربعاء 9 ديسمبر 2026 | الحلقة الكاملة",
+     "views": 0
+    },
+    {
+     "embeddable": true,
      "id": "coCEWbt-rkw",
      "published": "2026-12-08T20:31:39+00:00",
      "title": "تغطية خاصة | محمد مصطفى شردي | الثلاثاء 8 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1465
+     "views": 1347
     },
     {
      "embeddable": true,
@@ -680,42 +687,35 @@
      "id": "Y4Qy0ECrw78",
      "published": "2026-12-07T20:08:00+00:00",
      "title": "تغطية خاصة | لبنى عسل | الأثنين 7 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 597
+     "views": 605
     },
     {
      "embeddable": true,
      "id": "5FT-XyW659w",
      "published": "2026-12-07T19:34:11+00:00",
      "title": "الحياة اليوم | لبنى عسل | الأثنين 7 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 768
+     "views": 765
     },
     {
      "embeddable": true,
      "id": "greZCMSjgzw",
      "published": "2026-12-06T19:46:05+00:00",
      "title": "تغطية خاصة | لبنى عسل | الأحد 6 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 426
+     "views": 431
     },
     {
      "embeddable": true,
      "id": "gRrl91lIbcI",
      "published": "2026-12-06T19:20:57+00:00",
      "title": "الحياة اليوم | لبنى عسل | الأحد 6 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1009
+     "views": 1008
     },
     {
      "embeddable": true,
      "id": "fmf4slaea9w",
      "published": "2026-12-05T19:09:23+00:00",
      "title": "الحياة اليوم | لبنى عسل | السبت 5 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 953
-    },
-    {
-     "embeddable": true,
-     "id": "d04T1N8yx6k",
-     "published": "2026-12-05T19:02:22+00:00",
-     "title": "تغطية خاصة | لبنى عسل | السبت 5 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 343
+     "views": 951
     }
    ],
    "host": "لبنى عسل ومحمد مصطفى شردي",
@@ -832,7 +832,7 @@
      "id": "7SaMMvMuI3M",
      "published": "2026-12-08T11:48:18+00:00",
      "title": "صابرين تكشف كواليس وأسرار تروى لأول مرة في معكم منى الشاذلي - الخميس والجمعة",
-     "views": 12424
+     "views": 13012
     },
     {
      "embeddable": true,
@@ -846,14 +846,14 @@
      "id": "8eJMPBsp9Nw",
      "published": "2026-12-03T21:30:30+00:00",
      "title": "البطل الاستثنائي زين احمد بعد ماجرب تطبيق ويل احمد",
-     "views": 1685
+     "views": 1705
     },
     {
      "embeddable": true,
      "id": "UmbC1SxkL_c",
      "published": "2026-12-03T21:20:20+00:00",
      "title": " ويل احمد يقدم البطل الاستثنائي زين هشام بعد فوزه بـ ٣ ميداليات ذهب ",
-     "views": 2133
+     "views": 2148
     },
     {
      "embeddable": true,
@@ -874,7 +874,7 @@
      "id": "uJBWPkenCHs",
      "published": "2026-12-03T20:50:37+00:00",
      "title": "لكل حد شكك في قدراتك - اسمع من ويل احمد ",
-     "views": 1815
+     "views": 1836
     },
     {
      "embeddable": true,
@@ -911,56 +911,56 @@
      "id": "R8Xg4tAIm9A",
      "published": "2026-12-07T01:32:43+00:00",
      "title": "الفنان العالمي سانت ليفانت في ضيافة صاحبة السعادة - الحلقة الكاملة 6/12/2026",
-     "views": 133075
+     "views": 135252
     },
     {
      "embeddable": true,
      "id": "LysPv9xAsQk",
      "published": "2026-12-07T00:49:04+00:00",
-     "title": "سانت ليفانت ووالده بيبعتوا برسائل حب لفلسطين والجزائر ومصر ❤️",
-     "views": 29496
+     "title": "Saint Levant and his father send messages of love to Palestine, Algeria, and Egypt ❤️",
+     "views": 30323
     },
     {
      "embeddable": true,
      "id": "CD7etfjj4rI",
      "published": "2026-12-07T00:49:02+00:00",
-     "title": "ما شاء الله علينا المصريين في المواعيد.. سمعتنا سابقانا 😂",
-     "views": 77709
+     "title": "We Egyptians are something else when it comes to being on time.. our reputation precedes us 😂",
+     "views": 77952
     },
     {
      "embeddable": true,
      "id": "-M3jRPP1ec4",
      "published": "2026-12-07T00:48:10+00:00",
-     "title": "إسعاد يونس بتحاول تعرف مين صاحبة لقب \"المصلحجية\" اللي غنى عنها سانت ليفانت 😂👀",
-     "views": 55553
+     "title": "Essad Younes tries to find out who the \"opportunist\" is that Saint Levant sang about 😂👀",
+     "views": 55962
     },
     {
      "embeddable": true,
      "id": "16IZMrRQNaE",
      "published": "2026-12-07T00:48:09+00:00",
-     "title": "والد سانت ليفانت بيحكي إزاي اتعلم الـ DJ وقت الكورونا.. لحد ما وقف جنب ابنه قدام 5 آلاف شخص في لندن",
-     "views": 2239
+     "title": "Saint Levant's father shares how he learned to DJ during the pandemic—until he stood next to his ...",
+     "views": 2262
     },
     {
      "embeddable": true,
      "id": "C42_fUGY1Ng",
      "published": "2026-12-07T00:47:53+00:00",
-     "title": "من مهندس معماري لمنتج وممثل في مهرجان كان.. قصة والد سانت ليفانت الملهمة! 🎥👏",
-     "views": 2273
+     "title": "From Architect to Producer and Actor at Cannes… The Inspiring Story of Saint Levant’s Father! 🎥👏",
+     "views": 2296
     },
     {
      "embeddable": true,
      "id": "T0YVe7rWlXw",
      "published": "2026-12-07T00:46:01+00:00",
-     "title": "وأنا أمي حكتلي سيبك منها هالمصلحجية.. وأنا بضلني ألفلف فيها! 😅",
-     "views": 6520
+     "title": "5",
+     "views": 6621
     },
     {
      "embeddable": true,
      "id": "AsQ56ZW7gJk",
      "published": "2026-12-07T00:45:36+00:00",
-     "title": "إنتي زي الشمس لما بتضحكي.. سانت ليفانت بأداء رومانسي مميز لأغنية رايح وين؟ ☀️❤️",
-     "views": 4558
+     "title": "4",
+     "views": 4621
     }
    ],
    "host": "إسعاد يونس",
@@ -1067,59 +1067,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "-g7A8i08ue0",
+     "published": "2026-12-09T19:30:55+00:00",
+     "title": "استعراض لآخر الأخبار.. والعديد من الفقرات المتنوعة في حلقة جديدة من الستات مايعرفوش يكدبوا",
+     "views": 0
+    },
+    {
+     "embeddable": true,
      "id": "r2t2ouXR3bg",
      "published": "2026-12-09T15:31:02+00:00",
-     "title": "هو فيه راجل بيصرف؟! دول بقوا قليلين أوي.. نقاش كبير بين ضيوفنا عن جواز الحب والصالونات",
-     "views": 83
+     "title": "Are there even any men left who provide?! They’ve become so rare.. A major debate between our gue...",
+     "views": 102
     },
     {
      "embeddable": true,
      "id": "R3wMec-IM1o",
      "published": "2026-12-09T15:28:45+00:00",
-     "title": "بعد الجواز قعد من شغله غصب عنه ومابقاش معاه فلوس .. شوفوا رد فعل مراته اللي أثبتت إنها ست جدعة",
-     "views": 5
+     "title": "After getting married, he was forced to quit his job and became penniless 🫣 Watch his wife's reac...",
+     "views": 3
     },
     {
      "embeddable": true,
      "id": "OGcg9g8Nl48",
      "published": "2026-12-09T15:26:54+00:00",
-     "title": "الستات مايعرفوش يكدبوا | نهلة الفحل: بنسبة كبيرة الراجل اللي بيتجوز صالونات بيخونها",
-     "views": 131
+     "title": "Women Don't Know How to Lie | Nahla Al-Fahl: In a large percentage of cases, a man who marries th...",
+     "views": 167
     },
     {
      "embeddable": true,
      "id": "jC-vALGkC3c",
      "published": "2026-12-09T15:22:28+00:00",
-     "title": "الستات مايعرفوش يكدبوا | ازاي تكون في جواز ناجح سواء عن حب أو صالونات؟.. اسمع ضيوفنا قالوا لنا إيه",
-     "views": 56
+     "title": "Women Can't Lie | How to Have a Successful Marriage, Whether It's a Love Match or Arranged? Hear ...",
+     "views": 74
     },
     {
      "embeddable": true,
      "id": "kWIOwGPUkPQ",
      "published": "2026-12-09T14:32:02+00:00",
-     "title": "حملة \"بره الكادر\" تنظم ندوة تفاعلية بعنوان \"أثر العنف اللفظي والجسدي في الدراما على المجتمع المصري\"",
-     "views": 42
+     "title": "\"Barra El-Kader\" Campaign Organizes an Interactive Seminar Titled \"The Impact of Verbal and Physi...",
+     "views": 27
     },
     {
      "embeddable": true,
      "id": "_vEO8duUwpo",
      "published": "2026-12-09T13:49:26+00:00",
-     "title": "الستات مايعرفوش يكدبوا | بعد موت جوزها اتقدم لها حبيبها القديم ومش عارفة توافق ولا لأ؟",
+     "title": "Women Can't Lie | Her Old Flame Proposed After Her Husband Passed Away, Should She Say Yes?",
      "views": 249
     },
     {
      "embeddable": true,
      "id": "v5Tg9wYas3s",
      "published": "2026-12-09T13:44:42+00:00",
-     "title": "الستات مايعرفوش يكدبوا | وزير المالية يعلن عن تسهيلات في الضريبة العقارية",
+     "title": "Women Don't Know How to Lie | Minister of Finance Announces Real Estate Tax Facilitations",
      "views": 60
-    },
-    {
-     "embeddable": true,
-     "id": "y9WZyaPny28",
-     "published": "2026-12-09T13:42:55+00:00",
-     "title": "الرئيس السيسي يزور الأكاديمية العسكرية ويشهد اختبارات كشف الهيئة للطلاب.. تعرف على أبرز الرسائل",
-     "views": 77
     }
    ],
    "host": null,
@@ -1223,59 +1223,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "Wi9_2ZTNXEI",
+     "published": "2026-12-09T19:30:03+00:00",
+     "title": "🔘 زيادة الأجور.. هل توقف هجرة أطباء مصر؟",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "h_Nzv4XHkd8",
+     "published": "2026-12-09T19:20:23+00:00",
+     "title": "الذهب يهبط إلى 3726 دولاراً للأونصة بعد قرار الفدرالي",
+     "views": 12
+    },
+    {
+     "embeddable": true,
+     "id": "bvoxpywmLgI",
+     "published": "2026-12-09T19:07:26+00:00",
+     "title": "الفدرالي يرفع معدلات الفائدة 25 نقطة أساس إلى نطاق 4%-4.25%",
+     "views": 22
+    },
+    {
+     "embeddable": true,
+     "id": "uXBitzMPAfM",
+     "published": "2026-12-09T19:00:07+00:00",
+     "title": "🔘 \"وليد هنيدي\" مراسل CNBC عربية صنع لعبة من الصفر! والتفاصيل في برنامج The Next Move",
+     "views": 16
+    },
+    {
+     "embeddable": true,
      "id": "ih4thYegJwU",
      "published": "2026-12-09T18:30:14+00:00",
      "title": "🔘 تصريحات رئيس هيئة سوق رأس المال الفلسطينية لـ CNBC عربية عن الشركات العائلية",
-     "views": 1
+     "views": 6
     },
     {
      "embeddable": true,
      "id": "j5j8qyMReOI",
      "published": "2026-12-09T18:00:05+00:00",
      "title": "الذهب.. تاريخ التقلبات!",
-     "views": 22
+     "views": 49
     },
     {
      "embeddable": true,
      "id": "9WqYEs5Eb4I",
      "published": "2026-12-09T17:30:37+00:00",
      "title": "\"أزمة صامتة\" تواجه قطاع الملابس الأوروبي",
-     "views": 24
+     "views": 46
     },
     {
      "embeddable": true,
      "id": "TA1zDADfalA",
      "published": "2026-12-09T17:10:38+00:00",
      "title": "هل يسعى الفدرالي لكبح اقتراض الشركات.. وهل يكفي رفع الفائدة؟",
-     "views": 40
-    },
-    {
-     "embeddable": true,
-     "id": "eVXaggYTKYM",
-     "published": "2026-12-09T17:00:18+00:00",
-     "title": "هل ستصمد استقلالية الفدرالي الأميركي أمام ضغوط ترامب؟",
-     "views": 14
-    },
-    {
-     "embeddable": true,
-     "id": "ITPIBnDKwqo",
-     "published": "2026-12-09T16:54:43+00:00",
-     "title": "الذكاء الاصطناعي.. هل يهدد الوظائف؟ أم يعيد تشكيلها؟",
-     "views": 21
-    },
-    {
-     "embeddable": true,
-     "id": "wgDhX6h_De0",
-     "published": "2026-12-09T16:45:20+00:00",
-     "title": "ماذا يعني قرار إعادة تنظيم موارد جهاز مستقبل مصر؟",
-     "views": 25
-    },
-    {
-     "embeddable": true,
-     "id": "Z-f4JfSRwiw",
-     "published": "2026-12-09T16:40:37+00:00",
-     "title": "لماذا تراجعت مؤشرات الأسهم الأميركية قبيل قرار الفدرالي؟",
-     "views": 22
+     "views": 57
     }
    ],
    "host": null,
@@ -1470,59 +1470,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "CzeFtuVKke8",
+     "published": "2026-12-09T18:45:21+00:00",
+     "title": "Journalist Dr. Osama El-Saeed: President El-Sisi's Statement on the Unemployment Rate Decline Ref...",
+     "views": 18
+    },
+    {
+     "embeddable": true,
+     "id": "tCN_OaGoTQ0",
+     "published": "2026-12-09T18:44:30+00:00",
+     "title": "لقاء خاص مع الكاتب الصحفي أكرم القصاص",
+     "views": 14
+    },
+    {
+     "embeddable": true,
+     "id": "pmtvkudREGA",
+     "published": "2026-12-09T18:44:24+00:00",
+     "title": "Akram El-Qassas: President Sisi focuses on sectors and issues that have been overlooked by all of...",
+     "views": 13
+    },
+    {
+     "embeddable": true,
+     "id": "fFEFI7ia26g",
+     "published": "2026-12-09T18:43:30+00:00",
+     "title": "تغطية خاصة| متابعة أهم الأحداث والأخبار مع أحمد عبد الصمد",
+     "views": 8
+    },
+    {
+     "embeddable": true,
      "id": "dYDE6NFCYfU",
      "published": "2026-12-09T18:36:45+00:00",
-     "title": "وزير النقل يشهد توقيع عقد الترخيص بالانتفاع قطعة أرض بمساحة نحو 200 ألف متر مربع بميناء جرجوب البحري",
-     "views": 6
+     "title": "Minister of Transport witnesses the signing of a land use agreement for approximately 200,000 squ...",
+     "views": 52
     },
     {
      "embeddable": true,
      "id": "1w0pRBV2t0w",
      "published": "2026-12-09T18:36:03+00:00",
-     "title": "محافظ البحيرة تقرر تعطيل الدراسة غدا الخميس بسبب موجة الطقس السيئ حرصا على سلامة الطلاب",
-     "views": 2
+     "title": "Beheira Governor Suspends Classes Tomorrow, Thursday, Due to Severe Weather to Ensure Student Safety",
+     "views": 12
     },
     {
      "embeddable": true,
      "id": "wfsTjRkvdmo",
      "published": "2026-12-09T18:35:42+00:00",
-     "title": "محافظ الإسكندرية يعلن تعطيل الدراسة غدا الخميس بجميع المدارس بسبب سوء الأحوال الجوية",
-     "views": 11
+     "title": "Alexandria Governor Announces School Closures Tomorrow, Thursday, Due to Bad Weather",
+     "views": 37
     },
     {
      "embeddable": true,
      "id": "KtVZOVC5yxk",
      "published": "2026-12-09T18:35:02+00:00",
-     "title": "متحدث مجلس الوزراء: الحكومة تلقت مقترحات وتوصيات مهمة عبر موقع \"منتدى مصر 2026\"",
-     "views": 4
-    },
-    {
-     "embeddable": true,
-     "id": "h9G8jACe1Ko",
-     "published": "2026-12-09T18:34:32+00:00",
-     "title": "برعاية فخامة الرئيس السيسي.. النسخة الـ 11 من سباق زايد الخيري تنطلق 18 ديسمبر بمدينة الشيخ زايد",
-     "views": 4
-    },
-    {
-     "embeddable": true,
-     "id": "Z_VpsoaZbzM",
-     "published": "2026-12-09T18:33:42+00:00",
-     "title": "الهلال الأحمر المصري يقدم الدعم لمصابي حادث سقوط ميكروباص في مياه الكوبري الأزرق بكفر الشيخ",
-     "views": 2
-    },
-    {
-     "embeddable": true,
-     "id": "yQR6IeM_PZU",
-     "published": "2026-12-09T18:33:16+00:00",
-     "title": "المتحدث العسكري: الفريق أحمد خليفة يلتقي رئيس أركان قوات الدفاع الشعبي التنزانية",
-     "views": 3
-    },
-    {
-     "embeddable": true,
-     "id": "TpRtADfZK5w",
-     "published": "2026-12-09T18:31:28+00:00",
-     "title": "كاتب صحفي يبرز دلالات اهتمام فخامة الرئيس السيسي بتخصص الأطراف الصناعية والأجهزة التعويضية",
-     "views": 3
+     "title": "Cabinet Spokesperson: The government has received important proposals and recommendations via the...",
+     "views": 14
     }
    ],
    "host": null,
@@ -1855,59 +1855,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "5OrBv1pgNQE",
-     "published": "2026-12-09T18:39:26+00:00",
-     "title": "د/ هشام إبراهيم: هناك إنخفاض كبير في معدل البطالة ولكن الفترة القادمة ستكون أكثر صعوبة",
+     "id": "Gn-EvHn0XG8",
+     "published": "2026-12-09T19:31:09+00:00",
+     "title": "4 شارع شريف - شريف مدكور | الأربعاء 9 ديسمبر 2026 - الحلقة الكاملة",
      "views": 0
     },
     {
      "embeddable": true,
-     "id": "wRXfjJ_tfnM",
-     "published": "2026-12-09T18:32:14+00:00",
-     "title": "فخامة الرئيس السيسي: معدل البطالة انخفض إلى نحو 5.7% مقارنة بحوالي 13% خلال سنوات سابقة",
-     "views": 6
+     "id": "ejvJgb75jJs",
+     "published": "2026-12-09T19:26:44+00:00",
+     "title": "الحياة اليوم | محمد مصطفى شردي | الأربعاء 9 ديسمبر 2026 | الحلقة الكاملة",
+     "views": 0
     },
     {
      "embeddable": true,
-     "id": "0msJ-wxY__g",
-     "published": "2026-12-09T18:32:03+00:00",
-     "title": "الحياة اليوم - فخامة الرئيس السيسي يؤكد استيعاب سوق العمل لما يقرب من مليون شخص جديد سنويا",
-     "views": 11
+     "id": "WrbXpdG9FaI",
+     "published": "2026-12-09T19:07:48+00:00",
+     "title": "الحياة اليوم - وزير الصحة يكرم طبيبا أنقذ حياة مسن بعد توقف مفاجئ لعضلة القلب بالإسكندرية",
+     "views": 20
     },
     {
      "embeddable": true,
-     "id": "_y9TO3sfwh4",
-     "published": "2026-12-09T18:26:44+00:00",
-     "title": "الحياة اليوم - جزء من تصريحات فخامة الرئيس السيسي في الأكاديمية العسكرية المصرية",
-     "views": 63
+     "id": "aELJy7xAWj8",
+     "published": "2026-12-09T19:05:16+00:00",
+     "title": "الحياة اليوم - أسرة الكينج محمد منير تطمئن جمهوره وتشكر الرئيس السيسي على اهتمامه",
+     "views": 23
     },
     {
      "embeddable": true,
-     "id": "fOViIkM5tn8",
-     "published": "2026-12-09T18:25:50+00:00",
-     "title": "فخامة الرئيس السيسي يشهد اختبارات كشف الهيئة للمتقدمين للالتحاق ببرنامج الأطراف الصناعية",
-     "views": 48
+     "id": "qY-K_Uatx24",
+     "published": "2026-12-09T19:00:17+00:00",
+     "title": "لما الندم يوصلك لأصعب قرار.. نهاية مأساوية غير متوقعة - وتقابل حبيبي",
+     "views": 160
     },
     {
      "embeddable": true,
-     "id": "mmGo-3H7Ek4",
-     "published": "2026-12-09T18:00:26+00:00",
-     "title": "اكتشف مؤامرتها القذرة ضد أمه ورفع عليها السلاح - وتقابل حبيب",
-     "views": 570
+     "id": "hS2ec1E6QDo",
+     "published": "2026-12-09T18:54:04+00:00",
+     "title": "الحياة اليوم - مصر تدين بأشد العبارات الهجمات التي تستهدف المملكة العربية السعودية",
+     "views": 24
     },
     {
      "embeddable": true,
-     "id": "7DFv5G6Wb5Q",
-     "published": "2026-12-09T14:19:10+00:00",
-     "title": "الدنيا بخير | مع لمياء فهمي | 9 ديسمبر 2026 - الحلقة الكاملة",
-     "views": 1434
+     "id": "iDdl2lBWr0U",
+     "published": "2026-12-09T18:51:47+00:00",
+     "title": "فخامة الرئيس السيسي: عدد السيارات في مصر يتجاوز 12 مليون سيارة بما في ذلك 1.5 مليون شاحنة نقل",
+     "views": 33
     },
     {
      "embeddable": true,
-     "id": "dJFZDZ8Rk2w",
-     "published": "2026-12-09T14:14:19+00:00",
-     "title": "الدنيا بخير - الشيخ د/ أحمد عصام وإجابة مفصلة عن الفرق بين اليقين والإيمان بالله عز وجل 👌😍",
-     "views": 313
+     "id": "5OrBv1pgNQE",
+     "published": "2026-12-09T18:39:26+00:00",
+     "title": "د/ هشام إبراهيم: هناك إنخفاض كبير في معدل البطالة ولكن الفترة القادمة ستكون أكثر صعوبة",
+     "views": 17
     }
    ],
    "host": null,
@@ -2015,57 +2015,57 @@
      "embeddable": true,
      "id": "gowfIvqkMq4",
      "published": "2026-12-09T18:35:36+00:00",
-     "title": "سركيس أبو زيد - المحلل السياسى - بيروت",
-     "views": 2
+     "title": "Sarkis Abou Zeid: Hezbollah's movements spark fears of sectarian reactions and the country slidin...",
+     "views": 15
     },
     {
      "embeddable": true,
      "id": "xeUStOdOtTg",
      "published": "2026-12-09T18:33:03+00:00",
-     "title": "عون يحمل حزب الله مسئولية تهديد السلم الأهلى بعد قطع مناصريه طرقا فى بيروت",
-     "views": 2
+     "title": "Aoun holds Hezbollah responsible for threatening civil peace after supporters block roads in Beirut",
+     "views": 4
     },
     {
      "embeddable": true,
      "id": "8-5T-Lu1HWE",
      "published": "2026-12-09T18:22:48+00:00",
-     "title": "أحمد خليفة : خفض البطالة وزيادة الأيدى العاملة يرتبط ببناء منظومة مؤسسية متكاملة للأطراف الصناعية",
-     "views": 4
+     "title": "Ahmed Khalifa: Reducing Unemployment and Increasing the Workforce Is Linked to Building an Integr...",
+     "views": 5
     },
     {
      "embeddable": true,
      "id": "J3fmw12EWkQ",
      "published": "2026-12-09T18:03:22+00:00",
-     "title": "هواتف أندرويد \"قنبلة موقوتة\".. اختراق مئات الآلاف من الأجهزة قبل البيع | تكنونايل",
-     "views": 3
+     "title": "Android phones are a \"ticking time bomb\"... Hundreds of thousands of devices hacked before sale |...",
+     "views": 7
     },
     {
      "embeddable": true,
      "id": "INw4H3KseOs",
      "published": "2026-12-09T17:56:59+00:00",
      "title": "هشام الناطور: بعض الهواتف الذكية الجديدة تحتوى على برامج تجسس مثبتة قبل الشراء",
-     "views": 3
+     "views": 12
     },
     {
      "embeddable": true,
      "id": "odU0iMyP-ks",
      "published": "2026-12-09T17:50:42+00:00",
-     "title": "الرئيس السيسى يؤكد تراجع معدل البطالة من 13 % إلى 5.7 % ومواصلة جهود الدولة لخلق فرص عمل جديدة",
+     "title": "President Sisi confirms unemployment rate has dropped from 13% to 5.7% and emphasizes continued s...",
      "views": 3
     },
     {
      "embeddable": true,
      "id": "poUOVtYVgM0",
      "published": "2026-12-09T17:41:24+00:00",
-     "title": "د. مروة صلاح: الموظف الرقمى يؤدى مهام محددة بالمطارات ويعمل 14 موظفًا رقميًا بشكل تكاملى",
-     "views": 2
+     "title": "Dr. Marwa Salah: Digital employees perform specific tasks at airports, with 14 digital employees ...",
+     "views": 4
     },
     {
      "embeddable": true,
      "id": "K-keesDq0UA",
      "published": "2026-12-09T17:39:18+00:00",
-     "title": "الرئيس السيسى يؤكد على أهمية التوسع فى تطبيق نظم المحاكاة بالقطاع الصحى",
-     "views": 3
+     "title": "President Sisi Emphasizes the Importance of Expanding Simulation Systems in the Healthcare Sector",
+     "views": 4
     }
    ],
    "host": null,
