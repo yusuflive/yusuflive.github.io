@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-11T07:12:32Z",
+ "generatedAt": "2026-12-11T08:23:44Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1932,59 +1932,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "5s6aoWZY7QY",
+     "published": "2026-12-11T08:10:04+00:00",
+     "title": "115 عامًا على ميلاد نجيب محفوظ.. أديب صنع من الحارة المصرية تاريخًا على شاشة السينما | صباح جديد",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "xKpDCBdfsa4",
+     "published": "2026-12-11T08:08:01+00:00",
+     "title": "تراجع إنجليزي وتقدم إسباني.. موازين المنافسة تتغير في دوري أبطال أوروبا | صباح جديد",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "HlVywzJO7lM",
+     "published": "2026-12-11T07:21:41+00:00",
+     "title": "9 AM News Brief from Al-Qahera News",
+     "views": 17
+    },
+    {
+     "embeddable": true,
+     "id": "Ee5rbinZsPo",
+     "published": "2026-12-11T07:19:39+00:00",
+     "title": "Tooth pain is not fleeting: Health causes that require early diagnosis and treatment beyond paink...",
+     "views": 11
+    },
+    {
+     "embeddable": true,
+     "id": "und1SDkM3BI",
+     "published": "2026-12-11T07:18:46+00:00",
+     "title": "واتساب يعزز حماية المستخدمين بأدوات جديدة لمواجهة رسائل الاحتيال والقرصنة الإلكترونية ا | صباح جديد",
+     "views": 10
+    },
+    {
+     "embeddable": true,
+     "id": "8kHnI59CC84",
+     "published": "2026-12-11T07:17:19+00:00",
+     "title": "Iraq Tightens Restrictions on \"GTA6\" and Imposes Fines for its Sale | New Morning",
+     "views": 5
+    },
+    {
+     "embeddable": true,
+     "id": "M-utEfc_gMY",
+     "published": "2026-12-11T07:16:00+00:00",
+     "title": "Denmark opens its first resident embassy in Tunisia in the presence of King Frederik X | New Morning",
+     "views": 24
+    },
+    {
+     "embeddable": true,
      "id": "fA6_LrlSmUs",
      "published": "2026-12-11T06:22:51+00:00",
      "title": "نشرة أخبار السابعة صباحا من القاهرة الإخبارية",
-     "views": 36
-    },
-    {
-     "embeddable": true,
-     "id": "oU7RAmWgjUw",
-     "published": "2026-12-11T06:13:16+00:00",
-     "title": "باحث سياسي: قرار مجلس النواب الأمريكي يزيد الضغوط على ترامب بشأن تمويل الحرب مع إيران",
-     "views": 21
-    },
-    {
-     "embeddable": true,
-     "id": "BhLgF5jd_jA",
-     "published": "2026-12-11T05:48:47+00:00",
-     "title": "تحالف برلماني عالمي لتحويل التضامن مع القضية الفلسطينية إلى تحرك مؤسسي مشترك",
-     "views": 7
-    },
-    {
-     "embeddable": true,
-     "id": "rwTv0Z4TDSg",
-     "published": "2026-12-11T05:27:09+00:00",
-     "title": "مصادر طبية فلسطينية: استشهاد شخصين في غارة للاحتلال على حي الزيتون شمال قطاع غزة",
-     "views": 32
-    },
-    {
-     "embeddable": true,
-     "id": "FpclLlxBIFk",
-     "published": "2026-12-11T05:22:03+00:00",
-     "title": "مجلس السلام في غزة: نتطلع إلى العمل مع آيزنكوت على تنفيذ خطة ترامب للسلام الشامل",
-     "views": 144
-    },
-    {
-     "embeddable": true,
-     "id": "RczPPBxWpsc",
-     "published": "2026-12-11T05:17:36+00:00",
-     "title": "باحث سياسي: حكومة آيزنكوت ستحظى بدعم كامل من الإدارة الأمريكية",
-     "views": 167
-    },
-    {
-     "embeddable": true,
-     "id": "lG1n5nwT0xo",
-     "published": "2026-12-11T05:09:05+00:00",
-     "title": "حكومة آيزنكوت.. ائتلاف هش وملفات ثقيلة تزيد حجم التحديات",
-     "views": 132
-    },
-    {
-     "embeddable": true,
-     "id": "k3zgoGC1SQg",
-     "published": "2026-12-11T04:54:35+00:00",
-     "title": "الاحتلال ينسف مباني شرقي مدينة غزة ويلقي متفجرات على جباليا خلال ساعات الليل",
-     "views": 385
+     "views": 80
     }
    ],
    "host": null,
