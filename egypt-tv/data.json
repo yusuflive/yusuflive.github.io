@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-13T18:37:23Z",
+ "generatedAt": "2026-12-13T19:43:41Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1463,59 +1463,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "J_p3oijms6k",
+     "published": "2026-12-13T18:51:28+00:00",
+     "title": "لقاء خاص مع جمال الكشكي رئيس تحرير “الأهرام العربي”",
+     "views": 16
+    },
+    {
+     "embeddable": true,
+     "id": "l-5R85OpsSA",
+     "published": "2026-12-13T18:49:15+00:00",
+     "title": "Dr. Mohamed El-Tamawy, International Relations Researcher: We may see military escalation in the ...",
+     "views": 18
+    },
+    {
+     "embeddable": true,
+     "id": "W4gDzh6mmoE",
+     "published": "2026-12-13T18:47:53+00:00",
+     "title": "د. حامد فارس أستاذ العلاقات الدولية: إيران لن ترضخ للضغوط الأمريكية ومستمرة في تحقيق أهدافها",
+     "views": 13
+    },
+    {
+     "embeddable": true,
+     "id": "Tv1XVbswfgU",
+     "published": "2026-12-13T18:47:30+00:00",
+     "title": "المفاوضات مغلقة..د. سعيد الزغبي أستاذ العلوم السياسية: جمود في الحركة الدبلوماسية بين إيران وأمريكا",
+     "views": 18
+    },
+    {
+     "embeddable": true,
+     "id": "SmJ5N41jxUA",
+     "published": "2026-12-13T18:38:38+00:00",
+     "title": "تغطية خاصة| متابعة أهم الأحداث والأخبار مع ناردين حبيب",
+     "views": 15
+    },
+    {
+     "embeddable": true,
      "id": "WradVQ-4hsY",
      "published": "2026-12-13T18:21:32+00:00",
-     "title": "وسط حضور دولي فاعل.. مصر تشارك في فعاليات قمم مجموعة العشرين",
-     "views": 17
+     "title": "With an Active International Presence: Egypt Participates in G20 Summit Activities",
+     "views": 119
     },
     {
      "embeddable": true,
      "id": "eUttg70D1ew",
      "published": "2026-12-13T18:20:46+00:00",
-     "title": "\"إير كايرو\" تنقل الرحلات المتأثرة من إغلاق مطار مرسى علم إلى الفردقة لضمان استمرار حركة السفر",
-     "views": 20
+     "title": "Air Cairo Reroutes Flights Affected by Marsa Alam Airport Closure to Hurghada to Ensure Continued...",
+     "views": 77
     },
     {
      "embeddable": true,
      "id": "5abscaEe5Gs",
      "published": "2026-12-13T18:20:23+00:00",
-     "title": "وزيرا العدل والتخطيط والتنمية الاقتصادية يشاركان في افتتاح منتدى \"المرأة في القضاء\" بالعاصمة الجديدة",
-     "views": 5
-    },
-    {
-     "embeddable": true,
-     "id": "LFY5Cg4aknw",
-     "published": "2026-12-13T18:20:02+00:00",
-     "title": "وزير العمل يجري زيارة مفاجئة لمديرية عمل الإسماعيلية لمراجعة مستوى الخدمات المقدمة للمواطنين",
-     "views": 6
-    },
-    {
-     "embeddable": true,
-     "id": "NMN3o5ogidg",
-     "published": "2026-12-13T18:19:28+00:00",
-     "title": "وزير التربية والتعليم يؤكد اعتزاز مصر بعلاقات التعاون والشراكة الاستراتيجية مع اليابان",
-     "views": 2
-    },
-    {
-     "embeddable": true,
-     "id": "cnBOFpI_iXU",
-     "published": "2026-12-13T18:19:03+00:00",
-     "title": "وزير الاستثمار: القطاع الخاص في مصر وموزمبيق يسعيان لزيادة معدلات التعاون والاستثمار المشترك",
-     "views": 4
-    },
-    {
-     "embeddable": true,
-     "id": "Ikvd1LqaLW8",
-     "published": "2026-12-13T18:18:29+00:00",
-     "title": "مهرجان النباتات الطبية والعطرية 2026 يختتم فعاليات في محافظة بني سويف",
-     "views": 3
-    },
-    {
-     "embeddable": true,
-     "id": "hu_58PPrjTM",
-     "published": "2026-12-13T18:18:04+00:00",
-     "title": "مصر ومجموعة العشرين",
-     "views": 30
+     "title": "Ministers of Justice and Planning and Economic Development Participate in the Opening of the \"Wom...",
+     "views": 11
     }
    ],
    "host": null,
