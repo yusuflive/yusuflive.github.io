@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-15T18:31:58Z",
+ "generatedAt": "2026-12-15T19:54:36Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1463,59 +1463,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "LOEt09FCO5s",
+     "published": "2026-12-15T19:48:52+00:00",
+     "title": "ماذا لو استمر الصراع الأمريكي الصيني؟.. د. بلال شعيب يبرز القطاعات الأكثر ضررا في العالم",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "z7M4fawvwYk",
+     "published": "2026-12-15T19:42:21+00:00",
+     "title": "طارق البرديسي خبير العلاقات الدولية: الخلاف الصيني الحالي ليس على اقتصاد فقط ولكن على قيادة العالم",
+     "views": 4
+    },
+    {
+     "embeddable": true,
+     "id": "N88Ugf_xUMo",
+     "published": "2026-12-15T19:40:19+00:00",
+     "title": "د. بلال شعيب: أزمة طاقة تضرب العالم وتواجد مصر في قمة مجموعة العشرين تدل على مركزها اللوجيستي الهام",
+     "views": 5
+    },
+    {
+     "embeddable": true,
+     "id": "pQQarV37KPk",
+     "published": "2026-12-15T19:25:51+00:00",
+     "title": "خبير العلاقات الدولية: مصر لا تتحدث عن نفسها فقط ولكن تحاول تخفيف الأعباء على القارة كاملة",
+     "views": 8
+    },
+    {
+     "embeddable": true,
+     "id": "WdnN63hy-dg",
+     "published": "2026-12-15T19:25:38+00:00",
+     "title": "كل الأبعاد| متابعة أهم الأحداث والأخبار مع هدير أبو زيد",
+     "views": 12
+    },
+    {
+     "embeddable": true,
      "id": "ZCxMxldYaX8",
      "published": "2026-12-15T18:11:11+00:00",
      "title": "لقاء خاص مع أحمد ناجي قمحة رئيس تحرير مجلة السياسة الدولية",
-     "views": 14
+     "views": 32
     },
     {
      "embeddable": true,
      "id": "lgTY4yN5YeU",
      "published": "2026-12-15T18:08:47+00:00",
-     "title": "أحمد ناجي قمحة: ربط القضايا المصرية بالإقليمية والعالمية تمكن اقتصادي كبير من الرئيس السيسي",
-     "views": 7
+     "title": "Ahmed Naji Qamha: Linking Egyptian issues to regional and global affairs is a major economic achi...",
+     "views": 33
     },
     {
      "embeddable": true,
      "id": "QNlTClJGs6U",
      "published": "2026-12-15T18:03:09+00:00",
-     "title": "فخامة الرئيس السيسي يشيد بموقف كندا الداعم لحل الدولتين واعترافها بالدولة الفلسطينية",
-     "views": 249
-    },
-    {
-     "embeddable": true,
-     "id": "-xcITdDhU1A",
-     "published": "2026-12-15T18:01:03+00:00",
-     "title": "فخامة الرئيس السيسي: مصر تحرص على بذل الجهود الدبلوماسية لاحتواء التوترات الإقليمية",
-     "views": 41
-    },
-    {
-     "embeddable": true,
-     "id": "krZjW3qLkfY",
-     "published": "2026-12-15T17:59:05+00:00",
-     "title": "فخامة الرئيس السيسي: تسعى مصر لتعزيز الربط الكهرباء مع دول المنطقة",
-     "views": 59
-    },
-    {
-     "embeddable": true,
-     "id": "zHIIKeyJXeA",
-     "published": "2026-12-15T17:21:55+00:00",
-     "title": "فخامة الرئيس السيسي يشارك في الجلسة الثانية لفعاليات قمة مجموعة العشرين حول \"وفرة الطاقة\"",
-     "views": 336
-    },
-    {
-     "embeddable": true,
-     "id": "WEcUmSf8jtM",
-     "published": "2026-12-15T16:46:16+00:00",
-     "title": "د. وليد جاب الله: مصر تسير في مجال الإصلاح المالي والنقدي وقطعت فيه شوطا كبير",
-     "views": 200
-    },
-    {
-     "embeddable": true,
-     "id": "vdQes2HMayU",
-     "published": "2026-12-15T16:45:32+00:00",
-     "title": "د. أشرف سنجر خبير السياسات الدولية يبرز دلالات دعوة الرئيس السيسي لقمة مجموعة العشرين",
-     "views": 201
+     "title": "President El-Sisi commends Canada's support for the two-state solution and its recognition of the...",
+     "views": 753
     }
    ],
    "host": null,
