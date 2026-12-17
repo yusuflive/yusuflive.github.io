@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-17T18:38:26Z",
+ "generatedAt": "2026-12-17T19:13:50Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1463,45 +1463,52 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "1MwBi4f5ygE",
+     "published": "2026-12-17T19:01:39+00:00",
+     "title": "القاهرة تشهد توقيع اتفاق لتدريب عناصر شرطة جديدة في غزة بالتعاون مع اللجنة الوطنية لإدارة القطاع",
+     "views": 24
+    },
+    {
+     "embeddable": true,
      "id": "ugFaEjF6ys0",
      "published": "2026-12-17T18:18:15+00:00",
      "title": "البعد الرابع| المؤتمر الاقتصادي.. ودوره في صياغة رؤية اقتصادية وطنية مستدامة",
-     "views": 6
+     "views": 20
     },
     {
      "embeddable": true,
      "id": "PagckMrEXuk",
      "published": "2026-12-17T18:16:15+00:00",
-     "title": "د. أحمد سعيد: الاقتصاد المصري مرتبط بالاقتصاد العالمي ويتأثر بالتضخم والحروب العالمية",
-     "views": 4
+     "title": "Dr. Ahmed Saeed: The Egyptian Economy is Linked to the Global Economy and Impacted by Inflation a...",
+     "views": 10
     },
     {
      "embeddable": true,
      "id": "L4omFAaxRGU",
      "published": "2026-12-17T18:15:02+00:00",
      "title": "ملامح البرنامج الوطني للإصلاح الاقتصادي.. نقاش مع د. أحمد سعيد أستاذ القانون التجاري الدولي",
-     "views": 3
+     "views": 8
     },
     {
      "embeddable": true,
      "id": "f8hkOG8G-jk",
      "published": "2026-12-17T18:12:40+00:00",
      "title": "د. مصطفى بدرة: الأسواق العربية تمثل أسواقا كبيرة للصادرات المصرية ومصدرا لجذب الاستثمارات",
-     "views": 15
+     "views": 31
     },
     {
      "embeddable": true,
      "id": "-Yxxo22TNsM",
      "published": "2026-12-17T18:11:02+00:00",
      "title": "د. مصطفى بدرة: البرنامج الوطني للتحول الاقتصادي سيبني على ما تحقق خلال السنوات الماضية",
-     "views": 9
+     "views": 19
     },
     {
      "embeddable": true,
      "id": "2my7Ocow-Ak",
      "published": "2026-12-17T18:03:36+00:00",
      "title": "د. مصطفى بدرة: دعم المشروعات وإنشاء مناطق استثمارية ولوجستية جديدة يمنح المستثمرين الطمأنينة",
-     "views": 13
+     "views": 17
     },
     {
      "embeddable": true,
@@ -1509,13 +1516,6 @@
      "published": "2026-12-17T18:01:05+00:00",
      "title": "البعد الرابع| البرنامج الوطني للتحول الاقتصادي 2027 - 2030",
      "views": 6
-    },
-    {
-     "embeddable": true,
-     "id": "ko3EolBNv8Y",
-     "published": "2026-12-17T17:11:17+00:00",
-     "title": "بين الطب والأدب وعشق الآثار.. الروائي أسامة الشاذلي في حوار خاص مع \"العاشرة\" غدا",
-     "views": 16
     }
    ],
    "host": null,
