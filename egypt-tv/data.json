@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-18T18:34:51Z",
+ "generatedAt": "2026-12-18T19:16:13Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1463,59 +1463,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "cRqsqkoQiQ0",
+     "published": "2026-12-18T18:51:38+00:00",
+     "title": "Political Islam Expert: The Muslim Brotherhood is currently at its weakest point amidst widesprea...",
+     "views": 13
+    },
+    {
+     "embeddable": true,
+     "id": "ZI0rDd0pd9A",
+     "published": "2026-12-18T18:48:45+00:00",
+     "title": "باحث في شؤون الجماعات المتطرفة: جماعة الإخوان لا تدعو إلى احترام التنظيم فقط وإنما تقديسه",
+     "views": 12
+    },
+    {
+     "embeddable": true,
+     "id": "KzGAoqIuK8E",
+     "published": "2026-12-18T18:47:08+00:00",
+     "title": "Dr. Amr Farouk: The Muslim Brotherhood is not undergoing political or intellectual revisions.. an...",
+     "views": 6
+    },
+    {
+     "embeddable": true,
+     "id": "kXvqlLaGUsw",
+     "published": "2026-12-18T18:32:21+00:00",
+     "title": "د. إسماعيل تركي: مصر الدولة الأكثر ارتباطًا بالقضية الفلسطينية وأمن غزة يؤثر مباشرة على أمنها القومي",
+     "views": 39
+    },
+    {
+     "embeddable": true,
+     "id": "En8R1xYzsyo",
+     "published": "2026-12-18T18:31:30+00:00",
+     "title": "Dr. Ahmed El-Shahat: Egypt is committed to organizing the situation in the Gaza Strip in coordina...",
+     "views": 30
+    },
+    {
+     "embeddable": true,
+     "id": "9tuSA_iLQtw",
+     "published": "2026-12-18T18:30:24+00:00",
+     "title": "أستاذ علوم سياسية: مصر تعمل على بناء مؤسسة أمنية فلسطينية مدنية يشهد عليها المجتمع الدولي",
+     "views": 24
+    },
+    {
+     "embeddable": true,
      "id": "w_R4Z1phuYM",
      "published": "2026-12-18T18:21:30+00:00",
      "title": "خبير عسكري: اتفاق تدريب الشرطة الفلسطينية يمثل تطبيقًا عمليًا للجهود السياسية والدبلوماسية المصرية",
-     "views": 8
+     "views": 12
     },
     {
      "embeddable": true,
      "id": "ytqgP_v9mrc",
      "published": "2026-12-18T18:08:23+00:00",
      "title": "المنتدى البرلماني لحزب مستقبل وطن \"النسخة الثالثة\"",
-     "views": 118
-    },
-    {
-     "embeddable": true,
-     "id": "7eGIheVD0cw",
-     "published": "2026-12-18T18:03:39+00:00",
-     "title": "غدا.. م. أماني النجار رئيسة جمعية مهندسي الطائرات المصرية في لقاء خاص مع \"نون القمة\"",
-     "views": 29
-    },
-    {
-     "embeddable": true,
-     "id": "PbYaywsWcL8",
-     "published": "2026-12-18T17:59:56+00:00",
-     "title": "تغطية خاصة| متابعة أهم الأحداث والأخبار مع يوستينا يوسف",
-     "views": 28
-    },
-    {
-     "embeddable": true,
-     "id": "BNo4o5vpnTc",
-     "published": "2026-12-18T16:56:46+00:00",
-     "title": "جولة الـ 6 مساء الإخبارية مع ناردين حبيب ويوستينا يوسف",
-     "views": 46
-    },
-    {
-     "embeddable": true,
-     "id": "foytjtuMsLQ",
-     "published": "2026-12-18T16:53:10+00:00",
-     "title": "طواقم اللجنة المصرية تواصل إزالة إحدى العمارات بمدينة غزة حماية للأرواح",
-     "views": 128
-    },
-    {
-     "embeddable": true,
-     "id": "rwYp9AtHPlY",
-     "published": "2026-12-18T16:52:44+00:00",
-     "title": "الإسكندرية تنفي صحة ما تم تداوله بشأن حدوث هبوط أرضي بنزلة كوبري بشاير الخير تجاه الطريق الدولي",
-     "views": 54
-    },
-    {
-     "embeddable": true,
-     "id": "PzdcglOZYnM",
-     "published": "2026-12-18T16:51:53+00:00",
-     "title": "مصر للطيران تعلن استئناف تشغيل رحلاتها الجوية من وإلى العاصمة السعودية الرياض اعتبارا من 21 ديسمبر",
-     "views": 50
+     "views": 351
     }
    ],
    "host": null,
