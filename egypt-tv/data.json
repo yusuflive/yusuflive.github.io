@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-20T18:53:19Z",
+ "generatedAt": "2026-12-20T19:11:53Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1456,59 +1456,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "1-cNBCNpruM",
+     "published": "2026-12-20T19:05:30+00:00",
+     "title": "أحداث الساعة| متابعة أهم الأحداث والأخبار مع خلود زهران",
+     "views": 1
+    },
+    {
+     "embeddable": true,
+     "id": "ywAb0s6V19Q",
+     "published": "2026-12-20T18:55:03+00:00",
+     "title": "كلمة لرئيس الوزراء اللبناني نواف سلام",
+     "views": 9
+    },
+    {
+     "embeddable": true,
      "id": "Tv1dUI5XpiE",
      "published": "2026-12-20T18:02:18+00:00",
-     "title": "الحرب الأمريكية الإيرانية.. قراءة في تطورات الصراع بين واشنطن وطهران",
-     "views": 23
+     "title": "The U.S.-Iran War: An Analysis of the Escalating Conflict Between Washington and Tehran",
+     "views": 30
     },
     {
      "embeddable": true,
      "id": "knq-oYysSS4",
      "published": "2026-12-20T18:00:00+00:00",
-     "title": "سعيد الزغبي: المواجهة الأمريكية الإيرانية قد تستمر لما بعد منتصف 2027 في ظل تعثر المفاوضات",
-     "views": 43
+     "title": "Saeed Al-Zoghbi: US-Iran confrontation may continue beyond mid-2027 amid stalled negotiations",
+     "views": 52
     },
     {
      "embeddable": true,
      "id": "KDp9wby3MKY",
      "published": "2026-12-20T17:59:53+00:00",
-     "title": "واشنطن وطهران   إلى أين يتجه الصراع في ظل التصعيد والجمود السياسي؟ قراءة جمال الكشكي",
-     "views": 12
+     "title": "Washington and Tehran: Where Is the Conflict Heading Amidst Escalation and Political Stagnation? ...",
+     "views": 14
     },
     {
      "embeddable": true,
      "id": "azAznF0zsgQ",
      "published": "2026-12-20T17:55:43+00:00",
-     "title": "رامي عاشور: تصريحات روبيو تحمل إيران مسؤولية تعثر الاتفاق وتوفر مبررات لأي تصعيد محتمل",
-     "views": 21
+     "title": "Ramy Ashour: Rubio's statements hold Iran responsible for the stalled deal and provide justificat...",
+     "views": 29
     },
     {
      "embeddable": true,
      "id": "JS3fqc-wkdQ",
      "published": "2026-12-20T17:55:06+00:00",
-     "title": "حسن سلامة: انعدام الثقة بين واشنطن وطهران يعطل جهود الوساطة ويبقي الصراع في دائرة مفرغة",
+     "title": "Hassan Salama: Lack of trust between Washington and Tehran hinders mediation efforts and keeps th...",
      "views": 16
     },
     {
      "embeddable": true,
      "id": "DpNKc6JGeic",
      "published": "2026-12-20T17:51:16+00:00",
-     "title": "المجلس القومي للأشخاص ذوي الإعاقة يطلق رسميا أول استراتيجية وطنية لتمكين ذوي الإعاقة 2026 - 2030",
+     "title": "The National Council for Persons with Disabilities Officially Launches the First National Strateg...",
      "views": 8
-    },
-    {
-     "embeddable": true,
-     "id": "IXMVB2hCnvc",
-     "published": "2026-12-20T17:50:24+00:00",
-     "title": "بعد قليل.. مصر تطلق الاستراتيجية الوطنية الثانية لحقوق الإنسان",
-     "views": 30
-    },
-    {
-     "embeddable": true,
-     "id": "fziGBlDMqhk",
-     "published": "2026-12-20T17:50:08+00:00",
-     "title": "رئيس الوزراء يتفقد مشروع توسعات معهد الأورام بجامعة المنوفية بشبين الكوم",
-     "views": 12
     }
    ],
    "host": null,
