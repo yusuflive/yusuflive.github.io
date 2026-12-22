@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-22T01:35:19Z",
+ "generatedAt": "2026-12-22T02:00:32Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -234,12 +234,12 @@
    "video": "MgTO2zDgppk"
   },
   {
-   "show": "ma3kom",
-   "video": "ay7G0gwV_B0"
-  },
-  {
    "show": "elhekaya",
    "video": "44rMTvMwCm8"
+  },
+  {
+   "show": "ma3kom",
+   "video": "ay7G0gwV_B0"
   },
   {
    "show": "ala-mas2ulity",
@@ -251,7 +251,7 @@
   },
   {
    "show": "elhekaya",
-   "video": "hOHfdnWhCqI"
+   "video": "RBdG3a0nTZo"
   }
  ],
  "shows": [
@@ -263,28 +263,28 @@
      "id": "rfadg3duHYY",
      "published": "2026-12-22T00:01:06+00:00",
      "title": "الفنان أمير عيد ينعي الكينج محمد منير: مفيش حد شبهه.. مُجدد و متمرد على السائد واتكلم عن كل حاجة",
-     "views": 1134
+     "views": 2136
     },
     {
      "embeddable": true,
      "id": "RBdG3a0nTZo",
      "published": "2026-12-21T23:03:19+00:00",
      "title": "تعليق تامر حسني عن مواقف الكينج وطارق الشناوي يحسم جدل تكريم الفنان الراحل",
-     "views": 4469
+     "views": 9165
     },
     {
      "embeddable": true,
      "id": "44rMTvMwCm8",
      "published": "2026-12-21T22:28:28+00:00",
      "title": "تامر حسني: محمد منير وقف جنبي وانا صغير  ووقف جنبي في حفلة وجبر بخاطري وانا ماحدش يعرفني",
-     "views": 11288
+     "views": 17709
     },
     {
      "embeddable": true,
      "id": "cvg0YQgQWFw",
      "published": "2026-12-21T21:15:42+00:00",
      "title": "عمرو دياب ينعي صديقه الكينج منير: كان مثلي الأعلى من وأنا في بورسعيد.حزين جدا لوفاته لكن هيفضل معانا",
-     "views": 73035
+     "views": 102660
     },
     {
      "embeddable": true,
@@ -298,21 +298,21 @@
      "id": "UZhQJn1DwP4",
      "published": "2026-12-20T23:02:08+00:00",
      "title": "الحكاية | شات جي بي تي وطاعون القطط وشاب يتسلق الهرم.. أشهر الترندات مع لما جبريل",
-     "views": 9574
+     "views": 9676
     },
     {
      "embeddable": true,
      "id": "k21rVILueMU",
      "published": "2026-12-20T22:43:13+00:00",
      "title": "ازاي الناس بتتعدي من بعض في البرد والإنفلونزا؟ .. اعرف رد د. حسام حسني و د. حسام عبدالغفار",
-     "views": 22481
+     "views": 22700
     },
     {
      "embeddable": true,
      "id": "MgTO2zDgppk",
      "published": "2026-12-20T21:33:00+00:00",
      "title": "عقوبات رادعة لمنح لائتمان العشوائي .. النائبة إيمان خضر تكشف تفاصيل هامة في مشروع القانون الجديد",
-     "views": 18247
+     "views": 18356
     }
    ],
    "host": "عمرو أديب",
@@ -342,14 +342,14 @@
      "id": "6MwJEWEmT6U",
      "published": "2026-12-16T21:07:11+00:00",
      "title": "يحدث في مصر| ترسيبات الوديان وصلت لعمق 15 متر ولكن بطمن الناس إن دي ظاهرة طبيعية عادية",
-     "views": 20870
+     "views": 20876
     },
     {
      "embeddable": true,
      "id": "hyUbRL8PYbg",
      "published": "2026-12-16T20:56:53+00:00",
      "title": "يحدث في مصر|  فيه قرار جديد لوزير النقل يخص الشاحنات زائدة الحمولة أكثر من 25% من استخدام الكباري",
-     "views": 2166
+     "views": 2171
     },
     {
      "embeddable": true,
@@ -363,7 +363,7 @@
      "id": "_jExvA6u-V4",
      "published": "2026-12-09T20:27:24+00:00",
      "title": "يحدث في مصر| البرنامج هيشمل 4 محاور رئيسية أهمها الإصلاحات الإقتصادية وتحسين جودة حياة المواطن",
-     "views": 2707
+     "views": 2709
     },
     {
      "embeddable": true,
@@ -446,14 +446,14 @@
      "id": "qy3feIPY3Gs",
      "published": "2026-12-15T03:42:14+00:00",
      "title": "على مسئوليتي - أحمد موسى: لابد من شرح خارطة طريق لموقف اللاجئين في مصر#Shorts",
-     "views": 3723
+     "views": 3766
     },
     {
      "embeddable": true,
      "id": "m8dkdX_40qU",
      "published": "2026-12-15T03:42:00+00:00",
      "title": "أحمد موسى: الناس زعلانة من موضوع اللاجئين والمواطن المصري يقول أنا أولى#Shorts",
-     "views": 2126
+     "views": 2130
     },
     {
      "embeddable": true,
@@ -590,7 +590,7 @@
      "id": "X-d2s-pyieI",
      "published": "2026-12-16T22:00:36+00:00",
      "title": "مساء dmc - قمة العشرين في ميامي.. مكاسب المشاركة المصرية ونتائج اللقاءات مع قادة العالم",
-     "views": 1945
+     "views": 1958
     },
     {
      "embeddable": true,
@@ -666,28 +666,28 @@
      "id": "XNfQ5Qwgwus",
      "published": "2026-12-21T19:51:19+00:00",
      "title": "الحياة اليوم | لبنى عسل | الأثنين 21 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 276
+     "views": 294
     },
     {
      "embeddable": true,
      "id": "0iWK4ix4xE0",
      "published": "2026-12-20T20:00:05+00:00",
      "title": "تغطية خاصة | لبنى عسل | الأحد 20 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 358
+     "views": 364
     },
     {
      "embeddable": true,
      "id": "rhx6dSeHoZM",
      "published": "2026-12-20T19:21:48+00:00",
      "title": "الحياة اليوم | لبنى عسل | الأحد 20 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 579
+     "views": 593
     },
     {
      "embeddable": true,
      "id": "ijRrmFwVkQg",
      "published": "2026-12-19T20:14:40+00:00",
      "title": "الحياة اليوم | لبنى عسل | السبت 19 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 775
+     "views": 781
     },
     {
      "embeddable": true,
@@ -701,7 +701,7 @@
      "id": "kmWbhHXsPxw",
      "published": "2026-12-17T20:13:13+00:00",
      "title": "الحياة اليوم | محمد شردي | الخميس 17 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 2708
+     "views": 2716
     },
     {
      "embeddable": true,
@@ -763,14 +763,14 @@
      "id": "MMHpo3OkBmg",
      "published": "2026-11-28T23:43:20+00:00",
      "title": "حديث القاهرة| التفاصيل الكاملة لحادث حريق الوراق ـ هل ارتفعت أسعار الأرز؟",
-     "views": 2512
+     "views": 2513
     },
     {
      "embeddable": true,
      "id": "KXtuhzAt4Dc",
      "published": "2026-11-23T23:59:47+00:00",
      "title": "حديث القاهرة | العالم على حافة التصعيد.. حروب تهدد المنطقة ومستقبل أطفالنا مع الألعاب الإلكترونية",
-     "views": 2365
+     "views": 2366
     },
     {
      "embeddable": true,
@@ -832,14 +832,14 @@
      "id": "ay7G0gwV_B0",
      "published": "2026-12-18T21:45:09+00:00",
      "title": "أبطال مسرحية \"فين قلبي\" تلخص بإبداع حياة الفنان محمد فوزي مع منى الشاذلي | الحلقة الكاملة",
-     "views": 13680
+     "views": 13712
     },
     {
      "embeddable": true,
      "id": "fFOI1Y9sc_U",
      "published": "2026-12-18T21:40:29+00:00",
      "title": "فين قلبي من أبطال مسرحية فين قلبي ❤️",
-     "views": 4558
+     "views": 4572
     },
     {
      "embeddable": true,
@@ -881,7 +881,7 @@
      "id": "jsms85fUyiw",
      "published": "2026-12-18T21:10:07+00:00",
      "title": "دويتو هدى سلطان الكبيرة والصغيرة",
-     "views": 117052
+     "views": 117285
     }
    ],
    "host": "منى الشاذلي",
@@ -917,50 +917,50 @@
      "embeddable": true,
      "id": "ESJCHZQOVKo",
      "published": "2026-12-21T00:19:23+00:00",
-     "title": "Metro Market has cracked the code and provided every product a consumer could need all in one pla...",
-     "views": 1216
+     "title": "\"مترو ماركت\" حقق المعادلة الصعبة ووفر كل المنتجات اللي ممكن يحتاجها المستهلك في مكان واحد 😍💪",
+     "views": 1195
     },
     {
      "embeddable": true,
      "id": "olyEfQBUm_Q",
      "published": "2026-12-21T00:16:54+00:00",
-     "title": "They managed to create Egyptian food products with the same quality as European ones... The succe...",
-     "views": 603
+     "title": "قدروا يعملوا منتجات غذائية مصرية بنفس جودة المنتجات الأوروبية.. حكاية نجاح وتطور شركة \"فن داي\"  😍🇪🇬",
+     "views": 606
     },
     {
      "embeddable": true,
      "id": "b-1p2agdUP8",
      "published": "2026-12-21T00:16:39+00:00",
-     "title": "How ECC Cosmetics Met International Standards Despite the Challenges They Faced 😍",
+     "title": "إزاي شركة \"ECC\" لمستحضرات التجميل قدرت تلتزم بالمواصفات العالمية رغم التحديات اللي واجهوها 😍",
      "views": 378
     },
     {
      "embeddable": true,
      "id": "WG8eg5tIA4A",
      "published": "2026-12-21T00:14:06+00:00",
-     "title": "\"Rose Kids\" is an Egyptian brand specializing in manufacturing and distributing children's clothi...",
-     "views": 399
+     "title": "\"روز كيدز\" علامة تجارية مصرية متخصصة في صناعة وتوزيع ملابس الأطفال.. قدروا يواكبوا الموضة العالمية",
+     "views": 424
     },
     {
      "embeddable": true,
      "id": "GrpYTi0H4nk",
      "published": "2026-12-21T00:12:22+00:00",
-     "title": "Children's clothing combining the latest global fashion trends with quality materials that rival ...",
-     "views": 240
+     "title": "ملابس أطفال تجمع بين أحدث صيحات الموضة العالمية وخامات بتنافس المنتجات العالمية بأسعار تناسب الجميع",
+     "views": 238
     },
     {
      "embeddable": true,
      "id": "oPSNSwCRiwc",
      "published": "2026-12-21T00:09:39+00:00",
-     "title": "#Sahbet_AlSaada decided to try the food products from \"Fun Day\".. Let’s see what her opinion was 😋😍",
-     "views": 544
+     "title": "#صاحبة_السعادة قررت تجرّب المنتجات الغذاية لشركة \"فن داي\".. تعالوا نشوف رأيها كان إيه 😋😍",
+     "views": 576
     },
     {
      "embeddable": true,
      "id": "QA_FZ_oiTA0",
      "published": "2026-12-21T00:07:10+00:00",
-     "title": "The meat there is treated like royalty 😉🥩.. and that's the secret behind the unique taste we find...",
-     "views": 887
+     "title": "اللحمة هناك بتتدلّع 😉🥩.. وده سر الطعم المميز اللي بنلاقيه في لحمة \"مترو ماركت\" اللذيذة 😋",
+     "views": 900
     }
    ],
    "host": "إسعاد يونس",
@@ -985,6 +985,34 @@
   {
    "category": "social",
    "episodes": [
+    {
+     "embeddable": true,
+     "id": "aqt6DS_G7eM",
+     "published": "2026-12-21T10:00:00+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - كاملة",
+     "views": 226
+    },
+    {
+     "embeddable": true,
+     "id": "ZExrXC82zVY",
+     "published": "2026-12-20T22:10:05+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - الجزء 3",
+     "views": 206
+    },
+    {
+     "embeddable": true,
+     "id": "ODzjZW2ZuXk",
+     "published": "2026-12-20T22:09:10+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - الجزء 2",
+     "views": 208
+    },
+    {
+     "embeddable": true,
+     "id": "hx_pnhLaiAo",
+     "published": "2026-12-20T20:49:57+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - الجزء 1",
+     "views": 157
+    },
     {
      "embeddable": true,
      "id": "Zeb78DC_T8I",
@@ -1035,7 +1063,7 @@
      "id": "YAXv6BkT5MU",
      "published": "2026-12-21T18:57:26+00:00",
      "title": "الستات ما يعرفوش يكدبوا | الوداع الأخير يا كينج.. لحظة وصول جثمان محمد منير إلى مأواه الأخير | كاملة",
-     "views": 337
+     "views": 354
     },
     {
      "embeddable": false,
@@ -1048,42 +1076,42 @@
      "embeddable": true,
      "id": "8ny3TWbJo0s",
      "published": "2026-12-21T17:22:35+00:00",
-     "title": "Women Can't Lie | United Media Services and the Ministry of Culture Mourn the Artist Mohamed Mounir",
+     "title": "الستات مايعرفوش يكدبوا | الشركة المتحدة ووزارة الثقافة تنعيان الفنان محمد منير",
      "views": 149
     },
     {
      "embeddable": true,
      "id": "ejdoX5DyGj0",
      "published": "2026-12-21T16:10:58+00:00",
-     "title": "President El-Sisi's Speech at the Launch Ceremony of the Second National Strategy for Human Rights",
+     "title": "كلمة الرئيس السيسي خلال احتفالية إطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان",
      "views": 141
     },
     {
      "embeddable": true,
      "id": "5JdpQhjGcHY",
      "published": "2026-12-21T16:10:00+00:00",
-     "title": "The public doesn't want to leave.. they are standing there praying for him.. a large number of Th...",
-     "views": 1499
+     "title": "الجمهور مش عاوز يمشي .. واقفين يدعوله .. عدد كبير من محبي الكينج أمام المقابر بعد دفن الجثمان",
+     "views": 1560
     },
     {
      "embeddable": true,
      "id": "mx9EMDI0IvM",
      "published": "2026-12-21T16:08:37+00:00",
-     "title": "He left everything behind and departed.. The story has come to an end.. The burial of the late Mo...",
+     "title": "مشي وساب كل حاجة في الدنيا.. خلصت الحدوتة .. دفن جثمان الراحل محمد منير وسط حضور كبير من النجوم",
      "views": 4245
     },
     {
      "embeddable": true,
      "id": "u3TrvvGVg6Q",
      "published": "2026-12-21T16:05:45+00:00",
-     "title": "Dr. Mohamed Abdel Wahab, Winner of the World's Best Man 2026: To Every Mother, Protect Your Child...",
+     "title": "الدكتور محمد عبد الوهاب الفائز برجل العالم2026: لكل أم احمي ابنك من أمراض الكبد واعملي أكل في البيت",
      "views": 360
     },
     {
      "embeddable": true,
      "id": "7YK5iBDKMew",
      "published": "2026-12-21T16:02:06+00:00",
-     "title": "Women Can't Lie | Causes of Liver Cancer... Beware",
+     "title": "الستات مايعرفوش يكدبوا | أسباب الإصابة بمرض سرطان الكبد.. احذروا",
      "views": 117
     }
    ],
@@ -1114,56 +1142,56 @@
      "id": "uXyIedK2tFo",
      "published": "2026-12-21T22:36:45+00:00",
      "title": "لماذا بكت مصر كلها على محمد منير؟ | الصورة |  الاثنين 21  ديسمبر 2026",
-     "views": 862
+     "views": 1082
     },
     {
      "embeddable": true,
      "id": "s5q23E6dW-s",
      "published": "2026-12-21T21:46:31+00:00",
      "title": "\"سلام يا صاحبي\". لميس تودع محمد منير بكلمات مؤثرة: مصر كانت ساكتة أوي 💔",
-     "views": 1530
+     "views": 1662
     },
     {
      "embeddable": true,
      "id": "VrWyH4sTdbU",
      "published": "2026-12-21T21:36:37+00:00",
      "title": "بكلمات مؤثرة.. إلهام شاهين عن رحيل منير: \"فقدنا تاريخاً مشرفاً في كل مكان\"",
-     "views": 452
+     "views": 456
     },
     {
      "embeddable": true,
      "id": "yfIR8T_dxQM",
      "published": "2026-12-21T20:57:57+00:00",
      "title": "ليلى علوي: \"محمد منير مش هيتعوض.. ده حبيب الكل\"",
-     "views": 1186
+     "views": 1340
     },
     {
      "embeddable": true,
      "id": "K92Da411lbw",
      "published": "2026-12-21T20:46:30+00:00",
      "title": "صدمة يسرا في رحيل محمد منير: \"شخصية لن تتكرر\" ودموع لا تهدأ",
-     "views": 1063
+     "views": 1108
     },
     {
      "embeddable": true,
      "id": "rDTSvEzkv8Y",
      "published": "2026-12-21T20:36:39+00:00",
      "title": "بكلمات تخنقها العبرات.. كوثر مصطفى تنهار من البكاء خلال حديثها عن محمد منير",
-     "views": 838
+     "views": 934
     },
     {
      "embeddable": true,
      "id": "NEVFQd_oxBE",
      "published": "2026-12-21T20:18:01+00:00",
      "title": "\"مش لاقية كلام يوصف حزني\".. شيرين عبد الوهاب تنعي محمد منير: \"علامة مش هتتنسي\"",
-     "views": 2926
+     "views": 3332
     },
     {
      "embeddable": true,
      "id": "tCTfD_Pi8PA",
      "published": "2026-12-21T20:14:25+00:00",
      "title": "\"يا حبيب الدنيا كلها\".. هكذا ودّعت أنغام الكينغ محمد منير في رسالة مؤثرة",
-     "views": 1222
+     "views": 1233
     }
    ],
    "host": "لميس الحديدي",
@@ -1205,14 +1233,14 @@
      "id": "XLRNTDOk5r8",
      "published": "2026-12-21T18:30:12+00:00",
      "title": "آخر 10 أيام من 2026.. إلى أين تتجه أسعار الذهب؟",
-     "views": 2102
+     "views": 2351
     },
     {
      "embeddable": true,
      "id": "yTKdKeQqtNk",
      "published": "2026-12-21T18:15:35+00:00",
      "title": "ما الذي دفع بورصة عمّان إلى أداء قوي رغم ظروف المنطقة؟",
-     "views": 45
+     "views": 47
     },
     {
      "embeddable": true,
@@ -1233,7 +1261,7 @@
      "id": "mUFkRwGIbfk",
      "published": "2026-12-21T18:01:28+00:00",
      "title": "تباين أداء مؤشرات البورصة المصرية.. والثلاثيني يغلق على ارتفاع فوق مستويات 50400 نقطة",
-     "views": 1266
+     "views": 1342
     },
     {
      "embeddable": true,
@@ -1272,35 +1300,35 @@
      "id": "-iLngEh0vkc",
      "published": "2026-12-21T23:00:35+00:00",
      "title": "الفضاء يتحول من ساحة للاستكشاف العلمي إلى ميدان للتنافس العسكري والاقتصادي",
-     "views": 51
+     "views": 82
     },
     {
      "embeddable": true,
      "id": "mNA0ouANXWc",
      "published": "2026-12-21T22:00:29+00:00",
      "title": "قادة الأعمال يتوقعون أن يعيد الذكاء الاصطناعي تشكيل حياتنا اليومية خلال 2027",
-     "views": 118
+     "views": 146
     },
     {
      "embeddable": true,
      "id": "JPOXpSepfGU",
      "published": "2026-12-21T21:00:29+00:00",
      "title": "أزمة إنفيديا تكشف صراع النفوذ بين أبرز مسؤولين اقتصاديين في إدارة ترمب",
-     "views": 165
+     "views": 187
     },
     {
      "embeddable": true,
      "id": "mNd6t2bpUbE",
      "published": "2026-12-21T20:13:27+00:00",
      "title": "واشنطن تدرج 47 كيانًا على القائمة السوداء للحد من تهريب الرقائق",
-     "views": 278
+     "views": 349
     },
     {
      "embeddable": true,
      "id": "0x-QoLZH6BU",
      "published": "2026-12-21T20:00:34+00:00",
      "title": "حظر منصات التواصل لمن هم دون 16 عاماً يهدد مصادر دخل المؤثرين في عدة دول حول العالم",
-     "views": 217
+     "views": 226
     },
     {
      "embeddable": true,
@@ -1314,14 +1342,14 @@
      "id": "p2u-XMQvlRY",
      "published": "2026-12-21T18:00:29+00:00",
      "title": "شركة ChatGPT توقف نموذجاً تجريبياً بعدما نظم وكلاء الذكاء الاصطناعي حفل زفاف افتراضياً",
-     "views": 893
+     "views": 978
     },
     {
      "embeddable": true,
      "id": "BGyXW6WsPqk",
      "published": "2026-12-21T17:02:35+00:00",
      "title": "الصين تطلق دفعة جديدة من الأقمار الصناعية المخصصة للإنترنت",
-     "views": 796
+     "views": 816
     }
    ],
    "host": null,
@@ -1438,56 +1466,56 @@
      "id": "eEQZIAB-W10",
      "published": "2026-12-21T23:25:52+00:00",
      "title": "وزير الاستثمار والتجارة الخارجية يشارك في الجمعية العمومية للغرفة الإسلامية للتجارة والتنمية",
-     "views": 4
+     "views": 85
     },
     {
      "embeddable": true,
      "id": "DpqAa9Z4w2c",
      "published": "2026-12-21T23:25:19+00:00",
      "title": "مصر تدين استهداف ميناء جازان بالمملكة العربية السعودية",
-     "views": 36
+     "views": 162
     },
     {
      "embeddable": true,
      "id": "iUGb-6e9898",
      "published": "2026-12-21T23:24:47+00:00",
      "title": "محافظ الإسماعيلية يشهد احتفالية اليوم العالمي لذوي الهمم",
-     "views": 8
+     "views": 61
     },
     {
      "embeddable": true,
      "id": "ndKS22l5j4I",
      "published": "2026-12-21T23:24:32+00:00",
      "title": "حياة كريمة بالتعاون مع جامعة القاهرة ووزارة التعليم تنظم احتفالية اليوم العالمي للأشخاص ذوي الإعاقة",
-     "views": 11
+     "views": 70
     },
     {
      "embeddable": true,
      "id": "Sw7LyOgte8U",
      "published": "2026-12-21T23:23:18+00:00",
      "title": "رحيل الملك محمد منير .. الصوت الاستثنائي والحدوتة المصرية",
-     "views": 55
+     "views": 229
     },
     {
      "embeddable": true,
      "id": "43jG4wxj9D4",
      "published": "2026-12-21T23:22:50+00:00",
      "title": "الاتحاد الأوروبي يخصص 61.2 مليون يورو لتعزيز التعاون الدفاعي بين دوله",
-     "views": 20
+     "views": 49
     },
     {
      "embeddable": true,
      "id": "WTgiooJqXWo",
      "published": "2026-12-21T23:22:29+00:00",
      "title": "الاتحاد الأوروبي وبريطانيا يتفقان على تأجيل الرسوم الجمركية على السيارات الكهربائية",
-     "views": 11
+     "views": 53
     },
     {
      "embeddable": true,
      "id": "Ug01v9k6sAU",
      "published": "2026-12-21T23:14:34+00:00",
      "title": "جولة الـ 12 منتصف الليل مع ياسر عبد الستار ومونيكا نشأت",
-     "views": 14
+     "views": 66
     }
    ],
    "host": null,
@@ -1515,56 +1543,56 @@
      "id": "K2icANbGZ6I",
      "published": "2026-12-22T00:06:34+00:00",
      "title": "الكلاسيكو - مع سهام صالح | الإثنين 21 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 164
+     "views": 280
     },
     {
      "embeddable": true,
      "id": "n_0x189fA8s",
      "published": "2026-12-21T23:37:53+00:00",
      "title": "الكلاسيكو - لقاء خاص مع محمد صلاح وأحمد درويش في ضيافة سهام صالح",
-     "views": 222
+     "views": 419
     },
     {
      "embeddable": true,
      "id": "0sxZkUVLsrU",
      "published": "2026-12-21T23:07:58+00:00",
      "title": "الكلاسيكو - محمد صلاح: في الأهلي عايزين قمصان يخسر عشان يجيبوا مدرب أجنبي",
-     "views": 200
+     "views": 329
     },
     {
      "embeddable": true,
      "id": "rVNWUQDiHbk",
      "published": "2026-12-21T23:07:27+00:00",
      "title": "الكلاسيكو - أحمد درويش يفجر مفاجأة عن راتب حسين عبد اللطيف",
-     "views": 132
+     "views": 216
     },
     {
      "embeddable": true,
      "id": "jKmdrMJCVXk",
      "published": "2026-12-21T23:06:51+00:00",
      "title": "الكلاسيكو - عرض سعودي لـ زيزو.. أحمد درويش وانفراد حصري للكلاسيكو",
-     "views": 110
+     "views": 161
     },
     {
      "embeddable": true,
      "id": "59Rn8ACTlZ4",
      "published": "2026-12-21T23:06:14+00:00",
      "title": "الكلاسيكو - الأزمة مادية.. سهام صالح تكشف طلبات الأهلي لـ لعب السوبر المصري",
-     "views": 169
+     "views": 254
     },
     {
      "embeddable": true,
      "id": "Ln91dJJJBtE",
      "published": "2026-12-21T23:06:00+00:00",
      "title": "الكلاسيكو - سهام صالح: الجانب القطري عايز الأهلي والزمالك في نصف النهائي",
-     "views": 424
+     "views": 816
     },
     {
      "embeddable": true,
      "id": "WcS8Ag2WjRA",
      "published": "2026-12-21T23:05:31+00:00",
      "title": "الكلاسيكو - محمد صلاح: السوبر مينفعش من غير أهلي وزمالك",
-     "views": 64
+     "views": 104
     }
    ],
    "host": null,
@@ -1591,7 +1619,7 @@
      "embeddable": true,
      "id": "__qYkYhQNns",
      "published": "2026-12-22T00:00:09+00:00",
-     "title": "60 REP sheta elta",
+     "title": "شتاء تحت ضغط الحرب الإيرانية.. ارتفاع الطلب على الطاقة ونقص الغاز يفاقمان الأسعار والتضخم",
      "views": 11
     },
     {
@@ -1599,49 +1627,49 @@
      "id": "iXfCOEuvTGY",
      "published": "2026-12-21T22:44:03+00:00",
      "title": "الكابتن محمد فاروق يفتح ملف التحكيم في حوار خاص مع محمد شبانة في “نمبر وان”",
-     "views": 1176
+     "views": 1450
     },
     {
      "embeddable": true,
      "id": "8x2XiztDeJw",
      "published": "2026-12-21T22:39:55+00:00",
-     "title": "Number One | Mohamed Farouk: This Is My Advice as a Brother to Essam Abdel-Fattah, Head of the Re...",
-     "views": 176
+     "title": "نمبر وان | محمد فاروق: هذه نصيحتي كأخ لعصام عبد الفتاح رئيس لجنة الحكام",
+     "views": 206
     },
     {
      "embeddable": true,
      "id": "KPvDymBk8kg",
      "published": "2026-12-21T22:38:35+00:00",
-     "title": "Number One | Mohamed Farouk: Raja deserved a red card in the Al Ahly match and the decision not t...",
-     "views": 213
+     "title": "نمبر وان | محمد فاروق: الرجاء استحق طردًا في مباراة الأهلي وعدم احتساب ركلة جزاء الزمالك قرار صحيح",
+     "views": 240
     },
     {
      "embeddable": true,
      "id": "Ku78RATaw6Y",
      "published": "2026-12-21T22:37:19+00:00",
-     "title": "Number One | Mohamed Farouk: Khaled El-Ghandour is the VAR star in Egypt for the last two seasons",
-     "views": 78
+     "title": "نمبر وان | محمد فاروق: خالد الغندو هو نجم الـVAR في مصر آخر موسمين",
+     "views": 91
     },
     {
      "embeddable": true,
      "id": "7qMVqRYUTYw",
      "published": "2026-12-21T22:36:19+00:00",
-     "title": "Number One | Is the family relationship between referee Ahmed El-Ghandour and Referees Committee ...",
-     "views": 219
+     "title": "نمبر وان | هل صلة قرابة الحكم أحمد الغندور مع جمال الغندور نائب رئيس لجنة الحكام هي سبب عدم إيقافه؟",
+     "views": 255
     },
     {
      "embeddable": true,
      "id": "-38YHiSuWcQ",
      "published": "2026-12-21T22:25:46+00:00",
-     "title": "Number One | In all honesty.. Mohamed Farouk clarifies the pros and cons of the Referees Committe...",
-     "views": 161
+     "title": "نمبر وان | بكل صراحة.. محمد فاروق يوضح سلبيات وإيجابيات لجنة الحكام برئاسة عصام عبد الفتاح",
+     "views": 171
     },
     {
      "embeddable": true,
      "id": "dE0FZzEx4pw",
      "published": "2026-12-21T22:24:14+00:00",
-     "title": "Number One | Mohamed Farouk: Oscar Ruiz was the most unsuccessful head of the Referees Committee",
-     "views": 80
+     "title": "نمبر وان | محمد فاروق: أوسكار رويز أفشل من تولى رئاسة لجنة الحكام",
+     "views": 88
     }
    ],
    "host": null,
@@ -1668,57 +1696,57 @@
      "embeddable": true,
      "id": "4Nt2ClmMpqQ",
      "published": "2026-12-21T22:13:38+00:00",
-     "title": "Masaa DMC \"His Excellency President Sisi Mourns the Great Artist Mohamed Mounir\" | Monday 12/21/2...",
-     "views": 326
+     "title": "مساء dmc \"فخامة الرئيس السيسي ينعي الفنان الكبير محمد منير\" | الأثنين 21/12/2026| الحلقة الكاملة",
+     "views": 382
     },
     {
      "embeddable": true,
      "id": "ZTCfrSPrtGg",
      "published": "2026-12-21T22:13:30+00:00",
      "title": "ست ستات -\"وداعية الكينج محمد منير\" | الأثنين 21/12/2026 | الحلقة الكاملة",
-     "views": 254
+     "views": 289
     },
     {
      "embeddable": true,
      "id": "eXfZlc6h_oY",
      "published": "2026-12-21T22:00:10+00:00",
-     "title": "Marbouha tied up in the middle of the fire... and Johnny and Atrah are telling jokes - El Kabeer",
-     "views": 771
+     "title": "مربوحة مربوطة في وسط النار.. وجوني وعترة بيحكوا نكت- الكبير",
+     "views": 840
     },
     {
      "embeddable": true,
      "id": "73-hrcjkzH4",
      "published": "2026-12-21T21:56:02+00:00",
-     "title": "Masaa DMC - Details of the \"Scientists of the Future\" Initiative and How Students Can Benefit fro...",
-     "views": 193
+     "title": "مساء dmc - تفاصيل مبادرة علماء المستقبل.. وكيف يمكن للطلاب الاستفادة من برامجها",
+     "views": 218
     },
     {
      "embeddable": true,
      "id": "9p9fCm8cLOE",
      "published": "2026-12-21T21:50:18+00:00",
-     "title": "Masaa DMC - Musician Fathy Salama talks about his strong bond with \"The King\" Mohamed Mounir on t...",
+     "title": "مساء dmc - الموسيقار فتحي سلامة يتحدث عن علاقته القوية بالكينج محمد منير في ليلة رحيله",
      "views": 203
     },
     {
      "embeddable": true,
      "id": "6BiJwhQf6bc",
      "published": "2026-12-21T21:44:29+00:00",
-     "title": "Masaa dmc - A Special Conversation with Artist Anushka on the Night of Bidding Farewell to \"The K...",
-     "views": 314
+     "title": "مساء dmc - حديث خاص مع الفنانة أنوشكا في ليلة وداع الكينج محمد منير",
+     "views": 316
     },
     {
      "embeddable": true,
      "id": "-Zw3aT8EFI4",
      "published": "2026-12-21T21:43:54+00:00",
-     "title": "Masaa dmc - Actress Yousra talks about her relationship with The King Mohamed Mounir: He's with y...",
-     "views": 170
+     "title": "مساء dmc - الفنانة يسرا تتحدث عن علاقتها بالكينج محمد منير : هتلاقيه في الحلوة والمره معاكي",
+     "views": 179
     },
     {
      "embeddable": true,
      "id": "1LiI81zBGbI",
      "published": "2026-12-21T21:43:45+00:00",
-     "title": "Masaa dmc - President Sisi Mourns the Passing of Legendary Artist Mohamed Mounir",
-     "views": 173
+     "title": "مساء dmc - فخامة الرئيس السيسي ينعي الفنان الكبير محمد منير",
+     "views": 181
     }
    ],
    "host": null,
@@ -1746,14 +1774,14 @@
      "id": "68S_bNYHiYA",
      "published": "2026-12-21T21:28:37+00:00",
      "title": "محافظ الشرقية يفتتح ملعب كرة قدم   بمركز ومدينة كفر صقر بتكلفة تقديرية  تتجاوز مليوني جنيه",
-     "views": 88
+     "views": 91
     },
     {
      "embeddable": true,
      "id": "pJN9hGz4_z4",
      "published": "2026-12-21T21:23:32+00:00",
      "title": "محافظ الشرقية يفتتح وحدة طب الأسرة بقرية ابن العاص بمركز كفر صقر بتكلفة إجمالية  5 ملايين جنيه",
-     "views": 244
+     "views": 268
     },
     {
      "embeddable": true,
@@ -1767,14 +1795,14 @@
      "id": "Eqr0fiaO364",
      "published": "2026-12-21T21:09:45+00:00",
      "title": "مفاجأة للموظفين.. إجازة رسمية 3 أيام متتالية قريبا",
-     "views": 1120
+     "views": 1263
     },
     {
      "embeddable": true,
      "id": "yyoNMCxxHzs",
      "published": "2026-12-21T19:38:14+00:00",
      "title": "لحظات مؤثرة من وداع الكينج.. انهيار وبكاء نجوم الفن أمام مقبرة محمد منير",
-     "views": 2301
+     "views": 2360
     },
     {
      "embeddable": true,
@@ -1795,7 +1823,7 @@
      "id": "wTuTZZ7O3cE",
      "published": "2026-12-21T18:51:59+00:00",
      "title": "ماسبش النعش .. موقف مؤثر لعلي الحجار في جنازة الكينج محمد منير",
-     "views": 4433
+     "views": 4514
     }
    ],
    "host": null,
@@ -1823,14 +1851,14 @@
      "id": "a9sN0iWyzY4",
      "published": "2026-12-21T23:59:51+00:00",
      "title": "كورة كل يوم | مع كريم حسن شحاتة | 21 ديسمبر 2026 | الحلقة رقم 1146",
-     "views": 341
+     "views": 467
     },
     {
      "embeddable": true,
      "id": "jX4T4L7aZ4A",
      "published": "2026-12-21T23:53:09+00:00",
      "title": "كورة كل يوم - كريم شحاتة لـ كابتن ياسر ريان: روحت الأهلي إزاي؟",
-     "views": 10
+     "views": 44
     },
     {
      "embeddable": true,
@@ -1844,35 +1872,35 @@
      "id": "6lPIZX_CU2s",
      "published": "2026-12-21T23:45:11+00:00",
      "title": "ياسر ريان لاعب النادي الأهلي السابق في لقاء خاص مع كريم شحاتة في كورة كل يوم",
-     "views": 25
+     "views": 52
     },
     {
      "embeddable": true,
      "id": "sWHBbF3X97o",
      "published": "2026-12-21T23:37:22+00:00",
      "title": "كورة كل يوم - كابتن ياسر ريان: محمد منير شبهنا وشبه النيل🇪🇬",
-     "views": 31
+     "views": 54
     },
     {
      "embeddable": true,
      "id": "eDUKM6GV4RU",
      "published": "2026-12-21T23:31:40+00:00",
      "title": "كورة كل يوم - استقبال رسمي لبعثة منتخب مصر بعد التتويج ببطولة العالم للمرة الخامسة على التوالي👑",
-     "views": 61
+     "views": 143
     },
     {
      "embeddable": true,
      "id": "YfoXuPqhbHI",
      "published": "2026-12-21T23:29:24+00:00",
      "title": "كورة كل يوم - كريم شحاتة يستعرض جدول مباريات الجولة الـ 12 في الدوري المصري",
-     "views": 83
+     "views": 142
     },
     {
      "embeddable": true,
      "id": "enYprcBEi3Q",
      "published": "2026-12-21T23:06:30+00:00",
      "title": "كورة كل يوم - تحذير لنادي الزمالك👇.. كريم شحاتة: إيقاف قيد الزمالك مش هيتفك في يناير!",
-     "views": 621
+     "views": 794
     }
    ],
    "host": null,
@@ -1897,17 +1925,24 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "uwfxF62FutE",
+     "published": "2026-12-22T01:46:46+00:00",
+     "title": "غارات للتحالف تستهدف مواقع الحوثيين وإمداداتهم في اليمن | تغطية خاصة",
+     "views": 14
+    },
+    {
+     "embeddable": true,
      "id": "1PmpOMSCjSc",
      "published": "2026-12-22T00:39:37+00:00",
      "title": "حرب استنزاف بين أمريكا وإيران.. وضربات جوية على مواقع حوثية في اليمن | تغطية خاصة",
-     "views": 11
+     "views": 28
     },
     {
      "embeddable": true,
      "id": "tLIRKxH3wxw",
      "published": "2026-12-22T00:11:23+00:00",
      "title": "موجز أخبار الثانية صباحا من القاهرة الإخبارية",
-     "views": 19
+     "views": 20
     },
     {
      "embeddable": true,
@@ -1921,7 +1956,7 @@
      "id": "rHuRA_V73Pg",
      "published": "2026-12-21T23:42:21+00:00",
      "title": "مراسلنا: طيران التحالف يقصف مواقع وإمدادات للحوثيين في عدة محافظات يمنية",
-     "views": 150
+     "views": 244
     },
     {
      "embeddable": true,
@@ -1935,21 +1970,14 @@
      "id": "R8gelpDZfQ0",
      "published": "2026-12-21T23:34:58+00:00",
      "title": "خبير العلاقات الدولية: حزب الله يحشد أنصاره في بيروت لتكريس حضوره السياسي داخل المكون الشيعي",
-     "views": 25
+     "views": 44
     },
     {
      "embeddable": true,
      "id": "-BAwim6Rn1s",
      "published": "2026-12-21T23:24:36+00:00",
      "title": "كاتب وباحث سياسي: المواجهة الأمريكية الإيرانية مستمرة بأدوات اقتصادية وعسكرية والوكلاء بقلب المشهد",
-     "views": 35
-    },
-    {
-     "embeddable": true,
-     "id": "ev7KanGUNzg",
-     "published": "2026-12-21T23:19:21+00:00",
-     "title": "نشرة أخبار الثانية عشرة صباحا من القاهرة الإخبارية",
-     "views": 26
+     "views": 56
     }
    ],
    "host": null,
@@ -1981,7 +2009,7 @@
      "id": "IcwEwjjnELE",
      "published": "2026-12-21T22:51:06+00:00",
      "title": "مدبولى : توجيهات من الرئيس السيسى بالحفاظ على الآثار المصرية وصيانتها",
-     "views": 3
+     "views": 39
     },
     {
      "embeddable": true,
@@ -1995,28 +2023,28 @@
      "id": "jg5Y9X20yvQ",
      "published": "2026-12-21T22:30:49+00:00",
      "title": "د. سعيد الزغبى: الجمود الأمريكى الإيرانى يشبه الهدوء الذى يسبق العاصفة ومطلع العام قد يشهد تصعيدا",
-     "views": 13
+     "views": 18
     },
     {
      "embeddable": true,
      "id": "4b0u2MYcCH0",
      "published": "2026-12-21T22:26:49+00:00",
      "title": "طارق دحلان: قطاع غزة لا يقترب من الاستقرار مع استمرار التصعيد الإسرائيلى وتفاقم الأزمة الإنسانية",
-     "views": 4
+     "views": 10
     },
     {
      "embeddable": true,
      "id": "zkNrBTM51fk",
      "published": "2026-12-21T22:22:44+00:00",
      "title": "استشهاد 11 فلسطينيا وإصابة آخرين فى استهدافات إسرائيلية بمناطق متفرقة من قطاع غزة",
-     "views": 8
+     "views": 13
     },
     {
      "embeddable": true,
      "id": "u3mUtTrWdwQ",
      "published": "2026-12-21T22:00:52+00:00",
      "title": "الرئيس السيسى وآيزنكوت يبحثان مستقبل غزة..تنفيذ الاتفاق ونزع السلاح على طاولة الاتصالات| من القاهرة",
-     "views": 21
+     "views": 28
     },
     {
      "embeddable": true,
