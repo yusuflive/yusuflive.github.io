@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-22T06:50:52Z",
+ "generatedAt": "2026-12-22T07:40:13Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -227,11 +227,11 @@
   },
   {
    "show": "elhekaya",
-   "video": "k21rVILueMU"
+   "video": "RBdG3a0nTZo"
   },
   {
    "show": "elhekaya",
-   "video": "RBdG3a0nTZo"
+   "video": "k21rVILueMU"
   },
   {
    "show": "yehdoth",
@@ -242,12 +242,12 @@
    "video": "MgTO2zDgppk"
   },
   {
-   "show": "ma3kom",
-   "video": "ay7G0gwV_B0"
-  },
-  {
    "show": "elhekaya",
    "video": "rfadg3duHYY"
+  },
+  {
+   "show": "ma3kom",
+   "video": "ay7G0gwV_B0"
   },
   {
    "show": "ala-mas2ulity",
@@ -262,29 +262,29 @@
      "embeddable": true,
      "id": "rfadg3duHYY",
      "published": "2026-12-22T00:01:06+00:00",
-     "title": "الفنان أمير عيد ينعي الكينج محمد منير: مفيش حد شبهه.. مُجدد و متمرد على السائد واتكلم عن كل حاجة",
-     "views": 13131
+     "title": "Artist Amir Eid mourns 'The King' Mohamed Mounir: There’s no one like him.. A visionary and a reb...",
+     "views": 14000
     },
     {
      "embeddable": true,
      "id": "RBdG3a0nTZo",
      "published": "2026-12-21T23:03:19+00:00",
-     "title": "تعليق تامر حسني عن مواقف الكينج وطارق الشناوي يحسم جدل تكريم الفنان الراحل",
-     "views": 22744
+     "title": "Tamer Hosny’s comments on The King’s stances, and Tarek El-Shennawy settles the controversy over ...",
+     "views": 24000
     },
     {
      "embeddable": true,
      "id": "44rMTvMwCm8",
      "published": "2026-12-21T22:28:28+00:00",
-     "title": "تامر حسني: محمد منير وقف جنبي وانا صغير  ووقف جنبي في حفلة وجبر بخاطري وانا ماحدش يعرفني",
-     "views": 29600
+     "title": "Tamer Hosny: Mohamed Mounir supported me when I was young, stood by me at a concert, and uplifted...",
+     "views": 31000
     },
     {
      "embeddable": true,
      "id": "cvg0YQgQWFw",
      "published": "2026-12-21T21:15:42+00:00",
-     "title": "عمرو دياب ينعي صديقه الكينج منير: كان مثلي الأعلى من وأنا في بورسعيد.حزين جدا لوفاته لكن هيفضل معانا",
-     "views": 196547
+     "title": "Amr Diab mourns his friend The King Mounir: He was my idol since I was in Port Said. Very saddene...",
+     "views": 210000
     },
     {
      "embeddable": true,
@@ -297,22 +297,22 @@
      "embeddable": true,
      "id": "UZhQJn1DwP4",
      "published": "2026-12-20T23:02:08+00:00",
-     "title": "الحكاية | شات جي بي تي وطاعون القطط وشاب يتسلق الهرم.. أشهر الترندات مع لما جبريل",
-     "views": 9888
+     "title": "The Story | ChatGPT, the cat plague, and a guy climbing the pyramid... The biggest trends with La...",
+     "views": 9800
     },
     {
      "embeddable": true,
      "id": "k21rVILueMU",
      "published": "2026-12-20T22:43:13+00:00",
-     "title": "ازاي الناس بتتعدي من بعض في البرد والإنفلونزا؟ .. اعرف رد د. حسام حسني و د. حسام عبدالغفار",
-     "views": 23523
+     "title": "How do people spread colds and the flu to each other? .. Find out the response from Dr. Hossam Ho...",
+     "views": 23000
     },
     {
      "embeddable": true,
      "id": "MgTO2zDgppk",
      "published": "2026-12-20T21:33:00+00:00",
-     "title": "عقوبات رادعة لمنح لائتمان العشوائي .. النائبة إيمان خضر تكشف تفاصيل هامة في مشروع القانون الجديد",
-     "views": 18787
+     "title": "Deterrent Penalties for Reckless Credit Lending.. MP Eman Khadr Reveals Important Details of the ...",
+     "views": 18000
     }
    ],
    "host": "عمرو أديب",
@@ -1216,17 +1216,31 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "eRmPBTu-L4Y",
+     "published": "2026-12-22T07:30:16+00:00",
+     "title": "كيف يوازن قانون الإفلاس الجديد في قطر بين إنقاذ الشركات وحماية حقوق الدائنين؟",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "RSyZ-QU-R8o",
+     "published": "2026-12-22T07:00:21+00:00",
+     "title": "كيف كان أداء المؤشرات الكويتية في بداية جلسة اليوم؟",
+     "views": 4
+    },
+    {
+     "embeddable": true,
      "id": "HPm7l4_n2VQ",
      "published": "2026-12-22T06:38:04+00:00",
      "title": "إطلاق برنامج \"ليبيا تعني الأعمال\" لتشجيع الاستثمار",
-     "views": 1
+     "views": 15
     },
     {
      "embeddable": true,
      "id": "KEHT5tgCrKY",
      "published": "2026-12-22T06:15:02+00:00",
      "title": "من حقائب Hermès إلى العقارات الفاخرة.. سنغافورة تبيع مصادرات غسل الأموال",
-     "views": 1
+     "views": 6
     },
     {
      "embeddable": true,
@@ -1240,35 +1254,21 @@
      "id": "fRNIs-APTAg",
      "published": "2026-12-21T19:30:13+00:00",
      "title": "هل دفعت التوترات الجيوسياسية المستثمرين الأجانب إلى التخارج من بورصة عمّان؟",
-     "views": 49
+     "views": 51
     },
     {
      "embeddable": true,
      "id": "XLRNTDOk5r8",
      "published": "2026-12-21T18:30:12+00:00",
      "title": "آخر 10 أيام من 2026.. إلى أين تتجه أسعار الذهب؟",
-     "views": 3291
+     "views": 3471
     },
     {
      "embeddable": true,
      "id": "yTKdKeQqtNk",
      "published": "2026-12-21T18:15:35+00:00",
      "title": "ما الذي دفع بورصة عمّان إلى أداء قوي رغم ظروف المنطقة؟",
-     "views": 77
-    },
-    {
-     "embeddable": true,
-     "id": "KjYupyBYjrI",
-     "published": "2026-12-21T18:05:18+00:00",
-     "title": "حصاد اقتصاد آسيا 2026.. الذكاء الاصطناعي يعيد رسم خريطة النمو",
-     "views": 287
-    },
-    {
-     "embeddable": true,
-     "id": "IvjRt81xgIo",
-     "published": "2026-12-21T18:04:22+00:00",
-     "title": "حصاد 2026.. كيف تغيرت خريطة النمو الاقتصادي في آسيا؟",
-     "views": 153
+     "views": 78
     }
    ],
    "host": null,
@@ -1297,59 +1297,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "-iLngEh0vkc",
-     "published": "2026-12-21T23:00:35+00:00",
-     "title": "الفضاء يتحول من ساحة للاستكشاف العلمي إلى ميدان للتنافس العسكري والاقتصادي",
-     "views": 208
+     "id": "xDeTf1lOhPs",
+     "published": "2026-12-22",
+     "title": "Egypt Signs 4 MOUs for $2 Billion Water Desalination Projects",
+     "views": 13
     },
     {
      "embeddable": true,
-     "id": "mNA0ouANXWc",
-     "published": "2026-12-21T22:00:29+00:00",
-     "title": "قادة الأعمال يتوقعون أن يعيد الذكاء الاصطناعي تشكيل حياتنا اليومية خلال 2027",
-     "views": 277
+     "id": "teFBXk6PQs0",
+     "published": "2026-12-22",
+     "title": "Alandalus Property Company Announces its Subsidiary's Acquisition of Land Plots in Al Nada Distri...",
+     "views": 6
     },
     {
      "embeddable": true,
-     "id": "JPOXpSepfGU",
-     "published": "2026-12-21T21:00:29+00:00",
-     "title": "أزمة إنفيديا تكشف صراع النفوذ بين أبرز مسؤولين اقتصاديين في إدارة ترمب",
-     "views": 279
+     "id": "r0AbcekJTHE",
+     "published": "2026-12-22",
+     "title": "بولندا: زيادة إلزامية في إنفاق الشركات الحكومية لمواجهة الهجمات السيبرانية",
+     "views": null
     },
     {
      "embeddable": true,
-     "id": "mNd6t2bpUbE",
-     "published": "2026-12-21T20:13:27+00:00",
-     "title": "واشنطن تدرج 47 كيانًا على القائمة السوداء للحد من تهريب الرقائق",
-     "views": 501
+     "id": "oiBTRtI0iuo",
+     "published": "2026-12-22",
+     "title": "TASI awaits opening after the index dropped 0.68% during yesterday's trading session",
+     "views": 10
     },
     {
      "embeddable": true,
-     "id": "0x-QoLZH6BU",
-     "published": "2026-12-21T20:00:34+00:00",
-     "title": "حظر منصات التواصل لمن هم دون 16 عاماً يهدد مصادر دخل المؤثرين في عدة دول حول العالم",
-     "views": 294
+     "id": "l7YT7d8WcrY",
+     "published": "2026-12-22",
+     "title": "Saudi Stock Exchange index declines at the start of today's session",
+     "views": 20
     },
     {
      "embeddable": true,
-     "id": "qxGnfR_Jqto",
-     "published": "2026-12-21T19:00:32+00:00",
-     "title": "حرب إيران تعمق اعتماد الصين على الإيثان الأميركي لتلبية احتياجات صناعة البلاستيك",
-     "views": 238
+     "id": "krQld0VDXL4",
+     "published": "2026-12-22",
+     "title": "الهجمات السيبرانية في بلجيكا تطال كارفور وبنك Argenta بعد bpost ووزارة المالية",
+     "views": null
     },
     {
      "embeddable": true,
-     "id": "p2u-XMQvlRY",
-     "published": "2026-12-21T18:00:29+00:00",
-     "title": "شركة ChatGPT توقف نموذجاً تجريبياً بعدما نظم وكلاء الذكاء الاصطناعي حفل زفاف افتراضياً",
-     "views": 1485
+     "id": "k7p-uxPNZLI",
+     "published": "2026-12-22",
+     "title": "Capital Market Authority Mandates Companies to Include Independent Financial and Operational Perf...",
+     "views": 5
     },
     {
      "embeddable": true,
-     "id": "BGyXW6WsPqk",
-     "published": "2026-12-21T17:02:35+00:00",
-     "title": "الصين تطلق دفعة جديدة من الأقمار الصناعية المخصصة للإنترنت",
-     "views": 883
+     "id": "j4J-7itvEHs",
+     "published": "2026-12-22",
+     "title": "ما أسباب تمسك الصين بتثبيت الفائدة واستراتيجيتها لمواجهة قيود أميركيا",
+     "views": 19
     }
    ],
    "host": null,
@@ -1543,56 +1543,56 @@
      "id": "K2icANbGZ6I",
      "published": "2026-12-22T00:06:34+00:00",
      "title": "الكلاسيكو - مع سهام صالح | الإثنين 21 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 949
+     "views": 1900
     },
     {
      "embeddable": true,
      "id": "n_0x189fA8s",
      "published": "2026-12-21T23:37:53+00:00",
      "title": "الكلاسيكو - لقاء خاص مع محمد صلاح وأحمد درويش في ضيافة سهام صالح",
-     "views": 915
+     "views": 1300
     },
     {
      "embeddable": true,
      "id": "0sxZkUVLsrU",
      "published": "2026-12-21T23:07:58+00:00",
      "title": "الكلاسيكو - محمد صلاح: في الأهلي عايزين قمصان يخسر عشان يجيبوا مدرب أجنبي",
-     "views": 613
+     "views": 1000
     },
     {
      "embeddable": true,
      "id": "rVNWUQDiHbk",
      "published": "2026-12-21T23:07:27+00:00",
      "title": "الكلاسيكو - أحمد درويش يفجر مفاجأة عن راتب حسين عبد اللطيف",
-     "views": 324
+     "views": 428
     },
     {
      "embeddable": true,
      "id": "jKmdrMJCVXk",
      "published": "2026-12-21T23:06:51+00:00",
      "title": "الكلاسيكو - عرض سعودي لـ زيزو.. أحمد درويش وانفراد حصري للكلاسيكو",
-     "views": 240
+     "views": 364
     },
     {
      "embeddable": true,
      "id": "59Rn8ACTlZ4",
      "published": "2026-12-21T23:06:14+00:00",
      "title": "الكلاسيكو - الأزمة مادية.. سهام صالح تكشف طلبات الأهلي لـ لعب السوبر المصري",
-     "views": 448
+     "views": 778
     },
     {
      "embeddable": true,
      "id": "Ln91dJJJBtE",
      "published": "2026-12-21T23:06:00+00:00",
      "title": "الكلاسيكو - سهام صالح: الجانب القطري عايز الأهلي والزمالك في نصف النهائي",
-     "views": 1796
+     "views": 3200
     },
     {
      "embeddable": true,
      "id": "WcS8Ag2WjRA",
      "published": "2026-12-21T23:05:31+00:00",
      "title": "الكلاسيكو - محمد صلاح: السوبر مينفعش من غير أهلي وزمالك",
-     "views": 160
+     "views": 241
     }
    ],
    "host": null,
@@ -2008,57 +2008,57 @@
      "embeddable": true,
      "id": "IcwEwjjnELE",
      "published": "2026-12-21T22:51:06+00:00",
-     "title": "مدبولى : توجيهات من الرئيس السيسى بالحفاظ على الآثار المصرية وصيانتها",
+     "title": "Madbouly: Presidential Directives from President Sisi to Preserve and Maintain Egyptian Antiquities",
      "views": 89
     },
     {
      "embeddable": true,
      "id": "ZBF6ehzH8vE",
      "published": "2026-12-21T22:42:48+00:00",
-     "title": "العميد عادل المشموشى: إنهاء مهام اليونيفيل خطأ يلبّى مطلبا إسرائيليا لمنع توثيق الاعتداءات فى لبنان",
-     "views": 40
+     "title": "Brigadier General Adel Mashmoushi: Terminating UNIFIL’s Mission Is a Mistake That Serves an Israe...",
+     "views": 42
     },
     {
      "embeddable": true,
      "id": "jg5Y9X20yvQ",
      "published": "2026-12-21T22:30:49+00:00",
-     "title": "د. سعيد الزغبى: الجمود الأمريكى الإيرانى يشبه الهدوء الذى يسبق العاصفة ومطلع العام قد يشهد تصعيدا",
-     "views": 49
+     "title": "Dr. Saeed Al-Zoghbi: The US-Iran Standoff Is the Calm Before the Storm, and the Beginning of the ...",
+     "views": 62
     },
     {
      "embeddable": true,
      "id": "4b0u2MYcCH0",
      "published": "2026-12-21T22:26:49+00:00",
-     "title": "طارق دحلان: قطاع غزة لا يقترب من الاستقرار مع استمرار التصعيد الإسرائيلى وتفاقم الأزمة الإنسانية",
-     "views": 22
+     "title": "Tarek Dahlan: Gaza Strip is not nearing stability as Israeli escalation continues and the humanit...",
+     "views": 21
     },
     {
      "embeddable": true,
      "id": "zkNrBTM51fk",
      "published": "2026-12-21T22:22:44+00:00",
-     "title": "استشهاد 11 فلسطينيا وإصابة آخرين فى استهدافات إسرائيلية بمناطق متفرقة من قطاع غزة",
+     "title": "11 Palestinians killed and others injured in Israeli strikes across different areas of the Gaza S...",
      "views": 19
     },
     {
      "embeddable": true,
      "id": "u3mUtTrWdwQ",
      "published": "2026-12-21T22:00:52+00:00",
-     "title": "الرئيس السيسى وآيزنكوت يبحثان مستقبل غزة..تنفيذ الاتفاق ونزع السلاح على طاولة الاتصالات| من القاهرة",
+     "title": "President Sisi and Eisenkot Discuss the Future of Gaza: Implementation of the Agreement and Disar...",
      "views": 38
     },
     {
      "embeddable": true,
      "id": "uunHLoakmfI",
      "published": "2026-12-21T21:25:36+00:00",
-     "title": "الكاتب الصحفى الكبير رجب البنا | شهادة للتاريخ",
+     "title": "Renowned Journalist Ragab El-Banna | A Testimony for History",
      "views": 63
     },
     {
      "embeddable": true,
      "id": "uSglMWfyxKc",
      "published": "2026-12-21T20:00:16+00:00",
-     "title": "الاستراتيجية الثانية لحقوق الإنسان تستكمل مسار الإصلاح وتستهدف تحديات العصر | ساعة إخبارية",
-     "views": 49
+     "title": "The Second National Human Rights Strategy Continues the Reform Path and Addresses Modern Challeng...",
+     "views": 50
     }
    ],
    "host": null,
