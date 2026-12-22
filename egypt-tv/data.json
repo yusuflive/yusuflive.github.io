@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-22T13:01:17Z",
+ "generatedAt": "2026-12-22T13:30:29Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1925,59 +1925,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "_zeGrgGb34Y",
-     "published": "2026-12-22T12:47:35+00:00",
-     "title": "رهانات الذكاء الاصطناعي تصطدم بالخسائر.. وبريطانيا تواجه شبح الركود وماكرون في بيروت| المراقب",
+     "id": "ecv6bz3fuaQ",
+     "published": "2026-12-22T13:18:52+00:00",
+     "title": "التضخم يعقد حسابات الفيدرالي.. والرسوم وحرب إيران تضاعفان أعباء الأعياد على الأمريكيين",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "gfvlucTa4BM",
+     "published": "2026-12-22T13:18:02+00:00",
+     "title": "خفض الفائدة أم تثبيتها؟.. التضخم يعقد حسابات صناع السياسة النقدية في واشنطن",
+     "views": 0
+    },
+    {
+     "embeddable": true,
+     "id": "UZGQBNMshR4",
+     "published": "2026-12-22T13:17:48+00:00",
+     "title": "الرئيس المصري يؤكد ضرورة قيام هيئة قناة السويس بالعمل على تنويع مصادر دخلها",
      "views": 1
     },
     {
      "embeddable": true,
-     "id": "vboAR1kBmdM",
-     "published": "2026-12-22T12:47:15+00:00",
-     "title": "تشيلسي يعاني من تذبذب النتائج.. هل يواجه أزمة فنية؟",
-     "views": 6
+     "id": "3AVa6O80bJE",
+     "published": "2026-12-22T13:15:47+00:00",
+     "title": "Tariffs and the Iran War Weigh Down Americans During the Holidays | A Detailed Explanation with R...",
+     "views": 0
     },
     {
      "embeddable": true,
-     "id": "ivioDEEd3FU",
-     "published": "2026-12-22T12:45:55+00:00",
-     "title": "على ملعب سان سيرو.. إنتر ميلان ولاتسيو في صراع على لقب السوبر الإيطالي",
-     "views": 4
-    },
-    {
-     "embeddable": true,
-     "id": "gfb1ZCUZYyc",
-     "published": "2026-12-22T12:40:24+00:00",
-     "title": "نادي سانتوس البرازيلي يعلن تمديد عقد لاعبه نيمار حتى ديسمبر 2027",
-     "views": 12
-    },
-    {
-     "embeddable": true,
-     "id": "lNRUT4sX6ys",
-     "published": "2026-12-22T12:37:25+00:00",
-     "title": "لبنان أمام مرحلة ما بعد اليونيفيل.. لماذا اختار ماكرون هذا التوقيت لزيارة بيروت؟",
+     "id": "hkb3k5I2r20",
+     "published": "2026-12-22T13:13:57+00:00",
+     "title": "British Maritime Authority: We have received a report of a maritime incident east of Khor Fakkan",
      "views": 7
     },
     {
      "embeddable": true,
-     "id": "oceSEayyvRs",
-     "published": "2026-12-22T12:34:22+00:00",
-     "title": "من جيوب المستهلكين إلى واجهات المتاجر.. كيف تكشف خسائر التجزئة أزمة الاقتصاد البريطاني؟",
+     "id": "mRHavCnu9z0",
+     "published": "2026-12-22T13:13:20+00:00",
+     "title": "Arab League: We reject any arrangements to separate Gaza from the West Bank",
      "views": 11
     },
     {
      "embeddable": true,
-     "id": "S12tCuwaSns",
-     "published": "2026-12-22T12:31:58+00:00",
-     "title": "من رهانات المستقبل إلى خسائر البورصات.. ماذا يحدث لأسهم الذكاء الاصطناعي؟",
-     "views": 4
+     "id": "8_-C1N4yG3w",
+     "published": "2026-12-22T13:10:15+00:00",
+     "title": "صدام كروي مرتقب في سان سيرو.. من يحسم لقب السوبر الإيطالي إنتر ميلان أم لاتسيو؟",
+     "views": 1
     },
     {
      "embeddable": true,
-     "id": "XH1wAyYnE2Q",
-     "published": "2026-12-22T12:14:51+00:00",
-     "title": "قبل انسحاب اليونيفيل من الجنوب.. لماذا يزور ماكرون لبنان؟",
-     "views": 20
+     "id": "_zeGrgGb34Y",
+     "published": "2026-12-22T12:47:35+00:00",
+     "title": "AI Bets Hit by Losses, Britain Faces Recession Specter, and Macron in Beirut | Al-Muraqib",
+     "views": 3
     }
    ],
    "host": null,
