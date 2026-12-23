@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-23T07:22:59Z",
+ "generatedAt": "2026-12-23T07:40:14Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1216,6 +1216,27 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "jA8BhlKbuN8",
+     "published": "2026-12-23",
+     "title": "أسهم شركات الرقائق تحت الضغط.. وواشنطن تشدد القيود",
+     "views": 8
+    },
+    {
+     "embeddable": true,
+     "id": "cYGEd0D8kjI",
+     "published": "2026-12-23",
+     "title": "كيف تتحرك سوق مسقط اليوم؟",
+     "views": 5
+    },
+    {
+     "embeddable": true,
+     "id": "MtLxpNF7Ak0",
+     "published": "2026-12-23",
+     "title": "\"طفل المستقبل الترفيهية\" يتصدر تداولات جلسة اليوم في بورصة الكويت.. و \"زين\" تدخل سوريا",
+     "views": 4
+    },
+    {
+     "embeddable": true,
      "id": "LdcIb6Oppic",
      "published": "2026-12-22T19:45:38+00:00",
      "title": "مع تألق الدولار.. الذهب يتجه لتسجيل أسوأ أداء سنوي منذ عام 2013",
@@ -1226,49 +1247,28 @@
      "id": "yExCgna0QMk",
      "published": "2026-12-22T19:00:22+00:00",
      "title": "هل الجيش اللبناني قادر على سد فجوة انسحاب اليونيفيل من جنوب البلاد؟",
-     "views": 109
+     "views": 122
     },
     {
      "embeddable": true,
      "id": "ey28lSJ7CbM",
      "published": "2026-12-22T18:30:08+00:00",
      "title": "هل تشهد أسهم شركات الرقائق الأميركية مزيداً من التقلبات خلال الفترة المقبلة؟",
-     "views": 87
+     "views": 100
     },
     {
      "embeddable": true,
      "id": "lvgS1ljx3XE",
      "published": "2026-12-22T18:15:13+00:00",
      "title": "هل تهبط البتكوين دون مستوى 40 ألف دولار؟",
-     "views": 86
+     "views": 93
     },
     {
      "embeddable": true,
      "id": "XdWKLPEzVl4",
      "published": "2026-12-22T18:00:05+00:00",
      "title": "هل نجح الاقتصاد المصري بتجاوز أزمة الجنيه؟",
-     "views": 201
-    },
-    {
-     "embeddable": true,
-     "id": "Im39Tfhw7V8",
-     "published": "2026-12-22T17:49:28+00:00",
-     "title": "اقتصاد أوروبا في 2026.. نمو هش وضغوط تضخمية متجددة",
-     "views": 246
-    },
-    {
-     "embeddable": true,
-     "id": "pCAhvUSNVQ0",
-     "published": "2026-12-22T17:45:03+00:00",
-     "title": "عند أي مستوى سعري يُنصح المستثمرون بالتخارج من الذهب؟",
-     "views": 1211
-    },
-    {
-     "embeddable": true,
-     "id": "YzSWETd06Zg",
-     "published": "2026-12-22T17:30:03+00:00",
-     "title": "العلامات التجارية المصرية نحو العالمية.. والسياحة تحقق أداءً يفوق التوقعات في 2026!",
-     "views": 209
+     "views": 202
     }
    ],
    "host": null,
@@ -1297,59 +1297,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "gEgh_ubyFC4",
-     "published": "2026-12-22T23:00:29+00:00",
-     "title": "واشنطن تحاصر شعبنا اقتصادياً  لتقويض سيادة كوبا",
-     "views": 314
+     "id": "wvU8BKxuH7c",
+     "published": "2026-12-23",
+     "title": "Saudi Real Estate Company buys 4 plots of land from \"ROSHN\" in Jeddah's \"MARAFY\" for 264 million ...",
+     "views": 3
     },
     {
      "embeddable": true,
-     "id": "7uGBTTSFX6M",
-     "published": "2026-12-22T22:00:53+00:00",
-     "title": "العالم يودّع 2026 برفع الفوائد.. والأسواق تنتظر مؤشر التضخم المفضل للفيدرالي لمعرفة اتجاهات 2027",
-     "views": 832
+     "id": "wvEjOgk2XgI",
+     "published": "2026-12-23",
+     "title": "Kuwait's Zain signs agreement to operate the second mobile network in Syria",
+     "views": 3
     },
     {
      "embeddable": true,
-     "id": "r6S1X149nB0",
-     "published": "2026-12-22T21:14:44+00:00",
-     "title": "زفاف بلا بشر",
-     "views": 1229
+     "id": "se7qdQbA43Y",
+     "published": "2026-12-23",
+     "title": "ما التوقعات الاستثمارية للأسواق الخليجية لعام 2027؟| المدير الأول للمحافظ في Azimut ME فيصل علي يجيب",
+     "views": null
     },
     {
      "embeddable": true,
-     "id": "_2CMmDmYu3c",
-     "published": "2026-12-22T21:00:31+00:00",
-     "title": "لا غرف شاغرة في كاراكاس",
-     "views": 322
+     "id": "mtaGT2ZQAYQ",
+     "published": "2026-12-23",
+     "title": "Mixed Opening for UAE Market Indices and Boursa Kuwait at the Start of Today's Session",
+     "views": 16
     },
     {
      "embeddable": true,
-     "id": "E2YKHj3xTzw",
-     "published": "2026-12-22T20:00:34+00:00",
-     "title": "نهاية شهر العسل بين Bitcoin ووول ستريت",
-     "views": 1104
+     "id": "mlxhn0ATXOI",
+     "published": "2026-12-23",
+     "title": "مديرة قسم الأبحاث في XTB كاثلين بروكس للعربية بيزنس: على الحكومات فرض ضوابط للذكاء الاصطناعي",
+     "views": 14
     },
     {
      "embeddable": true,
-     "id": "xI6-6zXBFiE",
-     "published": "2026-12-22T19:40:29+00:00",
-     "title": "أميركا تغلق أبوابها أمام السيارات الصينية حتى عام 2042",
-     "views": 2328
+     "id": "dQPwjc8V0j8",
+     "published": "2026-12-23",
+     "title": "عمومية \"إعمار للتطوير\" توافق على إضافة مادة للاستحواذ الاجباري على كامل أسهما",
+     "views": 1
     },
     {
      "embeddable": true,
-     "id": "92qa83hozoY",
-     "published": "2026-12-22T19:00:39+00:00",
-     "title": "من هي أغنى عائلة في العالم؟",
-     "views": 1208
+     "id": "bv4oikUDF1I",
+     "published": "2026-12-23",
+     "title": "هل وصلت أميركا لمنطقة حرجة تجاه السحب من المخزونات الاستراتيجية بعد انخفاضها لمستويات تاريخية؟",
+     "views": 13
     },
     {
      "embeddable": true,
-     "id": "WvBCaEND0e4",
-     "published": "2026-12-22T18:53:30+00:00",
-     "title": "أزمة الطاقة تدفع إيران إلى إغلاق ثالث خلال شهر",
-     "views": 288
+     "id": "ZlUEAcC_TkU",
+     "published": "2026-12-23",
+     "title": "Avalon Pharma Announces Signing of a One-Year Memorandum of Understanding with GennVax Egypt",
+     "views": 5
     }
    ],
    "host": null,
@@ -1543,28 +1543,28 @@
      "id": "3Lu34S_bUO0",
      "published": "2026-12-23T00:41:51+00:00",
      "title": "الكلاسيكو - هل موهبة إمام عاشور ظهرت منذ انتقاله للأهلي؟",
-     "views": 44
+     "views": 126
     },
     {
      "embeddable": true,
      "id": "CdF9i5urqQA",
      "published": "2026-12-23T00:40:58+00:00",
      "title": "الكلاسيكو - قيشو: مكسب ياسر ابراهيم مع النادي الأهلي على المدى البعيد",
-     "views": 293
+     "views": 370
     },
     {
      "embeddable": true,
      "id": "j5I0KMBhuLA",
      "published": "2026-12-23T00:40:18+00:00",
      "title": "الكلاسيكو – الهيستيري: على ضمانتي محمد شحاتة مكمل مع الزمالك لنهاية الموسم",
-     "views": 246
+     "views": 399
     },
     {
      "embeddable": true,
      "id": "xAW1-gXPTF8",
      "published": "2026-12-22T23:13:00+00:00",
      "title": "الكلاسيكو - الأهلي يرحب ببيع إمام عاشور للتعاون السعودي ويرفض الإعارة",
-     "views": 276
+     "views": 359
     },
     {
      "embeddable": true,
@@ -1578,21 +1578,21 @@
      "id": "1M9rPM3K3XM",
      "published": "2026-12-22T23:11:44+00:00",
      "title": "الكلاسيكو - الأهلي يجدد عقد محمد هاني 3 مواسم مقبلة",
-     "views": 107
+     "views": 150
     },
     {
      "embeddable": true,
      "id": "rqbXmi8XWUE",
      "published": "2026-12-22T23:11:28+00:00",
      "title": "الكلاسيكو - مع سهام صالح | الثلاثاء 22 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1115
+     "views": 1400
     },
     {
      "embeddable": true,
      "id": "JuoG8JV4NTk",
      "published": "2026-12-22T23:10:07+00:00",
      "title": "الكلاسيكو - لقاء محمود الهستيري وأحمد قيشو حول الأهلي والزمالك والسوبر",
-     "views": 1510
+     "views": 2300
     }
    ],
    "host": null,
@@ -2008,57 +2008,57 @@
      "embeddable": true,
      "id": "1Halxzotacs",
      "published": "2026-12-22T22:52:26+00:00",
-     "title": "انطلاق مؤتمر \" الأزهر وغرب أفريقيا رؤية مستقبلية فى عصر التحولات \"",
-     "views": 18
+     "title": "Al-Azhar and West Africa Conference Begins: A Future Vision in an Era of Transformation",
+     "views": 61
     },
     {
      "embeddable": true,
      "id": "vs3CJ6AJekk",
      "published": "2026-12-22T22:51:43+00:00",
-     "title": "الأمم المتحدة تتوقع بلوغ ظاهرة إل نينيو ذروتها فى يناير المقبل",
-     "views": 53
+     "title": "UN Predicts El Niño Phenomenon to Peak Next January",
+     "views": 103
     },
     {
      "embeddable": true,
      "id": "7RqBxs_jIKY",
      "published": "2026-12-22T22:48:20+00:00",
-     "title": "وكالات أممية تحذر من حدوث مجاعة فى 3 مناطق فى جنوب السودان بحلول مارس المقبل",
-     "views": 17
+     "title": "UN agencies warn of famine in 3 regions of South Sudan by next March",
+     "views": 21
     },
     {
      "embeddable": true,
      "id": "ZnKaX5W4F_Q",
      "published": "2026-12-22T22:46:10+00:00",
-     "title": "شركات مراقبة الملاحة البحرية تتهم إيران بالوقوف وراء الهجمات على ناقلات نفط فى مضيق هرمز",
-     "views": 23
+     "title": "Maritime surveillance companies accuse Iran of being behind the attacks on oil tankers in the Str...",
+     "views": 31
     },
     {
      "embeddable": true,
      "id": "FTKOnx9y6FY",
      "published": "2026-12-22T22:44:24+00:00",
-     "title": "د. حسام البقيعى : إيران تناور فى مضيق هرمز.. ولا فروق جوهرية مرتقبة بين آيزنكوت ونتنياهو",
-     "views": 21
+     "title": "Dr. Hossam Al-Baqi'i: Iran is maneuvering in the Strait of Hormuz.. and no fundamental difference...",
+     "views": 20
     },
     {
      "embeddable": true,
      "id": "lh6Wues-jXg",
      "published": "2026-12-22T22:38:40+00:00",
-     "title": "ماكرون يؤكد فى ختام زيارته لبيروت دعم فرنسا لسيادة لبنان وانتشار الجيش بالجنوب",
-     "views": 20
+     "title": "Macron, at the conclusion of his Beirut visit, affirms France's support for Lebanon's sovereignty...",
+     "views": 23
     },
     {
      "embeddable": true,
      "id": "O73pyqtKvww",
      "published": "2026-12-22T22:36:34+00:00",
-     "title": "العميد ناجى ملاعب :  تصعيد جنوب لبنان يضعف حزب الله وفرنسا تسعى لانسحاب متزامن",
-     "views": 46
+     "title": "Brigadier General Naji Malaeb: Escalation in South Lebanon Weakens Hezbollah, and France Seeks a ...",
+     "views": 48
     },
     {
      "embeddable": true,
      "id": "NB-Ag1WUlfc",
      "published": "2026-12-22T22:26:36+00:00",
-     "title": "د. عبد المهدى مطاوع : إعادة إعمار غزة يتطلب بنية تحتية وتداعيات خطيرة لتفكيك الأونروا",
-     "views": 15
+     "title": "Dr. Abdel Mahdi Mutawe: Gaza Reconstruction Requires Infrastructure and the Dangerous Repercussio...",
+     "views": 16
     }
    ],
    "host": null,
