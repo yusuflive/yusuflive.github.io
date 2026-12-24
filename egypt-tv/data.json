@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-24T05:30:17Z",
+ "generatedAt": "2026-12-24T07:40:25Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -2006,59 +2006,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "qJB65rMA668",
+     "published": "2026-12-24",
+     "title": "السفيرة نجلاء نجيب: تدشين خط مباشر يربط السويد بمصر والغردقة",
+     "views": 4
+    },
+    {
+     "embeddable": true,
+     "id": "kHDXqVDBY8c",
+     "published": "2026-12-24",
+     "title": "Launching the Second National Strategy for Human Rights: Safeguarding Citizen Dignity and Promoti...",
+     "views": 4
+    },
+    {
+     "embeddable": true,
+     "id": "eufWfjZzcxM",
+     "published": "2026-12-24",
+     "title": "Ahmed Saad El-Din: Mounir in the Hearts of Three Generations.. His Art Transcends Time and Language",
+     "views": 10
+    },
+    {
+     "embeddable": true,
+     "id": "IiwtIJ_tVUU",
+     "published": "2026-12-24",
+     "title": "تراجع جودة الهواء ، كيف نحمى صحتنا من تأثيرات التقلبات الجوية ؟ | هذا الصباح",
+     "views": null
+    },
+    {
+     "embeddable": true,
+     "id": "CWnJQGQ1lTI",
+     "published": "2026-12-24",
+     "title": "Digital Addiction and Its Impact on the Mental Health of Children and Adolescents | Science Talk",
+     "views": 4
+    },
+    {
+     "embeddable": true,
+     "id": "1GxuMLuTamI",
+     "published": "2026-12-24",
+     "title": "The Iran War in 2026: A Year of Confrontation and Regional Shifts | Today's Dialogue",
+     "views": 16
+    },
+    {
+     "embeddable": true,
      "id": "HMxv_CFR-dQ",
      "published": "2026-12-23T23:10:11+00:00",
-     "title": "وزارة الثقافة تعلن الفائزين فى المسابقة المعمارية لتمثيل مصر ببينالى فينيسيا الدولى للعمارة 2027",
-     "views": 32
+     "title": "Ministry of Culture Announces Winners of the Architectural Competition to Represent Egypt at the ...",
+     "views": 48
     },
     {
      "embeddable": true,
      "id": "t35hcna2qMA",
      "published": "2026-12-23T22:39:18+00:00",
-     "title": "د. عماد أبو الرب: مخاوف من استغلال الهدنة بين روسيا وأوكرانيا من قِبل أطراف لم تُؤَمِّنْ مصالحها",
-     "views": 26
-    },
-    {
-     "embeddable": true,
-     "id": "PEkNGW42h5Y",
-     "published": "2026-12-23T22:35:49+00:00",
-     "title": "فايز عباس: تصريحات آيزنكوت لا تكفى لردع الاعتداءات على العرب دون تدخل الشرطة والشاباك",
-     "views": 19
-    },
-    {
-     "embeddable": true,
-     "id": "D8feKb11NUU",
-     "published": "2026-12-23T22:33:20+00:00",
-     "title": "د. محمد العزبى: تراجع النفط يعكس انخفاض المخاطر بعد إشارات ترامب بعدم وجود خطط فورية ضد إيران",
-     "views": 25
-    },
-    {
-     "embeddable": true,
-     "id": "qmOgwmbTw1I",
-     "published": "2026-12-23T21:59:39+00:00",
-     "title": "الإخوان الإرهابية فى مواجهة أزمات متلاحقة بالخارج انقسامات داخلية وصراعات على القيادة | من القاهرة",
-     "views": 70
-    },
-    {
-     "embeddable": true,
-     "id": "RYa2hBjH5JY",
-     "published": "2026-12-23T21:46:12+00:00",
-     "title": "د. ميخائيل ماهر: أوروبا أدركت أن العمل الخيرى والخدمى للإخوان يغطى أجندة سياسية",
-     "views": 28
-    },
-    {
-     "embeddable": true,
-     "id": "DN9QnuMweLU",
-     "published": "2026-12-23T21:16:52+00:00",
-     "title": "سلام يدعو لاستفتاء شعبى حول حظر الأنشطة العسكرية لحزب الله | من القاهرة",
-     "views": 35
-    },
-    {
-     "embeddable": true,
-     "id": "1_vnCINBsjs",
-     "published": "2026-12-23T20:01:17+00:00",
-     "title": "تصاعد احتجاجات اليمين المتطرف فى إسرائيل ضد حكومة آيزنكوت | من ناحية أخرى",
-     "views": 177
+     "title": "Dr. Imad Abu Al-Rub: Fears that the Russia-Ukraine truce will be exploited by parties whose inter...",
+     "views": 32
     }
    ],
    "host": null,
