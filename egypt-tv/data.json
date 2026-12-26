@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-26T18:51:07Z",
+ "generatedAt": "2026-12-26T19:10:47Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1925,59 +1925,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "lciUCGkG8H8",
+     "published": "2026-12-26T18:57:13+00:00",
+     "title": "لماذا استأنفت روسيا ضرباتها على كييف فور انتهاء هدنة عيد الميلاد؟",
+     "views": 4
+    },
+    {
+     "embeddable": true,
+     "id": "8F2oamzaWjk",
+     "published": "2026-12-26T18:54:07+00:00",
+     "title": "Political Writer Peter Dickinson: Putin Is Not Interested in Ending the War in Ukraine at All",
+     "views": 8
+    },
+    {
+     "embeddable": true,
      "id": "P3g_EH39hfA",
      "published": "2026-12-26T18:45:27+00:00",
-     "title": "منال خليفة عضو حزب النهضة الفرنسي: المنافسة قوية بين أقصى اليسار وأقصى اليمين في فرنسا",
-     "views": 1
+     "title": "Manal Khalifeh, member of the French Renaissance Party: Fierce competition between the far-left a...",
+     "views": 14
     },
     {
      "embeddable": true,
      "id": "0i54ojp9CHg",
      "published": "2026-12-26T18:44:48+00:00",
-     "title": "الناشط الحقوقي خليل الماشطة: كل الفئات الاجتماعية في فرنسا لديها مطالب والسلطة الحالية",
-     "views": 2
+     "title": "Human Rights Activist Khalil Al-Mashata: All Social Groups in France Have Demands, and the Curren...",
+     "views": 15
     },
     {
      "embeddable": true,
      "id": "ZuIefFm62Ug",
      "published": "2026-12-26T18:28:53+00:00",
      "title": "إثيوبيا في قلب تطورات الحرب.. الجيش السوداني يعلن إحباط هجوم للدعم السريع",
-     "views": 64
+     "views": 104
     },
     {
      "embeddable": true,
      "id": "BRMvRlMhnJM",
      "published": "2026-12-26T18:27:33+00:00",
-     "title": "مستقبل الاقتصاد الأفريقي.. فرص النمو في مواجهة الضغوط والتحديات",
-     "views": 8
+     "title": "The Future of the African Economy: Growth Opportunities Amid Pressures and Challenges",
+     "views": 12
     },
     {
      "embeddable": true,
      "id": "bMr2uNcveeE",
      "published": "2026-12-26T18:17:19+00:00",
-     "title": "تحديات تواجه القارة الأفريقية.. هل تعكس توقعات نمو الاقتصاد بنسبة 4.30% واقعًا اقتصاديًا حقيقيًا؟",
-     "views": 6
+     "title": "Challenges Facing the African Continent: Does the 4.3% Economic Growth Forecast Reflect a True Ec...",
+     "views": 8
     },
     {
      "embeddable": true,
      "id": "_NKrWgBaZJI",
      "published": "2026-12-26T18:11:13+00:00",
-     "title": "عماد الدين حسين: ما يقوله مستشار رئيس الوزراء الإثيوبي مجموعة من الأكاذيب «التافهة»",
-     "views": 40
-    },
-    {
-     "embeddable": true,
-     "id": "FEhF8X8XxuY",
-     "published": "2026-12-26T18:09:26+00:00",
-     "title": "كيف تعزز الجماعات المتبنية لفكر داعش وبوكو حرام قدراتها في الساحل الأفريقي؟",
-     "views": 48
-    },
-    {
-     "embeddable": true,
-     "id": "1YEoVFWQcK4",
-     "published": "2026-12-26T17:59:58+00:00",
-     "title": "جلسة طارئة لمجلس السلم والأمن الأفريقي بطلب سوداني لمناقشة الهجوم الإثيوبي",
-     "views": 148
+     "title": "Emad El-Din Hussein: The Ethiopian Prime Minister’s Advisor is Spouting a Bunch of \"Pathetic\" Lies",
+     "views": 73
     }
    ],
    "host": null,
