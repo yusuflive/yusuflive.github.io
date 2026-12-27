@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-27T06:12:15Z",
+ "generatedAt": "2026-12-27T07:30:12Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1216,17 +1216,38 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "j1m4GWazI-M",
+     "published": "2026-12-27",
+     "title": "تراجع الأسعار الحقيقية للعقارات عالمياً..",
+     "views": 28
+    },
+    {
+     "embeddable": true,
+     "id": "TH6iHP-X3bc",
+     "published": "2026-12-27",
+     "title": "ثاني أفضل إغلاق سنوي في تاريخ بورصة عمّان وأعلى تداولات منذ 2010",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "NKEBsaD1eSQ",
+     "published": "2026-12-27",
+     "title": "لماذا قامت الكويت بتعديلات على ضريبة الدخل؟",
+     "views": 14
+    },
+    {
+     "embeddable": true,
      "id": "obBHUUU5Ea8",
      "published": "2026-12-26T10:00:12+00:00",
      "title": "🔘 \"الائتمان الممنوح  بالخارج يدعم نمو موجودات البنوك التجارية في قطر\"",
-     "views": 374
+     "views": 384
     },
     {
      "embeddable": true,
      "id": "tBxwKTPWURA",
      "published": "2026-12-26T09:00:12+00:00",
      "title": "وزارة البلديات والإسكان السعودية لـ CNBC عربية: نحن في المسار الصحيح لزيادة المعروض العقاري",
-     "views": 381
+     "views": 391
     },
     {
      "embeddable": true,
@@ -1240,7 +1261,7 @@
      "id": "wctq_vlgbyg",
      "published": "2026-12-25T17:00:21+00:00",
      "title": "إعادة إعمار دمشق.. ماذا للمالكين؟",
-     "views": 802
+     "views": 804
     },
     {
      "embeddable": true,
@@ -1248,27 +1269,6 @@
      "published": "2026-12-25T16:30:16+00:00",
      "title": "🔘 بورصة قطر.. كيف استفادت من صانع السوق في ظل الأوضاع الجيوسياسية بالمنطقة؟",
      "views": 348
-    },
-    {
-     "embeddable": true,
-     "id": "Jf43DLiLYwc",
-     "published": "2026-12-25T16:29:04+00:00",
-     "title": "حصاد 2026 | عام لم يترك الأسواق تلتقط أنفاسها",
-     "views": 456
-    },
-    {
-     "embeddable": true,
-     "id": "71u51QiAFVE",
-     "published": "2026-12-25T15:30:35+00:00",
-     "title": "هل تشهد عقارات الخليج تصحيحاً سعرياً؟",
-     "views": 359
-    },
-    {
-     "embeddable": true,
-     "id": "1PHoPQkR_u8",
-     "published": "2026-12-25T14:30:23+00:00",
-     "title": "🔘 السياحة في مصر.. أرقام تفوق التوقعات!",
-     "views": 247
     }
    ],
    "host": null,
@@ -1297,59 +1297,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "yfZbPHbgoUM",
+     "published": "2026-12-27",
+     "title": "آندي كريتشلو: أسعار النفط وصلت إلى ذروتها خلال عام 2026",
+     "views": 32
+    },
+    {
+     "embeddable": true,
+     "id": "wEmMD082Xik",
+     "published": "2026-12-27",
+     "title": "What are the chances of the \"Wall Street Rally\" continuing amidst the divergence in chip stocks a...",
+     "views": 33
+    },
+    {
+     "embeddable": true,
+     "id": "kCrxdu2mDGI",
+     "published": "2026-12-27",
+     "title": "لماذا يخشى الأفراد شراء الذهب رغم هبوط أسعاره؟",
+     "views": 83
+    },
+    {
+     "embeddable": true,
+     "id": "ZmEnPWrBpqY",
+     "published": "2026-12-27",
+     "title": "من 5600 إلى 2800 دولار.. لماذا يخشى الأفراد شراء الذهب؟",
+     "views": 16
+    },
+    {
+     "embeddable": true,
+     "id": "34hyuwPtkC4",
+     "published": "2026-12-27",
+     "title": "هل يستمر التباين بين المؤشرات في السوق الكويتية إلى العام المقبل؟",
+     "views": 2
+    },
+    {
+     "embeddable": true,
      "id": "oAOsQSbmZuM",
      "published": "2026-12-24T23:00:31+00:00",
-     "title": "2026 يطوي صفحات من تاريخ المال والاستثمار والصناعات الفاخرة",
-     "views": 2173
+     "title": "2026: Closing the Chapters of Finance, Investment, and Luxury History",
+     "views": 2100
     },
     {
      "embeddable": true,
      "id": "MJPopdtJ4AQ",
      "published": "2026-12-24T22:00:34+00:00",
-     "title": "كيف تتحول المشاعر إلى مليارات الدولارات؟",
-     "views": 654
+     "title": "How Do Emotions Turn Into Billions of Dollars?",
+     "views": 655
     },
     {
      "embeddable": true,
      "id": "x5KIbAN-buU",
      "published": "2026-12-24T21:00:38+00:00",
-     "title": "الذكاء الاصطناعي يصنع الثروات ويمحوها",
-     "views": 2918
-    },
-    {
-     "embeddable": true,
-     "id": "lys7VkK1UC8",
-     "published": "2026-12-24T20:01:46+00:00",
-     "title": "دول شمال أوروبا تحول الاستعداد للأزمات إلى مسؤولية اقتصادية ومجتمعية مشتركة",
-     "views": 341
-    },
-    {
-     "embeddable": true,
-     "id": "9Y8vWR2gF7s",
-     "published": "2026-12-24T19:01:09+00:00",
-     "title": "نهاية دورة بتكوين الرباعية وقواعدها القديمة تتهاوى",
-     "views": 2165
-    },
-    {
-     "embeddable": true,
-     "id": "hJUqJJmKiAw",
-     "published": "2026-12-24T18:00:32+00:00",
-     "title": "عملاق السيارات الياباني يبحث عن شريك",
-     "views": 14058
-    },
-    {
-     "embeddable": true,
-     "id": "0nZm1bmCZsw",
-     "published": "2026-12-24T17:00:46+00:00",
-     "title": "حكومات توصي بالاحتفاظ بالكاش.. ما سبب ذلك؟",
-     "views": 2075
-    },
-    {
-     "embeddable": true,
-     "id": "k7Uv5WtUklc",
-     "published": "2026-12-24T16:00:38+00:00",
-     "title": "إدارة الثروات تدخل عصر الأتمتة.. هل تسلم ثروتك لخوارزمية؟",
-     "views": 951
+     "title": "AI Creates and Destroys Wealth",
+     "views": 2900
     }
    ],
    "host": null,
@@ -1543,56 +1543,56 @@
      "id": "HZeOiJ4mZrw",
      "published": "2026-12-26T23:46:48+00:00",
      "title": "الكلاسيكو - محمد عبد الجليل: هشجع الزمالك أمام بيراميدز من أجل مصلحة الأهلي #shorts",
-     "views": 261
+     "views": 318
     },
     {
      "embeddable": true,
      "id": "CflUiNbHkOI",
      "published": "2026-12-26T23:46:21+00:00",
      "title": "الكلاسيكو - أمير عزمي مجاهد: على الورق بيراميدز أقوى.. لكن الزمالك بيعرف يلعب بيراميدز  #shorts",
-     "views": 413
+     "views": 514
     },
     {
      "embeddable": true,
      "id": "1vr5i-mCiSU",
      "published": "2026-12-26T23:46:10+00:00",
      "title": "الكلاسيكو - #باصي_لسهام ما هي توقعاتك لنتيجة مباراة الزمالك وبيراميدز في بطولة الدوري؟ #shorts",
-     "views": 261
+     "views": 303
     },
     {
      "embeddable": true,
      "id": "s_b4YmHyGK4",
      "published": "2026-12-26T23:45:37+00:00",
      "title": "الكلاسيكو - أمير عزمي مجاهد: أرفض انسحاب أي من القطبين في البطولات #shorts",
-     "views": 1290
+     "views": 1800
     },
     {
      "embeddable": true,
      "id": "bWLPX1d09Po",
      "published": "2026-12-26T23:45:19+00:00",
      "title": "الكلاسيكو - الزمالك دخل السوبر قبل كده بالكارت الذهبي.. مينفعش يتقال عليه كمالة عدد #shorts",
-     "views": 1064
+     "views": 1400
     },
     {
      "embeddable": true,
      "id": "QoanzJ6fOfI",
      "published": "2026-12-26T23:44:51+00:00",
      "title": "الكلاسيكو - الأهلي متحفظ على منح اتحاد الكرة رخصة المشاركة للزمالك رغم الديون اللي عليه #shorts",
-     "views": 365
+     "views": 492
     },
     {
      "embeddable": true,
      "id": "KgFcMn1yhQU",
      "published": "2026-12-26T23:44:17+00:00",
      "title": "الكلاسيكو - أسباب اعتذار الأهلي عن عدم المشاركة في السوبر #shorts",
-     "views": 605
+     "views": 898
     },
     {
      "embeddable": true,
      "id": "M6g6pJKeNAQ",
      "published": "2026-12-26T23:17:13+00:00",
      "title": "الكلاسيكو - مع سهام صالح | السبت 26 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1978
+     "views": 2400
     }
    ],
    "host": null,
@@ -2008,57 +2008,57 @@
      "embeddable": true,
      "id": "ga9GiOa6AMM",
      "published": "2026-12-26T22:36:55+00:00",
-     "title": "د. يوسف حسن : أراضي إثيوبيا تحولت إلى ظهير لهجمات المسيرات على السودان",
-     "views": 60
+     "title": "Dr. Yousif Hassan: Ethiopia's Territory Has Become a Staging Ground for Drone Attacks on Sudan",
+     "views": 110
     },
     {
      "embeddable": true,
      "id": "X9k48BE3fsY",
      "published": "2026-12-26T22:24:59+00:00",
-     "title": "د. رائد العزاوى : أزمات العراق سياسية وليست إثنية كما يروّج البعض",
-     "views": 34
+     "title": "Dr. Raed Al-Azzawi: Iraq's crises are political, not ethnic as some claim",
+     "views": 38
     },
     {
      "embeddable": true,
      "id": "bKTZ0cdVEfE",
      "published": "2026-12-26T22:23:39+00:00",
-     "title": "وفد عراقي في طهران لبحث ملفي ناقلات النفط وكتائب حزب الله | من القاهرة",
-     "views": 62
+     "title": "Iraqi Delegation in Tehran to Discuss Oil Tankers and Hezbollah Battalions Files | From Cairo",
+     "views": 116
     },
     {
      "embeddable": true,
      "id": "oqMEA22O1mw",
      "published": "2026-12-26T22:17:06+00:00",
-     "title": "د. محمد عبدالكريم : بيان أبي أحمد اعتراف ضمني بدعم ميليشيا الدعم السريع",
-     "views": 47
+     "title": "Dr. Mohamed Abdelkarim: Abiy Ahmed's statement is a tacit admission of support for the Rapid Supp...",
+     "views": 55
     },
     {
      "embeddable": true,
      "id": "xcRq61ggHhg",
      "published": "2026-12-26T22:15:46+00:00",
-     "title": "استمرار احتجاجات أنصار حزب الله تضع الحكومة والجيش اللبنانيين أمام اختبار جديد | من القاهرة",
-     "views": 101
+     "title": "Continued Hezbollah Protests Put the Lebanese Government and Army to a New Test | From Cairo",
+     "views": 123
     },
     {
      "embeddable": true,
      "id": "xC6jfmlbm2M",
      "published": "2026-12-26T22:09:49+00:00",
-     "title": "العميد . د. تقى الدين التنير : لبنان يواجه معادلة «دويلا مقابل دولة» وتوتراً متصاعداً",
-     "views": 71
+     "title": "Brig. Gen. Dr. Taki Al-Din Al-Tanir: Lebanon Faces a \"State Within a State\" Equation and Escalati...",
+     "views": 99
     },
     {
      "embeddable": true,
      "id": "-G6JKohI_S0",
      "published": "2026-12-26T22:02:38+00:00",
-     "title": "م. على حمزة : تشغيل المصانع المتوقفة أولوية لدعم الصعيد وخفض البطالة",
-     "views": 45
+     "title": "Eng. Ali Hamza: Restarting Idle Factories Is a Priority to Support Upper Egypt and Reduce Unemplo...",
+     "views": 68
     },
     {
      "embeddable": true,
      "id": "tG5WQNmicOU",
      "published": "2026-12-26T21:53:54+00:00",
      "title": "الجيش الإسرائيلى يستهدف رئيس أركان حزب الله بلال أبو عيسى بغارة جوية فى منطقة جبل لبنان",
-     "views": 192
+     "views": 287
     }
    ],
    "host": null,
