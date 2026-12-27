@@ -210,9 +210,13 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-27T00:58:46Z",
+ "generatedAt": "2026-12-27T01:30:44Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
+  {
+   "show": "elhekaya",
+   "video": "cvg0YQgQWFw"
+  },
   {
    "show": "elhekaya",
    "video": "44rMTvMwCm8"
@@ -239,19 +243,15 @@
   },
   {
    "show": "elhekaya",
+   "video": "EHUZtyrff_k"
+  },
+  {
+   "show": "elhekaya",
    "video": "XmAOE-KG2MU"
   },
   {
    "show": "elhekaya",
-   "video": "EHUZtyrff_k"
-  },
-  {
-   "show": "ma3kom",
-   "video": "jDU-cnnBICo"
-  },
-  {
-   "show": "ma3kom",
-   "video": "AoWy6rMZXew"
+   "video": "OM17Zd-CgKE"
   }
  ],
  "shows": [
@@ -262,57 +262,57 @@
      "embeddable": true,
      "id": "5K-qYQg9IZQ",
      "published": "2026-12-26T22:35:44+00:00",
-     "title": "هل الارقام في برنامج التحول الاقتصادي قابلة للتحقيق زي أرقام الديون؟ .. د. محمود محي الدين يكشف",
-     "views": 5143
+     "title": "Are the figures in the economic transformation program achievable, like the debt figures? .. Dr. ...",
+     "views": 7842
     },
     {
      "embeddable": true,
      "id": "EHUZtyrff_k",
      "published": "2026-12-26T21:46:31+00:00",
-     "title": "الاشتراك من ١٨:٢٩ جنيه في منظومة سلامتك.. د. حسام عبدالغفار المتحدث بإسم الصحة يكشف تفاصيل هامة",
-     "views": 8331
+     "title": "Subscription starts at 18–29 EGP for the Salamtak system.. Ministry of Health Spokesperson Dr. Ho...",
+     "views": 10314
     },
     {
      "embeddable": true,
      "id": "OM17Zd-CgKE",
      "published": "2026-12-26T21:43:01+00:00",
-     "title": "وفاة امرأتين وإصابة 24 بشظايا صاروخ بالرياض..العميد المتقاعد فيصل الحمد الخبير العسكري يوضح التفاصيل",
-     "views": 7476
-    },
-    {
-     "embeddable": true,
-     "id": "TdSBqpy3t-s",
-     "published": "2026-12-26T21:15:05+00:00",
-     "title": "العميد متقاعد فيصل الحمد الخبير العسكري يكشف تفاصيل الهجوم الحوثي على الرياض",
-     "views": 34
+     "title": "Two Women Killed and 24 Injured by Missile Debris in Riyadh.. Retired Brigadier General Faisal Al...",
+     "views": 9593
     },
     {
      "embeddable": true,
      "id": "XmAOE-KG2MU",
      "published": "2026-12-22T14:19:31+00:00",
-     "title": "وداعا محمد منير.. رحلة صوت سكن قلوبنا من أسوان لآخر العمر",
-     "views": 9388
+     "title": "Farewell Mohamed Mounir.. The journey of a voice that lived in our hearts from Aswan for a lifetime",
+     "views": 9596
     },
     {
      "embeddable": true,
      "id": "rfadg3duHYY",
      "published": "2026-12-22T00:01:06+00:00",
-     "title": "الفنان أمير عيد ينعي الكينج محمد منير: مفيش حد شبهه.. مُجدد و متمرد على السائد واتكلم عن كل حاجة",
+     "title": "Artist Amir Eid mourns 'The King' Mohamed Mounir: There’s no one like him.. A visionary and a reb...",
      "views": 43639
     },
     {
      "embeddable": true,
      "id": "RBdG3a0nTZo",
      "published": "2026-12-21T23:03:19+00:00",
-     "title": "تعليق تامر حسني عن مواقف الكينج وطارق الشناوي يحسم جدل تكريم الفنان الراحل",
-     "views": 57913
+     "title": "Tamer Hosny’s comments on The King’s stances, and Tarek El-Shennawy settles the controversy over ...",
+     "views": 57954
     },
     {
      "embeddable": true,
      "id": "44rMTvMwCm8",
      "published": "2026-12-21T22:28:28+00:00",
-     "title": "تامر حسني: محمد منير وقف جنبي وانا صغير  ووقف جنبي في حفلة وجبر بخاطري وانا ماحدش يعرفني",
-     "views": 74882
+     "title": "Tamer Hosny: Mohamed Mounir supported me when I was young, stood by me at a concert, and uplifted...",
+     "views": 74957
+    },
+    {
+     "embeddable": true,
+     "id": "cvg0YQgQWFw",
+     "published": "2026-12-21T21:15:42+00:00",
+     "title": "Amr Diab mourns his friend The King Mounir: He was my idol since I was in Port Said. Very saddene...",
+     "views": 504926
     }
    ],
    "host": "عمرو أديب",
@@ -425,14 +425,14 @@
      "id": "5UIYsOuX5go",
      "published": "2026-12-15T03:42:59+00:00",
      "title": "أحمد موسى منفعلا عن الهواء: هو مين اللي عمل كدا في البلد ..فاكرين ولاناسيين#Shorts",
-     "views": 21608
+     "views": 21675
     },
     {
      "embeddable": true,
      "id": "8HZDwhfyIzw",
      "published": "2026-12-15T03:42:43+00:00",
      "title": "أحمد موسى: رئيس الجمهورية شايف كل حاجه في البلد..منسمعش للى عاوزين يخربوا في البلد#Shorts",
-     "views": 6218
+     "views": 6248
     },
     {
      "embeddable": true,
@@ -446,7 +446,7 @@
      "id": "qy3feIPY3Gs",
      "published": "2026-12-15T03:42:14+00:00",
      "title": "على مسئوليتي - أحمد موسى: لابد من شرح خارطة طريق لموقف اللاجئين في مصر#Shorts",
-     "views": 5411
+     "views": 5429
     },
     {
      "embeddable": true,
@@ -590,7 +590,7 @@
      "id": "pNJOYPNh888",
      "published": "2026-12-24T23:33:23+00:00",
      "title": "مساء dmc - د. فخري الفقي: القطاع الخاص في المجال الصناعي هو القادر على لعب هذا الدور👇",
-     "views": 471
+     "views": 475
     },
     {
      "embeddable": true,
@@ -604,7 +604,7 @@
      "id": "48ozCvqTh24",
      "published": "2026-12-24T23:29:11+00:00",
      "title": "مساء dmc | \"المصريين اتكلموا في إيه خلال 2026؟\" | الخميس 24/12/2026| الحلقة الكاملة",
-     "views": 6325
+     "views": 6369
     },
     {
      "embeddable": true,
@@ -625,7 +625,7 @@
      "id": "mGLcbkRFQcw",
      "published": "2026-12-24T23:23:02+00:00",
      "title": "مساء dmc - البرنامج الوطني للتحول الاقتصادي \"2027-2030\"",
-     "views": 5206
+     "views": 5230
     },
     {
      "embeddable": true,
@@ -666,7 +666,7 @@
      "id": "7APNFdAAdmw",
      "published": "2026-12-26T19:31:34+00:00",
      "title": "الحياة اليوم | لبنى عسل | السبت 26 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 287
+     "views": 322
     },
     {
      "embeddable": true,
@@ -680,7 +680,7 @@
      "id": "o0uhUiBEhH4",
      "published": "2026-12-23T20:13:07+00:00",
      "title": "تغطية خاصة | محمد شردي | الأربعاء 23 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1015
+     "views": 1020
     },
     {
      "embeddable": true,
@@ -832,14 +832,14 @@
      "id": "AoWy6rMZXew",
      "published": "2026-12-25T21:35:13+00:00",
      "title": "الدكتور كريم أبو المجد رائد زراعة الأمعاء العالمي في \"معكم منى الشاذلي\" - الحلقة الكاملة",
-     "views": 8117
+     "views": 8257
     },
     {
      "embeddable": true,
      "id": "xxHKrHXKSl8",
      "published": "2026-12-25T21:30:02+00:00",
      "title": "لو انت فوق ال ٤٠ سنة روح اطمن على نفسك",
-     "views": 2440
+     "views": 2465
     },
     {
      "embeddable": true,
@@ -853,7 +853,7 @@
      "id": "RvzlVlsSPko",
      "published": "2026-12-25T21:20:00+00:00",
      "title": "اطفال حياتهم متوقفة على عملية زراعة أعضاء",
-     "views": 2052
+     "views": 2077
     },
     {
      "embeddable": true,
@@ -867,14 +867,14 @@
      "id": "AwMpNik091s",
      "published": "2026-12-25T21:10:36+00:00",
      "title": "اصعب عملية عملها الجراح العالمي د كريم ابو المجد",
-     "views": 3141
+     "views": 3186
     },
     {
      "embeddable": true,
      "id": "jDU-cnnBICo",
      "published": "2026-12-25T21:05:37+00:00",
      "title": "الوحيد في العالم اللي يقدر يعمل العملية دي مصري 🇪🇬 زرع ٧ أعضاء في عملية واحدة! د كريم ابو المجد",
-     "views": 8275
+     "views": 8398
     },
     {
      "embeddable": true,
@@ -910,56 +910,56 @@
      "embeddable": true,
      "id": "__Zknr4_OCc",
      "published": "2026-12-21T17:19:30+00:00",
-     "title": "صنع في مصر.. حلقة خاصة لدعم الصناعة المصرية مع صاحبة السعادة - الحلقة الكاملة 20/12/2026",
+     "title": "Made in Egypt.. A Special Episode Supporting Egyptian Industry with Her Excellency - Full Episode...",
      "views": 2432
     },
     {
      "embeddable": true,
      "id": "ESJCHZQOVKo",
      "published": "2026-12-21T00:19:23+00:00",
-     "title": "\"مترو ماركت\" حقق المعادلة الصعبة ووفر كل المنتجات اللي ممكن يحتاجها المستهلك في مكان واحد 😍💪",
+     "title": "Metro Market has cracked the code and provided every product a consumer could need all in one pla...",
      "views": 2122
     },
     {
      "embeddable": true,
      "id": "olyEfQBUm_Q",
      "published": "2026-12-21T00:16:54+00:00",
-     "title": "قدروا يعملوا منتجات غذائية مصرية بنفس جودة المنتجات الأوروبية.. حكاية نجاح وتطور شركة \"فن داي\"  😍🇪🇬",
+     "title": "They managed to create Egyptian food products with the same quality as European ones... The succe...",
      "views": 1062
     },
     {
      "embeddable": true,
      "id": "b-1p2agdUP8",
      "published": "2026-12-21T00:16:39+00:00",
-     "title": "إزاي شركة \"ECC\" لمستحضرات التجميل قدرت تلتزم بالمواصفات العالمية رغم التحديات اللي واجهوها 😍",
+     "title": "How ECC Cosmetics Met International Standards Despite the Challenges They Faced 😍",
      "views": 682
     },
     {
      "embeddable": true,
      "id": "WG8eg5tIA4A",
      "published": "2026-12-21T00:14:06+00:00",
-     "title": "\"روز كيدز\" علامة تجارية مصرية متخصصة في صناعة وتوزيع ملابس الأطفال.. قدروا يواكبوا الموضة العالمية",
+     "title": "\"Rose Kids\" is an Egyptian brand specializing in manufacturing and distributing children's clothi...",
      "views": 775
     },
     {
      "embeddable": true,
      "id": "GrpYTi0H4nk",
      "published": "2026-12-21T00:12:22+00:00",
-     "title": "ملابس أطفال تجمع بين أحدث صيحات الموضة العالمية وخامات بتنافس المنتجات العالمية بأسعار تناسب الجميع",
+     "title": "Children's clothing combining the latest global fashion trends with quality materials that rival ...",
      "views": 359
     },
     {
      "embeddable": true,
      "id": "oPSNSwCRiwc",
      "published": "2026-12-21T00:09:39+00:00",
-     "title": "#صاحبة_السعادة قررت تجرّب المنتجات الغذاية لشركة \"فن داي\".. تعالوا نشوف رأيها كان إيه 😋😍",
+     "title": "#Sahbet_AlSaada decided to try the food products from \"Fun Day\".. Let’s see what her opinion was 😋😍",
      "views": 1055
     },
     {
      "embeddable": true,
      "id": "QA_FZ_oiTA0",
      "published": "2026-12-21T00:07:10+00:00",
-     "title": "اللحمة هناك بتتدلّع 😉🥩.. وده سر الطعم المميز اللي بنلاقيه في لحمة \"مترو ماركت\" اللذيذة 😋",
+     "title": "The meat there is treated like royalty 😉🥩.. and that's the secret behind the unique taste we find...",
      "views": 1379
     }
    ],
@@ -987,34 +987,6 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "aqt6DS_G7eM",
-     "published": "2026-12-21T10:00:00+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - كاملة",
-     "views": 630
-    },
-    {
-     "embeddable": true,
-     "id": "ZExrXC82zVY",
-     "published": "2026-12-20T22:10:05+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - الجزء 3",
-     "views": 336
-    },
-    {
-     "embeddable": true,
-     "id": "ODzjZW2ZuXk",
-     "published": "2026-12-20T22:09:10+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - الجزء 2",
-     "views": 424
-    },
-    {
-     "embeddable": true,
-     "id": "hx_pnhLaiAo",
-     "published": "2026-12-20T20:49:57+00:00",
-     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 457 - الجزء 1",
-     "views": 209
-    },
-    {
-     "embeddable": true,
      "id": "Zeb78DC_T8I",
      "published": "2026-11-30T22:41:01+00:00",
      "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 452 - كاملة",
@@ -1025,7 +997,7 @@
      "id": "GDNt3DyMLg4",
      "published": "2026-11-23",
      "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 449 - كاملة",
-     "views": 775
+     "views": 778
     },
     {
      "embeddable": true,
@@ -1062,56 +1034,56 @@
      "embeddable": true,
      "id": "VyO56YUeMDw",
      "published": "2026-12-26T16:07:22+00:00",
-     "title": "حوار مع المخرج حامد سعيد عن الفن وذكرياته مع محمد منير وكواليس لا يعرفها الجمهور في\"الستات\" | كاملة",
-     "views": 360
+     "title": "A Conversation with Director Hamed Saeed About Art, His Memories with Mohamed Mounir, and Behind-...",
+     "views": 372
     },
     {
      "embeddable": true,
      "id": "Ek9PPjc4x8Q",
      "published": "2026-12-26T15:17:27+00:00",
-     "title": "فيلم عن منير اختفى! إزاي فيلم \"لحظة حنين للزمان والمكان\" عن الكينج لقوه بعد ما كان ضايع!",
+     "title": "A Mounir film has disappeared! How they recovered \"A Moment of Nostalgia for Time and Place,\" the...",
      "views": 190
     },
     {
      "embeddable": true,
      "id": "9GdbdaN8Auc",
      "published": "2026-12-26T15:12:49+00:00",
-     "title": "تأثر الشاعرة الكبيرة كوثر مصطفى وهي بتتكلم عن علاقتها بالكينج محمد منير",
+     "title": "Renowned Poet Kawthar Mustafa Gets Emotional Discussing Her Relationship with \"The King\" Mohamed ...",
      "views": 167
     },
     {
      "embeddable": true,
      "id": "pIcjoyXMqV4",
      "published": "2026-12-26T15:08:35+00:00",
-     "title": "عن سيرة الكينج محمد منير.. تفاصيل حصرية لأول مرة هنعرفها عن فيلم  \"لحظة حنين للزمان والمكان\"",
+     "title": "The Life of \"The King\" Mohamed Mounir.. Exclusive Details Revealed for the First Time About the F...",
      "views": 122
     },
     {
      "embeddable": true,
      "id": "HoLtYBDnoFw",
      "published": "2026-12-26T14:52:47+00:00",
-     "title": "الستات مايعرفوش يكدبوا | \"يهمني الإنسان\".. تفاصيل احتفال وزارة الثقافة بالكينج محمد منير",
-     "views": 158
+     "title": "Women Never Lie | \"The Person Matters to Me\".. Details of the Ministry of Culture's Celebration f...",
+     "views": 179
     },
     {
      "embeddable": true,
      "id": "msxq_IzhOoU",
      "published": "2026-12-26T14:50:52+00:00",
-     "title": "كواليس فيلم \"لحظة حنين للزمان والمكان\" عن الكينج اللي اتعمل في التسعينيات، ورد فعل منير على فكرته!",
+     "title": "Behind-the-scenes of the \"A Moment of Nostalgia for Time and Place\" documentary about The King fi...",
      "views": 107
     },
     {
      "embeddable": true,
      "id": "Ti2QNXZmSRU",
      "published": "2026-12-26T14:15:54+00:00",
-     "title": "سألنا الناس في الشارع مين الشخصية اللي أثرت فيك في 2026 وردودهم كانت كلها مشاعر جميلة",
+     "title": "We asked people on the street who influenced them most in 2026, and their responses were filled w...",
      "views": 75
     },
     {
      "embeddable": true,
      "id": "5EwXKUkZ3PI",
      "published": "2026-12-26T14:12:37+00:00",
-     "title": "\"مين الشخص اللي انت عايزه يكمل معاك في السنة الجديدة؟\".. الله على جمال وحب وطيبة قلوب المصريين",
+     "title": "\"Who is the one person you want to have with you in the New Year?\".. The beauty, love, and kindne...",
      "views": 146
     }
    ],
@@ -1142,7 +1114,7 @@
      "id": "2Z-8yKJJQuQ",
      "published": "2026-12-26T22:55:57+00:00",
      "title": "دموع واعترافات الكينج لأول مرة  | الصورة |  السبت 26 ديسمبر 2026",
-     "views": 136
+     "views": 205
     },
     {
      "embeddable": true,
@@ -1170,21 +1142,21 @@
      "id": "FaeH3k48W40",
      "published": "2026-12-26T21:29:15+00:00",
      "title": "رسالة مؤثرة من محمد منير لـ شيرين وأنغام ونصيحة صادمة للشباب عن الفلوس ويعلن عن مفاجأة إحنا المصاروة",
-     "views": 95
+     "views": 111
     },
     {
      "embeddable": true,
      "id": "jhBaMND6aBk",
      "published": "2026-12-26T21:21:25+00:00",
      "title": "قرار بمنع أصالة وجنات من العمل أو الغناء في مصرلحين الانتهاء من تحقيقات نقابة المهن الموسيقية معهما",
-     "views": 1887
+     "views": 2282
     },
     {
      "embeddable": true,
      "id": "m6CFhzEkq30",
      "published": "2026-12-26T20:47:44+00:00",
      "title": "منير يكشف مفاجأة ديو ويجز ورأيه بالمهرجانات، وكواليس \"إزاي\" في 25 يناير وعقده الغريب.",
-     "views": 195
+     "views": 200
     },
     {
      "embeddable": true,
@@ -1465,56 +1437,56 @@
      "embeddable": true,
      "id": "I8Co8TOF1fY",
      "published": "2026-12-27T00:45:54+00:00",
-     "title": "محافظ الدقهلية يوجه بتقديم الرعاية الكاملة وصرف التعويضات لأسرة سائق القطار المتوفى في حادث الطويلة",
-     "views": 12
+     "title": "Dakahlia Governor Directs Full Care and Compensation for the Family of the Train Driver Deceased ...",
+     "views": 36
     },
     {
      "embeddable": true,
      "id": "dpCXqyjezGs",
      "published": "2026-12-27T00:45:22+00:00",
-     "title": "موجز أخبار الـ2 صباحا مع محمد أنصاري",
-     "views": 11
+     "title": "2 AM News Brief with Mohamed Ansari",
+     "views": 25
     },
     {
      "embeddable": true,
      "id": "NaHdV7htCdg",
      "published": "2026-12-26T23:11:36+00:00",
-     "title": "مقتل 20 امرأة في ثاني تدافع خلال توزيع طعام بمناسبة عيد الميلاد في نيجيريا",
-     "views": 34
+     "title": "20 women killed in second food distribution stampede during Christmas in Nigeria",
+     "views": 74
     },
     {
      "embeddable": true,
      "id": "Gn_9OUzXL6Q",
      "published": "2026-12-26T23:11:27+00:00",
-     "title": "قاليباف: الجمهوريون والديمقراطيون لا يزالون يسعون لتغيير النظام في إيران",
+     "title": "Ghalibaf: Republicans and Democrats Are Still Seeking Regime Change in Iran",
      "views": 21
     },
     {
      "embeddable": true,
      "id": "T-m6zAGeHus",
      "published": "2026-12-26T23:10:41+00:00",
-     "title": "مراسلنا من الدقهلية يرصد تفاصيل حادث تصادم قطارين بمحطة السكة الحديد بقرية الطويلة",
-     "views": 359
+     "title": "Our reporter from Dakahlia reports on the details of the two-train collision at the Al-Tawila vil...",
+     "views": 707
     },
     {
      "embeddable": true,
      "id": "L6iJi7cVWGA",
      "published": "2026-12-26T23:10:20+00:00",
-     "title": "محافظ الدقهلية يتابع حادث تصادم قطارين بمحطة الطويلة",
-     "views": 320
+     "title": "Dakahlia Governor oversees the train collision incident at Al-Tawila station",
+     "views": 549
     },
     {
      "embeddable": true,
      "id": "47EtgN7ScFI",
      "published": "2026-12-26T23:10:01+00:00",
-     "title": "محافظ البحيرة توجه بسرعة إنهاء إجراءات صرف التعويضات والإعانات العاجلة لأسر ضحايا حادث العمالة",
+     "title": "Beheira Governor Orders Expedited Disbursement of Compensation and Emergency Aid for Families of ...",
      "views": 22
     },
     {
      "embeddable": true,
      "id": "9t4B8W72Fsc",
      "published": "2026-12-26T23:08:56+00:00",
-     "title": "زيلنسكي يحذر من هجوم روسي واسع قبل رأس النسة ويتهم موسكو باستهداف البنية التحتية الأوكرانية",
+     "title": "Zelenskyy warns of a large-scale Russian attack before New Year's and accuses Moscow of targeting...",
      "views": 9
     }
    ],
@@ -1619,22 +1591,22 @@
      "embeddable": true,
      "id": "dU6kL35moC0",
      "published": "2026-12-26T21:24:19+00:00",
-     "title": "غزة تواجه تداعيات المنخفض الجوي.. اللجنة المصرية توسع جهود الإغاثة وتحدد أولويات التعافي",
-     "views": 160
+     "title": "103 REP Recovery Priorities",
+     "views": 194
     },
     {
      "embeddable": true,
      "id": "J8dG-R9zdW4",
      "published": "2026-12-26T21:23:05+00:00",
-     "title": "إنقاذ وإيواء الأسر النازحة.. اللجنة المصرية تكثف تدخلاتها لمواجهة خطر السيول في غزة",
-     "views": 143
+     "title": "102 REP Protecting the Camps",
+     "views": 159
     },
     {
      "embeddable": true,
      "id": "s3EpTp13FPU",
      "published": "2026-12-26T21:21:58+00:00",
-     "title": "الحرب الإيرانية تربك السياحة العلاجية.. تعطل الرحلات يؤجل سفر المرضى ويضغط على المستشفيات العالمية",
-     "views": 169
+     "title": "65 REP sya7a 3elagya",
+     "views": 193
     },
     {
      "embeddable": true,
@@ -1647,29 +1619,29 @@
      "embeddable": true,
      "id": "yTQ7jvwpZVM",
      "published": "2026-12-26T20:19:22+00:00",
-     "title": "مواهب قرآنية وأصوات تخطف القلوب في حلقة جديدة من \" دولة التلاوة \"",
-     "views": 2711
+     "title": "Quranic Talents and Heart-Touching Voices in a New Episode of \"Dawlat Al-Tilawa\"",
+     "views": 2826
     },
     {
      "embeddable": true,
      "id": "625j3POnYsA",
      "published": "2026-12-26T20:00:08+00:00",
-     "title": "اللحظة الفارقة.. درجة استثنائية من د. طه عبد الوهاب، وخروج غير متوقع لصوت ترك بصمة في قلوبنا",
-     "views": 3940
+     "title": "The Decisive Moment.. An Exceptional Score from Dr. Taha Abdel-Wahab, and an Unexpected Exit of a...",
+     "views": 4291
     },
     {
      "embeddable": true,
      "id": "YpL7PrD-K68",
      "published": "2026-12-26T19:50:28+00:00",
-     "title": "دولة التلاوة | حالة من الجمال حرام تفوتك! الحسين والحسن بركات متعونا بأشهر تترات إذاعة القرآن الكريم",
-     "views": 18293
+     "title": "The Realm of Recitation | A state of beauty you can't afford to miss! Al-Hussein and Al-Hassan Ba...",
+     "views": 19866
     },
     {
      "embeddable": true,
      "id": "pFX7o12FUYg",
      "published": "2026-12-26T19:45:35+00:00",
-     "title": "دولة التلاوة | \"الله يسامحكم مش عارفين هنعمل إيه!\" إتقان وتمكن الحسين بركات وعلي ياسين التهامي",
-     "views": 1376
+     "title": "The Realm of Recitation | \"May God forgive you, we don't know what to do [after this]!\" Mastery a...",
+     "views": 1423
     }
    ],
    "host": null,
@@ -1694,59 +1666,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "ek2980enbso",
+     "published": "2026-12-27T00:58:11+00:00",
+     "title": "الكابتن | الأهلي يعتذر عن عدم المشاركة في السوبر المصري | السبت 26/12/2026 | الحلقة الكاملة",
+     "views": 136
+    },
+    {
+     "embeddable": true,
      "id": "oNRh0o5Q798",
      "published": "2026-12-27T00:51:52+00:00",
      "title": "الكابتن - لقاء خاص مع النقاد الرياضيين أحمد كانو وماهر غريب وعلاء عزت ومحمد جمال في ضيافة أحمد حسن",
-     "views": 34
+     "views": 270
     },
     {
      "embeddable": true,
      "id": "bpKCaBLTt2g",
      "published": "2026-12-27T00:24:01+00:00",
      "title": "الكابتن - ماهر غريب : أنا قادر على تحمل أي انتقادات مقابل تقديم عملي",
-     "views": 73
+     "views": 100
     },
     {
      "embeddable": true,
      "id": "9iRjwq70eL0",
      "published": "2026-12-27T00:22:44+00:00",
-     "title": "الكابتن - محمد جمال: الأهلي والزمالك يستخدمان ذريعة الحقوق لغلق صفحات المنتقدين",
-     "views": 49
+     "title": "El Captain - Mohamed Gamal: Al Ahly and Zamalek use copyright claims as a pretext to shut down cr...",
+     "views": 89
     },
     {
      "embeddable": true,
      "id": "aMVWOkCMFA8",
      "published": "2026-12-27T00:20:41+00:00",
-     "title": "الكابتن - علاء عزت: كنت سأتفهم موقف الزمالك من حقوقه إذا فعل ذلك منذ تولي المسؤولية",
-     "views": 66
+     "title": "El Captain - Alaa Ezzat: I would have understood Zamalek's stance on their rights if they had act...",
+     "views": 95
     },
     {
      "embeddable": true,
      "id": "Z244kh3C2sw",
      "published": "2026-12-27T00:20:07+00:00",
-     "title": "الكابتن - الأهلي يعتذر عن عدم المشاركة في السوبر المصري",
-     "views": 235
+     "title": "The Captain - Al Ahly withdraws from the Egyptian Super Cup",
+     "views": 326
     },
     {
      "embeddable": true,
      "id": "DOHlMPZjA-4",
      "published": "2026-12-27T00:15:08+00:00",
-     "title": "الكابتن - الزمالك يتقدم باستئناف ضد عقوبات رابطة الأندية بعد مباراة طلائع الجيش",
-     "views": 17
+     "title": "El Captain - Zamalek files an appeal against the Clubs Association's sanctions after the Tala'ea ...",
+     "views": 22
     },
     {
      "embeddable": true,
      "id": "mXyxN04Oz6I",
      "published": "2026-12-26T22:00:36+00:00",
-     "title": "إنت طالع طويل كدا لمين؟.. فدوي بتعاكس اخو جوزها على السلم - البرنس",
-     "views": 2831
-    },
-    {
-     "embeddable": true,
-     "id": "ak2v8MCj4HY",
-     "published": "2026-12-26T21:00:05+00:00",
-     "title": "أبوها صمم يرجع الشبكة في نفس اليوم..والبت منهاره من العياط - البرنس",
-     "views": 1540
+     "title": "Who do you take after to be this tall?.. Fadwa flirts with her brother-in-law on the stairs - El ...",
+     "views": 3452
     }
    ],
    "host": null,
@@ -1774,56 +1746,56 @@
      "id": "jUjeahCsi10",
      "published": "2026-12-27T00:22:40+00:00",
      "title": "\"تصادم قطارين بالدقهلية\".. رحيل مساعد قائد قطار وإصـ.ابة راكب",
-     "views": 40
+     "views": 77
     },
     {
      "embeddable": true,
      "id": "fyr4UGi6Nic",
      "published": "2026-12-26T23:03:39+00:00",
      "title": "تصـ ادم قطارين في الدقهلية    مصر مساعد قائد قطار وإصابة راكب",
-     "views": 392
+     "views": 597
     },
     {
      "embeddable": true,
      "id": "L6QCAWyQZp8",
      "published": "2026-12-26T22:09:42+00:00",
      "title": "تعليق أسرة الفتاة ضحية مصر بالرياض رانيا جاد وزوجها:\"ربنا يرحمها ويشفي زوجها ويحفظ اولادها\"",
-     "views": 648
+     "views": 1027
     },
     {
      "embeddable": true,
      "id": "NwDukdKR15I",
      "published": "2026-12-26T21:00:27+00:00",
      "title": "أول إجازة رسمية بالعام الجديد | تفاصيل",
-     "views": 2389
+     "views": 2829
     },
     {
      "embeddable": true,
      "id": "B8WkGEhEnuk",
      "published": "2026-12-26T20:56:22+00:00",
      "title": "تحذير عاجل من الأرصاد من ٥ ظواهر جوية",
-     "views": 4264
+     "views": 5589
     },
     {
      "embeddable": true,
      "id": "78p4e9oR7S4",
      "published": "2026-12-26T20:47:54+00:00",
      "title": "تراجع كبير في أسعار الذهب الآن | تفاصيل",
-     "views": 1010
+     "views": 1215
     },
     {
      "embeddable": true,
      "id": "hpb3PKfJ6K8",
      "published": "2026-12-26T20:11:58+00:00",
      "title": "انتهاء تصفيات مسابقة بورسعيد الدولية لحفظ القرآن الكريم بمشاركة 350  وتأهل الفائزين للنهائي",
-     "views": 378
+     "views": 410
     },
     {
      "embeddable": true,
      "id": "pqgOgBtcVlw",
      "published": "2026-12-26T20:09:13+00:00",
      "title": "عاجل .. استدعاء أصالة وجنات للتحقيق معهما بنقابة الموسيقيين ومنعهما من العمل بمصر",
-     "views": 1048
+     "views": 1160
     }
    ],
    "host": null,
@@ -1851,14 +1823,14 @@
      "id": "QUG4z-ft75Q",
      "published": "2026-12-26T23:51:27+00:00",
      "title": "كورة كل يوم | مع كريم حسن شحاتة | 26 ديسمبر 2026 | الحلقة رقم 1149",
-     "views": 453
+     "views": 639
     },
     {
      "embeddable": true,
      "id": "vUJ26vQzbtM",
      "published": "2026-12-26T23:36:33+00:00",
      "title": "فقرة خاصة مع حسام رضا وكريم شحاتة في كورة كل يوم",
-     "views": 87
+     "views": 149
     },
     {
      "embeddable": true,
@@ -1872,14 +1844,14 @@
      "id": "nG4hyGKhNok",
      "published": "2026-12-26T23:20:57+00:00",
      "title": "هل الأهلي جاب اخره من تصرفات إمام عاشور؟.. كريم شحاتة: حالة إستياء كبيرة داخل الأهلي من إمام🔥",
-     "views": 64
+     "views": 114
     },
     {
      "embeddable": true,
      "id": "LMtrUYaUbbc",
      "published": "2026-12-26T23:19:30+00:00",
      "title": "هل الأهلي انسحب من بطولة السوبر خوفاً من بيراميدز؟!🔥.. كريم شحاتة: مش شايف سبب مقنع🤷‍♂️",
-     "views": 215
+     "views": 327
     },
     {
      "embeddable": true,
@@ -1893,14 +1865,14 @@
      "id": "uM-mAQwbCfs",
      "published": "2026-12-26T23:10:46+00:00",
      "title": "كورة كل يوم - ماتش صعب جداً للزمالك🔥.. كريم شحاتة يكشف عن التشكيل المتوقع للزمالك أمام بيراميدز👇",
-     "views": 181
+     "views": 365
     },
     {
      "embeddable": true,
      "id": "86CleWlmvq0",
      "published": "2026-12-26T23:04:34+00:00",
      "title": "كورة كل يوم - كريم شحاتة: الاهلي رافض تماماً إعارة إمام عاشور للتعاون السعودي",
-     "views": 62
+     "views": 112
     }
    ],
    "host": null,
