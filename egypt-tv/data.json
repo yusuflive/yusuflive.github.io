@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-28T04:55:07Z",
+ "generatedAt": "2026-12-28T07:55:47Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -2013,59 +2013,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "kTsXgZryD6w",
+     "published": "2026-12-28",
+     "title": "د. ناصر حسين: التحول الرقمي يخدم الاقتصاد بربط المنشآت بالكوادر المؤهلة",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "hadyEfTuYfM",
+     "published": "2026-12-28",
+     "title": "Serbia",
+     "views": 4
+    },
+    {
+     "embeddable": true,
+     "id": "Vx4YYFM-MXA",
+     "published": "2026-12-28",
+     "title": "تطبيقات الشراء بالتقسيط والاستهلاك الترفيهى سلوك استهلاكى يهدد اقتصاد الأسرة | هذا الصباح",
+     "views": 7
+    },
+    {
+     "embeddable": true,
+     "id": "Lr-wZ17ewOc",
+     "published": "2026-12-28",
+     "title": "From Health Insurance to Localizing Pharmaceuticals: Features of a New Healthcare System | Files",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "LdeaYEgxa44",
+     "published": "2026-12-28",
+     "title": "ثوابت السياسة الخارجية المصرية وحماية الأمن القومى واحتواء الأزمات | حوار اليوم",
+     "views": 12
+    },
+    {
+     "embeddable": true,
+     "id": "L_izY-kpcEQ",
+     "published": "2026-12-28",
+     "title": "Dr. Sayed Abu El-Fadl: NMEC reveals artifacts from the sunken 'L'Orient' ship for the first time",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "B6uRulY0Bf8",
+     "published": "2026-12-28",
+     "title": "عالم مصري يساهم في مواجهة مقاومة البكتيريا للمضادات الحيوية بالتكنولوجيا الحديثة | جيل المستقبل",
+     "views": 3
+    },
+    {
+     "embeddable": true,
      "id": "Y9lNJcHMP1g",
      "published": "2026-12-27T22:45:07+00:00",
-     "title": "إيران: سنواصل أنشطتنا النووية بقوة أكبر من ذى قبل",
-     "views": 18
-    },
-    {
-     "embeddable": true,
-     "id": "Xs7izlgwFKc",
-     "published": "2026-12-27T22:44:27+00:00",
-     "title": "الحوثيون يعلنون مسئوليتهم عن شن هجوم على محطتين للكهرباء فى جدة والرياض",
-     "views": 437
-    },
-    {
-     "embeddable": true,
-     "id": "EToB0v3GKdU",
-     "published": "2026-12-27T22:39:14+00:00",
-     "title": "عرب الداخل هدف المظاهرات التى يؤججها نتنياهو فى إسرائيل",
-     "views": 17
-    },
-    {
-     "embeddable": true,
-     "id": "M_twyjmrx7o",
-     "published": "2026-12-27T22:38:31+00:00",
-     "title": "زيد تيم: رهان البعض على أن آيزنكوت صانع للسلام خطأ فى ظل استمرار حرب الإبادة بغزة",
-     "views": 26
-    },
-    {
-     "embeddable": true,
-     "id": "x2LVi9qP76o",
-     "published": "2026-12-27T22:34:07+00:00",
-     "title": "إسرائيل تشن غارات جوية على البقاع لترسيخ استراتيجية الضربات الاستباقية",
-     "views": 20
-    },
-    {
-     "embeddable": true,
-     "id": "9zDt9KLl5LI",
-     "published": "2026-12-27T22:32:53+00:00",
-     "title": "حزب الله يعاود قطع طرق فى بيروت بعد تعهده بمواصلة تحركاته ضد السلطات",
-     "views": 36
-    },
-    {
-     "embeddable": true,
-     "id": "XC9q28Q-8uM",
-     "published": "2026-12-27T22:27:47+00:00",
-     "title": "محمد عز الدين: أزمة السودان تهدد منطقة القرن الإفريقى والبحر الأحمر وتنذر بكارثة اقتصادية عالمية",
-     "views": 16
-    },
-    {
-     "embeddable": true,
-     "id": "GF0YduMmcjA",
-     "published": "2026-12-27T22:23:18+00:00",
-     "title": "إعلان السودان أن إثيوبيا دولة معتدية ينقل التوتر الحدودى والسياسى إلى إطار النزاع المفترح",
-     "views": 5
+     "title": "Iran: We will continue our nuclear activities with greater intensity than before",
+     "views": 67
     }
    ],
    "host": null,
