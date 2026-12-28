@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2026-12-28T03:52:17Z",
+ "generatedAt": "2026-12-28T04:55:07Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -1304,59 +1304,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "7hS5t8SWUvA",
+     "published": "2026-12-28T04:00:22+00:00",
+     "title": "رسالة متشائمة إلى العالم.. ماذا يخشى كيوساكي في 2027؟",
+     "views": 64
+    },
+    {
+     "embeddable": true,
      "id": "PJQXIvoMrXI",
      "published": "2026-12-28T00:00:38+00:00",
      "title": "كوبا تحت ضغط أميركي متصاعد",
-     "views": 315
+     "views": 408
     },
     {
      "embeddable": true,
      "id": "NyPbrFyG4hU",
      "published": "2026-12-27T23:00:31+00:00",
      "title": "2027.. عام الاختبارات الكبرى للرؤساء التنفيذيين",
-     "views": 195
+     "views": 234
     },
     {
      "embeddable": true,
      "id": "blAjDFLWSc0",
      "published": "2026-12-27T22:00:34+00:00",
      "title": "أين تذهب مليارات الكريبتو المسروقة؟",
-     "views": 770
+     "views": 945
     },
     {
      "embeddable": true,
      "id": "yOVqpCfkZe0",
      "published": "2026-12-27T21:00:29+00:00",
      "title": "عشرة سيناريوهات غير تقليدية قد تفاجئ الأسواق العالمية خلال 2027",
-     "views": 871
+     "views": 931
     },
     {
      "embeddable": true,
      "id": "2z4KCVvYalY",
      "published": "2026-12-27T20:00:49+00:00",
      "title": "الذكاء الاصطناعي ينافس العلاقات البشرية العاطفية",
-     "views": 387
+     "views": 350
     },
     {
      "embeddable": true,
      "id": "CI7vwptCnEQ",
      "published": "2026-12-27T19:00:28+00:00",
      "title": "هل تصبح الاختراقات أكبر مخاطر الكريبتو؟",
-     "views": 506
+     "views": 507
     },
     {
      "embeddable": true,
      "id": "V8wtCpVjPw0",
      "published": "2026-12-27T18:00:34+00:00",
      "title": "كيف امتص الاقتصاد العالمي صدمة الطاقة؟",
-     "views": 435
-    },
-    {
-     "embeddable": true,
-     "id": "V9IpVa3vu2M",
-     "published": "2026-12-27T17:00:38+00:00",
-     "title": "حظر أوروبي يعيد رسم تجارة الطاقة",
-     "views": 1562
+     "views": 436
     }
    ],
    "host": null,
@@ -1704,42 +1704,42 @@
      "id": "EK7TjSd41ic",
      "published": "2026-12-27T22:36:33+00:00",
      "title": "انتظرونا مع أسامة كمال في حلقة استثنائية من #مساء_dmc الخميس الساعة 7 مساءً على شاشة #dmc 🎶❤️",
-     "views": 499
+     "views": 562
     },
     {
      "embeddable": true,
      "id": "nP2AMgrlgUo",
      "published": "2026-12-27T22:00:32+00:00",
      "title": "فتحي مد إيده على علا واتهمها قدام أهله..ورد فعل أخوه كان صدمة - البرنس",
-     "views": 3892
+     "views": 4788
     },
     {
      "embeddable": true,
      "id": "ks3BCitSPAk",
      "published": "2026-12-27T21:00:04+00:00",
      "title": "رضوان كشف جواز فتحي في السر.. ياتري هيفضحه قدام شيماء؟ - البرنس",
-     "views": 4612
+     "views": 5238
     },
     {
      "embeddable": true,
      "id": "NKKv0Iv-A9c",
      "published": "2026-12-27T20:00:38+00:00",
      "title": "فتحي عاير شيماء بالخلفة.. ورد فعلها كشفت سره بعد 8 سنين - البرنس",
-     "views": 4352
+     "views": 4810
     },
     {
      "embeddable": true,
      "id": "BDrPKcofjtI",
      "published": "2026-12-27T19:00:37+00:00",
      "title": "أمها كانت هتبوس رجل جوزها عشان يرجعها.. ورد فعلها كان صدمة - البرنس",
-     "views": 2202
+     "views": 2261
     },
     {
      "embeddable": true,
      "id": "B7WtySOMLUo",
      "published": "2026-12-27T18:00:23+00:00",
      "title": "فضيحة سرقة تنهي خطوبة نورا في لحظة - البرنس",
-     "views": 6867
+     "views": 7142
     },
     {
      "embeddable": true,
@@ -1753,7 +1753,7 @@
      "id": "1uuYIBMwgoU",
      "published": "2026-12-27T17:26:29+00:00",
      "title": "ست ستات -\"بأبسط الإمكانيات.. هدايا مبتكرة للإحتفال برأس السنة\" | الأحد 27/12/2026 | الحلقة الكاملة",
-     "views": 223
+     "views": 222
     }
    ],
    "host": null,
@@ -1935,56 +1935,56 @@
      "id": "jI12suOZo9c",
      "published": "2026-12-28T00:34:28+00:00",
      "title": "تحركات أميركية تجاه إيران وسودانية تجاه إثيوبيا.. وانفجارات تهز ضاحية بيروت | تغطية خاصة",
-     "views": 98
+     "views": 423
     },
     {
      "embeddable": true,
      "id": "iTqajwJ9898",
      "published": "2026-12-28T00:31:25+00:00",
      "title": "موجز أخبار الثانية صباحا من القاهرة الإخبارية",
-     "views": 30
+     "views": 114
     },
     {
      "embeddable": true,
      "id": "iUbrPzauyx8",
      "published": "2026-12-28T00:28:18+00:00",
      "title": "غارات إسرائيلية تستهدف الضاحية الجنوبية لبيروت",
-     "views": 1949
+     "views": 9321
     },
     {
      "embeddable": true,
      "id": "j14aKNy_zPg",
      "published": "2026-12-28T00:24:41+00:00",
      "title": "محادثات بلا وسطاء.. تحرك أميركي جديد لكسر الجمود الدبلوماسي مع إيران",
-     "views": 54
+     "views": 325
     },
     {
      "embeddable": true,
      "id": "jhCwr_nJRCo",
      "published": "2026-12-28T00:22:46+00:00",
      "title": "بعد تصنيفها دولة معتدية.. خطوة دبلوماسية جديدة من السودان تجاه إثيوبيا",
-     "views": 156
+     "views": 964
     },
     {
      "embeddable": true,
      "id": "LPyQsiWlWg4",
      "published": "2026-12-28T00:10:54+00:00",
      "title": "استهداف الضاحية الجنوبية لبيروت.. ما الرسائل الإسرائيلية وهل تتحرك إيران؟ | فوزي أبو دياب يوضح",
-     "views": 22
+     "views": 131
     },
     {
      "embeddable": true,
      "id": "TmAD0VsGBQY",
      "published": "2026-12-28T00:09:06+00:00",
      "title": "نشرة أخبار الثانية عشرة صباحا من القاهرة الإخبارية",
-     "views": 20
+     "views": 66
     },
     {
      "embeddable": true,
      "id": "7sSrT4T4qd8",
      "published": "2026-12-28T00:07:34+00:00",
      "title": "مراسلنا: غارات إسرائيلية تستهدف الضاحية الجنوبية لبيروت",
-     "views": 259
+     "views": 715
     }
    ],
    "host": null,
