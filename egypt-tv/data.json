@@ -210,7 +210,7 @@
    "ytTitle": "القاهرة والناس"
   }
  ],
- "generatedAt": "2027-01-01T20:12:53Z",
+ "generatedAt": "2027-01-02T00:57:48Z",
  "method": "Yusuf Live YouTube Sync Engine (youtube-rss+uploads-playlist, no API key)",
  "mostWatched": [
   {
@@ -222,16 +222,16 @@
    "video": "73tzIF_SrFk"
   },
   {
+   "show": "sahebat-alsa3ada",
+   "video": "H3lAllwHi84"
+  },
+  {
    "show": "elhekaya",
    "video": "ZhdKLpP5bpc"
   },
   {
    "show": "elhekaya",
    "video": "RouQTc-KirM"
-  },
-  {
-   "show": "sahebat-alsa3ada",
-   "video": "H3lAllwHi84"
   },
   {
    "show": "elhekaya",
@@ -242,16 +242,16 @@
    "video": "GJWZ3Hp_7l8"
   },
   {
+   "show": "ma3kom",
+   "video": "FcFodoslTLc"
+  },
+  {
    "show": "ala-mas2ulity",
    "video": "5UIYsOuX5go"
   },
   {
    "show": "elhekaya",
    "video": "mzlX-iYDQK0"
-  },
-  {
-   "show": "ma3kom",
-   "video": "FcFodoslTLc"
   }
  ],
  "shows": [
@@ -262,57 +262,57 @@
      "embeddable": true,
      "id": "HoamUlH4D5U",
      "published": "2026-12-29T22:15:39+00:00",
-     "title": "Under the direction of the Grand Imam of Al-Azhar.. The Zakat and Sadaqat House launches the thir...",
-     "views": 11995
+     "title": "بتوجيهات شيخ الأزهر.. بيت الزكاة والصدقات يطلق المرحلة الثالثة لحملة (دفء وطمأنينة)",
+     "views": 12400
     },
     {
      "embeddable": true,
      "id": "ZhdKLpP5bpc",
      "published": "2026-12-29T11:30:26+00:00",
-     "title": "Complete 2027 Horoscope Predictions.. Tarot Expert Bassant Youssef",
-     "views": 94745
+     "title": "التوقعات الكاملة لـ الأبراج في عام 2027.. بسنت يوسف خبيرة التاروو",
+     "views": 98133
     },
     {
      "embeddable": true,
      "id": "QNua1Z1BFx0",
      "published": "2026-12-28T23:29:57+00:00",
-     "title": "Gold, Dollar, Gasoline, and Real Estate Prices: Tarot Expert Passant Youssef’s 2027 Forecast for ...",
-     "views": 86547
+     "title": "أسعار الذهب والدولار والبنزين والعقارات.. توقعات خبيرة التاروت بسنت يوسف للاقتصاد المصري 2027",
+     "views": 88842
     },
     {
      "embeddable": true,
      "id": "73tzIF_SrFk",
      "published": "2026-12-28T23:29:43+00:00",
-     "title": "The Fate of Al Ahly and Pyramids, the Future of Sherine, and the Ghost of Corona.. Tarot Expert B...",
-     "views": 138697
+     "title": "مصير الأهلي وبيراميدز ومستقبل شيرين وشبح كورونا.. توقعات خبيرة التاروت بسنت يوسف لعام 2027",
+     "views": 142785
     },
     {
      "embeddable": true,
      "id": "3ZJi_2xe-yk",
      "published": "2026-12-28T22:28:21+00:00",
-     "title": "Continued wars, an eclipse unseen for centuries, and important warnings for all zodiac signs: Bas...",
-     "views": 173563
+     "title": "استمرار الحروب وكسوف ماحصلش من مئات السنين وتحذيرات هامة لكل الأبراج بسنت يوسف خبيرة التاروت",
+     "views": 176442
     },
     {
      "embeddable": true,
      "id": "RouQTc-KirM",
      "published": "2026-12-28T22:23:22+00:00",
-     "title": "Details of the Line 4 Metro Stations Passing Through Al-Haram Street and Reaching Hayy Al-Ashgar....",
-     "views": 92281
+     "title": "تفاصيل محطات مترو الخط الرابع الذي يمر بشارع الهرم ويصل حي الأشجار.. الفريق كامل الوزير يكشف",
+     "views": 92952
     },
     {
      "embeddable": true,
      "id": "bcARaBIqzMw",
      "published": "2026-12-27T23:46:48+00:00",
-     "title": "Mayar El Shorbagy's dominance, \"Tale' Nazel\" series leads the charts, and 3 films surpass 200 mil...",
-     "views": 5203
+     "title": "تفوق ميار الشوربجي وصدارة مسلسل طالع نازل و3 أفلام تتجاوز 200 مليون.. أبرز الترندات مع لما جبريل",
+     "views": 5224
     },
     {
      "embeddable": true,
      "id": "mzlX-iYDQK0",
      "published": "2026-12-27T22:53:21+00:00",
-     "title": "Is it haram to play Mohamed Mounir’s songs, or even religious songs like \"Madad Ya Rasool Allah\"?...",
-     "views": 28327
+     "title": "هل حرام نشغل أغاني محمد منير وحتى الأغاني الدينية زي مدد يارسول الله؟.رد هام من د. سعد الدين الهلالي",
+     "views": 28506
     }
    ],
    "host": "عمرو أديب",
@@ -342,56 +342,56 @@
      "id": "A3CijAWo-vk",
      "published": "2026-12-30T21:27:42+00:00",
      "title": "يحدث في مصر| بحث الإنفاق وضح إن 36% من المصريين تحت خط الفقر والرقم قابل للزيادة بسبب التضخم",
-     "views": 7185
+     "views": 7341
     },
     {
      "embeddable": true,
      "id": "GJWZ3Hp_7l8",
      "published": "2026-12-30T21:00:13+00:00",
      "title": "يحدث في مصر| تحية كبيرة لأسرة محمد منير بعد إصدارهم للبيان المتعلق بأزمة جنات وأصالة",
-     "views": 50172
+     "views": 50677
     },
     {
      "embeddable": true,
      "id": "aE7V-ghw-R0",
      "published": "2026-12-23T20:40:28+00:00",
      "title": "يحدث في مصر| عبد الله غراب رئيس شعبة المخابز: اقترحنا على الحكومة الإبقاء على وزن الرغيف 90 جراماً",
-     "views": 1881
+     "views": 1885
     },
     {
      "embeddable": true,
      "id": "C672oEWCqYU",
      "published": "2026-12-23T20:25:43+00:00",
      "title": "يحدث في مصر| أهم النقاط التي سيتم مناقشتها في المؤتمر الإقتصادي ستكون توفير فرص العمل وتحسين الدخول",
-     "views": 2007
+     "views": 2019
     },
     {
      "embeddable": true,
      "id": "RWgkRHT_rfc",
      "published": "2026-12-22T20:24:53+00:00",
      "title": "يحدث في مصر | يحيى الفخراني: سر نجاح محمد منير أنه الأكثر أصالة",
-     "views": 5116
+     "views": 5122
     },
     {
      "embeddable": true,
      "id": "tpbF1a5RAxo",
      "published": "2026-12-22T20:22:10+00:00",
      "title": "يحدث في مصر | شريف عامر في وداع محمد منير: ثقيلة هي الرأس التي تحمل تاج الملك",
-     "views": 7856
+     "views": 7860
     },
     {
      "embeddable": true,
      "id": "6MwJEWEmT6U",
      "published": "2026-12-16T21:07:11+00:00",
      "title": "يحدث في مصر| ترسيبات الوديان وصلت لعمق 15 متر ولكن بطمن الناس إن دي ظاهرة طبيعية عادية",
-     "views": 21124
+     "views": 21132
     },
     {
      "embeddable": true,
      "id": "hyUbRL8PYbg",
      "published": "2026-12-16T20:56:53+00:00",
      "title": "يحدث في مصر|  فيه قرار جديد لوزير النقل يخص الشاحنات زائدة الحمولة أكثر من 25% من استخدام الكباري",
-     "views": 2729
+     "views": 2731
     }
    ],
    "host": "شريف عامر",
@@ -425,56 +425,56 @@
      "id": "5UIYsOuX5go",
      "published": "2026-12-15T03:42:59+00:00",
      "title": "أحمد موسى منفعلا عن الهواء: هو مين اللي عمل كدا في البلد ..فاكرين ولاناسيين#Shorts",
-     "views": 31259
+     "views": 31616
     },
     {
      "embeddable": true,
      "id": "8HZDwhfyIzw",
      "published": "2026-12-15T03:42:43+00:00",
      "title": "أحمد موسى: رئيس الجمهورية شايف كل حاجه في البلد..منسمعش للى عاوزين يخربوا في البلد#Shorts",
-     "views": 9247
+     "views": 9501
     },
     {
      "embeddable": true,
      "id": "i0W5q8Okdt8",
      "published": "2026-12-15T03:42:29+00:00",
      "title": "على مسئوليتي - أحمد موسى: حان وقت التعامل مع ملف اللاجئين بنتكلم عنه من 2013#Shorts",
-     "views": 4229
+     "views": 4232
     },
     {
      "embeddable": true,
      "id": "qy3feIPY3Gs",
      "published": "2026-12-15T03:42:14+00:00",
      "title": "على مسئوليتي - أحمد موسى: لابد من شرح خارطة طريق لموقف اللاجئين في مصر#Shorts",
-     "views": 7254
+     "views": 7318
     },
     {
      "embeddable": true,
      "id": "m8dkdX_40qU",
      "published": "2026-12-15T03:42:00+00:00",
      "title": "أحمد موسى: الناس زعلانة من موضوع اللاجئين والمواطن المصري يقول أنا أولى#Shorts",
-     "views": 2269
+     "views": 2270
     },
     {
      "embeddable": true,
      "id": "I3eX0xNV-nU",
      "published": "2026-12-15T03:41:42+00:00",
      "title": "أحمد موسى: أتمنى من رئيس مجلس الوزراء أن يقول للرأي العام خارطة الطريق للاجئين#Shorts",
-     "views": 14647
+     "views": 14797
     },
     {
      "embeddable": true,
      "id": "GpHUP3eIGbg",
      "published": "2026-12-15T03:40:44+00:00",
      "title": "أحمد موسى منفعلا على الهواء: مقارنة ايه بأيه وتعليم وصحة أيه! نقارن بدولة عدد سكانها زيك#Shorts",
-     "views": 5578
+     "views": 5664
     },
     {
      "embeddable": true,
      "id": "FNcRo6n1LOE",
      "published": "2026-12-15T03:40:22+00:00",
      "title": "على مسئوليتي - أحمد موسى: أنت بتقارن بلدنا بمين!! ده سوهاج بمعدل سكانى قد دول#Shorts",
-     "views": 2538
+     "views": 2578
     }
    ],
    "host": "أحمد موسى",
@@ -583,42 +583,42 @@
      "id": "Em_nbGqj2NY",
      "published": "2026-12-31T19:03:21+00:00",
      "title": "مساء dmc \"حلقة خاصة مع فرقة آذار\" | الخميس 31/12/2026 | الحلقة الكاملة",
-     "views": 1212
+     "views": 1241
     },
     {
      "embeddable": true,
      "id": "-4mR21kpKYU",
      "published": "2026-12-31T18:48:46+00:00",
      "title": "مساء dmc - من الفلكلور الصعيدي.. نعناع الجنينة بصوت زياد وائل",
-     "views": 472
+     "views": 489
     },
     {
      "embeddable": true,
      "id": "KjDmdDpGRL8",
      "published": "2026-12-31T18:47:48+00:00",
      "title": "مساء dmc - روح الفنان الراحل محمد منير حاضرة مع جنة الجندي بـ أغنية شبابيك",
-     "views": 1561
+     "views": 1667
     },
     {
      "embeddable": true,
      "id": "ynSeuWF-l14",
      "published": "2026-12-31T18:38:29+00:00",
      "title": "مساء dmc - مريم عصمت تبدع في أغنية الراحل هاني شاكر ياريتك معايا",
-     "views": 1251
+     "views": 1302
     },
     {
      "embeddable": true,
      "id": "zZ6MXZTlCoE",
      "published": "2026-12-31T18:38:03+00:00",
      "title": "مساء dmc -من كلمات عبد الرحيم منصور والحان هاني شنودة.. أنا بعشق البحر بصوت ملك عصمت من فرقة \"آذار\"",
-     "views": 339
+     "views": 350
     },
     {
      "embeddable": true,
      "id": "QSvuWaUFCMo",
      "published": "2026-12-24T23:35:49+00:00",
      "title": "إبراهيم مصطفى: كل الدول حققت معدلات النمو مستدام ومستمر قامت على الاستثمار والإنتاج والتصدير",
-     "views": 689
+     "views": 690
     },
     {
      "embeddable": true,
@@ -666,56 +666,56 @@
      "id": "tVLJS0anCqo",
      "published": "2026-12-31T20:39:59+00:00",
      "title": "الحياة اليوم | محمد مصطفى شردي | الخميس 31 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1954
+     "views": 2170
     },
     {
      "embeddable": true,
      "id": "Tw3gZ7uard4",
      "published": "2026-12-30T19:14:19+00:00",
      "title": "الحياة اليوم | محمد شردي | الأربعاء 30 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 4678
+     "views": 4700
     },
     {
      "embeddable": true,
      "id": "GoR6VgPX-mA",
      "published": "2026-12-29T19:34:36+00:00",
      "title": "تغطية خاصة | محمد شردي | الثلاثاء 29 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 1098
+     "views": 1108
     },
     {
      "embeddable": true,
      "id": "MWnrdztSR3Q",
      "published": "2026-12-29T19:28:48+00:00",
      "title": "الحياة اليوم | محمد شردي | الثلاثاء 29 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 3492
+     "views": 3497
     },
     {
      "embeddable": true,
      "id": "z-x5aiaBK6c",
      "published": "2026-12-28T20:06:49+00:00",
      "title": "تغطية خاصة | لبنى عسل | الأثنين 28 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 502
+     "views": 503
     },
     {
      "embeddable": true,
      "id": "MlOP6FDkQpI",
      "published": "2026-12-28T19:27:31+00:00",
      "title": "الحياة اليوم | لبنى عسل | الأثنين 28 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 920
+     "views": 926
     },
     {
      "embeddable": true,
      "id": "dbZK1xNoe7s",
      "published": "2026-12-27T20:38:26+00:00",
      "title": "تغطية خاصة | لبنى عسل | الأحد 27 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 559
+     "views": 564
     },
     {
      "embeddable": true,
      "id": "jAlJvkfEug4",
      "published": "2026-12-27T19:56:44+00:00",
      "title": "الحياة اليوم | لبنى عسل | الأحد 27 ديسمبر 2026 | الحلقة الكاملة",
-     "views": 813
+     "views": 816
     }
    ],
    "host": "لبنى عسل ومحمد مصطفى شردي",
@@ -777,14 +777,14 @@
      "id": "2UrsX8Ceg7U",
      "published": "2026-11-22T23:51:39+00:00",
      "title": "حديث القاهرة | الإرهاب اليهودي - إعلان هام لكل المعلمين - أبطال العرض المسرحي في حديث القاهرة",
-     "views": 2254
+     "views": 2255
     },
     {
      "embeddable": true,
      "id": "4kPCSI3nKqk",
      "published": "2026-11-21T23:38:05+00:00",
      "title": "حديث القاهرة| كواليس لقاء ترامب وبوتين وشي - اكبر عملية تزوير في تاريخ الجامعات",
-     "views": 2566
+     "views": 2567
     },
     {
      "embeddable": true,
@@ -829,59 +829,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "kGCVeg_7oR4",
+     "published": "2027-01-01T21:28:53+00:00",
+     "title": "أفضل حلقات معكم منى الشاذلي في عام 2026 | الجزء الثاني ",
+     "views": 1640
+    },
+    {
+     "embeddable": true,
      "id": "FcFodoslTLc",
      "published": "2026-12-31T20:18:47+00:00",
      "title": "استمتعوا بأفضل حلقات معكم منى الشاذلي في عام 2026 ",
-     "views": 26715
+     "views": 33671
     },
     {
      "embeddable": true,
      "id": "iTWgFBbWHJA",
      "published": "2026-12-29T19:50:33+00:00",
      "title": "من قلب كراسة نجيب محفوظ .. حكاية وباء لا تُنسى!",
-     "views": 2837
+     "views": 2972
     },
     {
      "embeddable": true,
      "id": "w7Vjfhzv6UE",
      "published": "2026-12-29T19:40:17+00:00",
      "title": "كان خايف من الزواج - اعتراف من كراسة نجيب محفوظ",
-     "views": 6909
+     "views": 7037
     },
     {
      "embeddable": true,
      "id": "Kqzej456F0k",
      "published": "2026-12-29T19:30:01+00:00",
      "title": "خاصم كتابة السيناريو في السينما | كراسة نجيب محفوظ",
-     "views": 2504
+     "views": 2533
     },
     {
      "embeddable": true,
      "id": "SBkf4kZX9k0",
      "published": "2026-12-29T19:20:34+00:00",
      "title": "نجيب محفوظ لما كان بيعاتب نفسه - رسالة مؤثرة من كراسة نجيب",
-     "views": 3900
+     "views": 4004
     },
     {
      "embeddable": true,
      "id": "B7lkPRum8go",
      "published": "2026-12-29T19:10:06+00:00",
      "title": "كراسة نجيب محفوظ تكشف.. رسالة من نجيب محفوظ إلى نفسه في عيد ميلاده الـ ٣٠ !",
-     "views": 5784
+     "views": 5888
     },
     {
      "embeddable": true,
      "id": "AoWy6rMZXew",
      "published": "2026-12-25T21:35:13+00:00",
      "title": "الدكتور كريم أبو المجد رائد زراعة الأمعاء العالمي في \"معكم منى الشاذلي\" - الحلقة الكاملة",
-     "views": 20423
-    },
-    {
-     "embeddable": true,
-     "id": "xxHKrHXKSl8",
-     "published": "2026-12-25T21:30:02+00:00",
-     "title": "لو انت فوق ال ٤٠ سنة روح اطمن على نفسك",
-     "views": 3992
+     "views": 20825
     }
    ],
    "host": "منى الشاذلي",
@@ -910,57 +910,57 @@
      "embeddable": true,
      "id": "H3lAllwHi84",
      "published": "2026-12-30T21:05:36+00:00",
-     "title": "Maged El Masry and his wife Rania Abu El Nasr hosted on #Sahebat_Al_Saada.. Heartfelt stories, be...",
-     "views": 90026
+     "title": "ماجد المصري وزوجته رنا أبو النصر في ضيافة #صاحبة_السعادة.. حكايات من القلب وكواليس وأسرار لأول مرة",
+     "views": 101144
     },
     {
      "embeddable": true,
      "id": "f1mMasm6dj8",
      "published": "2026-12-28T02:45:50+00:00",
-     "title": "Laughter, Horror, and Unexpected Moments with the Cast of Mamsoos on #Sahibat_Al_Saada || Full Ep...",
-     "views": 8572
+     "title": "ضحك ورعب ومواقف غير متوقعة مع أبطال ممسوس في #صاحبة_السعادة || الحلقة كاملة 27-12-2026",
+     "views": 8848
     },
     {
      "embeddable": true,
      "id": "2pWxEaZvw1o",
      "published": "2026-12-28T00:36:29+00:00",
-     "title": "4",
-     "views": 10905
+     "title": "الفلوس والمشاهدات أهم من الرعب.. يوسف رأفت عنده رأي تاني خالص في مين أكتر واحد بيخاف في كواليس ممسوس",
+     "views": 11021
     },
     {
      "embeddable": true,
      "id": "AdUqe0wNB5o",
      "published": "2026-12-28T00:35:31+00:00",
-     "title": "6",
-     "views": 3468
+     "title": "عبد الرحمن محمد اعترف إنه أول واحد هيهرب لو شاف عفريت 😂👻",
+     "views": 3608
     },
     {
      "embeddable": true,
      "id": "ByE_B9JDa-k",
      "published": "2026-12-28T00:34:42+00:00",
-     "title": "The \"Horror Logic\" of Gen Z.. Esaad Younis won't let Omar Rezeiq's mustache be.. She considers it...",
-     "views": 5874
+     "title": "منطق الرعب\" عند جيل Z.. إسعاد يونس مش سايبة شنب عمر رزيق في حاله.. واعتبرته مصدر الرعب الحقيقي! 😂",
+     "views": 5987
     },
     {
      "embeddable": true,
      "id": "WJLdjg7yqqE",
      "published": "2026-12-28T00:17:02+00:00",
-     "title": "Youssef Raafat has a plan to negotiate with the ghost! 😂👻",
-     "views": 11154
+     "title": "يوسف رأفت عنده خطة للتفاوض مع العفريت! 😂👻",
+     "views": 11307
     },
     {
      "embeddable": true,
      "id": "4QD8yZsZnq4",
      "published": "2026-12-27T23:39:43+00:00",
-     "title": "3",
-     "views": 3626
+     "title": "والله ما ذنبي.. ذنب الستيريوتايبس! 😂 عبد الرحمن محمد مش عاجبه توقعات الجمهور في فيلم \"ممسوس\" 👻",
+     "views": 3651
     },
     {
      "embeddable": true,
      "id": "Ndd-CTThip8",
      "published": "2026-12-27T23:22:18+00:00",
-     "title": "Tara Abboud is a horror movie star who studies medicine... but as soon as the lights go out, she ...",
-     "views": 15090
+     "title": "تارا عبود بطلة فيلم رعب وبتدرس طب.. بس أول ما النور يطفي بتجري على السرير! 😂🌚",
+     "views": 15227
     }
    ],
    "host": "إسعاد يونس",
@@ -990,7 +990,42 @@
      "id": "eZZoy82hq0A",
      "published": "2027-01-01T14:55:44+00:00",
      "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 460 - كاملة",
-     "views": 74
+     "views": 100
+    },
+    {
+     "embeddable": true,
+     "id": "slSKFnDWCV8",
+     "published": "2027-01-01T14:54:48+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 460 - الجزء 6",
+     "views": 186
+    },
+    {
+     "embeddable": true,
+     "id": "U5nG7BIjeDk",
+     "published": "2027-01-01T14:54:18+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 460 - الجزء 5",
+     "views": 89
+    },
+    {
+     "embeddable": true,
+     "id": "JWViieHo15Y",
+     "published": "2027-01-01T14:54:04+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 460 - الجزء 4",
+     "views": 99
+    },
+    {
+     "embeddable": true,
+     "id": "ZPfvJEfUjZg",
+     "published": "2027-01-01T14:53:18+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 460 - الجزء 1",
+     "views": 80
+    },
+    {
+     "embeddable": true,
+     "id": "95x-3ZNoTfM",
+     "published": "2027-01-01T00:03:17+00:00",
+     "title": "عمرو الليثي || برنامج واحد من الناس - الحلقة 460 - الجزء 3",
+     "views": 825
     },
     {
      "embeddable": true,
@@ -1034,57 +1069,57 @@
      "embeddable": true,
      "id": "vfjAh2luEIs",
      "published": "2026-12-30T15:29:43+00:00",
-     "title": "Singer Miray Bitar in an exclusive interview about her latest album and the behind-the-scenes sec...",
-     "views": 547
+     "title": "المطربة ميراي بيطار في حوار خاص عن ألبومها الأخير وكواليس وأسرار جولتها في هولندا | الستات (كاملة)",
+     "views": 568
     },
     {
      "embeddable": true,
      "id": "t5iZ68PokP8",
      "published": "2026-12-30T14:56:15+00:00",
-     "title": "\"He is involved in all my choices\": Singer Mireille Bitar talks to us about her relationship with...",
-     "views": 346
+     "title": "\"بيشاركني بكل الاختيارات\" المطربة ميراي بيطار كلمتنا عن علاقتها بزوجها، وشخصيتها كأم",
+     "views": 351
     },
     {
      "embeddable": true,
      "id": "wW1oz6GNwRE",
      "published": "2026-12-30T14:40:39+00:00",
-     "title": "Egypt is a Launchpad for Any Artist: Singer Miray Bitar on Her Love for Egypt and Why She Chose t...",
-     "views": 211
+     "title": "مصر انطلاقة لأي فنان..عن المطربة ميراي بيطار وهي بتتكلم عن حبها لمصر وسر اختيارها لأم الدنيا",
+     "views": 216
     },
     {
      "embeddable": true,
      "id": "dG89m4bEAKk",
      "published": "2026-12-30T14:35:32+00:00",
-     "title": "Women Can't Lie | Should we forgive before the end of the year? Or should we distance ourselves a...",
-     "views": 587
+     "title": "الستات مايعرفوش يكدبوا | نسامح قبل آخر السنة؟ ولّا نبعد ونختار راحتنا؟ الإجابة هتريح ناس كتير أوي",
+     "views": 590
     },
     {
      "embeddable": true,
      "id": "jhrBcakAOBk",
      "published": "2026-12-30T14:33:00+00:00",
-     "title": "If you’re planning to go out and celebrate tomorrow.. here is what the Meteorological Authority s...",
-     "views": 5208
+     "title": "لو هتسهر بكره وتحتفل.. اعرف هيئة الأرصاد الجوية قالت إيه عن حالة الطقس وقت احتفالات رأس السنة",
+     "views": 5211
     },
     {
      "embeddable": true,
      "id": "9tyY3JZlXIU",
      "published": "2026-12-30T14:29:59+00:00",
-     "title": "As the Year Ends, You Must Walk Away from Toxic Relationships and Start Anew: Steps for Peace of ...",
-     "views": 360
+     "title": "مع نهاية السنة لازم تبعد عن العلاقات السامة وتبدأ سنة جديدة وأنت الأحسن خطوات للراحة النفسية",
+     "views": 369
     },
     {
      "embeddable": true,
      "id": "rHPA_DXLIXI",
      "published": "2026-12-30T14:26:44+00:00",
-     "title": "Women Never Lie | A Special Message of Appreciation from Maha Bahnsi to Everyone Who Contributed ...",
-     "views": 113
+     "title": "الستات مايعرفوش يكدبوا | رسالة تقدير خاصة من مها بهنسي لكل فرد ساهم في نجاح البرنامج",
+     "views": 114
     },
     {
      "embeddable": true,
      "id": "mKU4MrEVXnM",
      "published": "2026-12-30T14:23:06+00:00",
-     "title": "Women Don't Know How to Lie | I'd like to thank each and every member of the program. Maha Bahnas...",
-     "views": 245
+     "title": "الستات مايعرفوش يكدبوا | أحب أشكر أفراد البرنامج واحد واحد مها بهنسي وجهت الشكر للشركة المتحدة",
+     "views": 246
     }
    ],
    "host": null,
@@ -1111,59 +1146,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "DlbDAJDszDU",
+     "published": "2027-01-01T20:30:12+00:00",
+     "title": "بين الذكريات والواقع.. أبرز تصريحات يسرا في ضيافة لميس الحديدي | الصورة | 1 يناير 2027",
+     "views": 404
+    },
+    {
+     "embeddable": true,
      "id": "yHXBQYmjXWY",
      "published": "2027-01-01T20:00:14+00:00",
      "title": "يسرا ترد على شائعة إصابتها بـالألزهايمر وزواجها 60 مرة....   وتكشف سراً مؤثراً عن سرير والدتها",
-     "views": 2
+     "views": 291
     },
     {
      "embeddable": true,
      "id": "YhHzDfNtUOE",
      "published": "2027-01-01T19:45:13+00:00",
      "title": "يسرا تكشف ما علمه لها عادل إمام ويوسف شاهين..  وتفتح النار على لجان السوشيال ميديا والذكاء الاصطناعي",
-     "views": 12
+     "views": 170
     },
     {
      "embeddable": true,
      "id": "6dN1vEDUW10",
      "published": "2027-01-01T19:41:56+00:00",
      "title": "لماذا قالت يسرا الحمد لله إني مخلفتش؟  وبكاؤها المؤثر على الهواء مقهورة قهرة ماحدش يتصورها",
-     "views": 24
+     "views": 503
     },
     {
      "embeddable": true,
      "id": "80-Q-DVSoFg",
      "published": "2027-01-01T19:37:31+00:00",
      "title": "يسرا في المطار الساعة 6 الصبح بدون فلاتر...  وتفاصيل خناقتها الكوميدية مع يوسف شاهين بسبب هاملت",
-     "views": 49
+     "views": 3161
     },
     {
      "embeddable": true,
      "id": "gPCX08yT9MI",
      "published": "2026-12-31T20:45:10+00:00",
      "title": "منى زكي: من مسرح الـ 13 لـ الست.. جائزة الصدق والإبداع وأسرار النجومية | الصورة الخميس31 ديسمبر 2026",
-     "views": 622
+     "views": 673
     },
     {
      "embeddable": true,
      "id": "Z8VhLZQZWsQ",
      "published": "2026-12-31T20:30:34+00:00",
      "title": "لأول مرة منى زكي تكشف إصابتها بمرض مناعي وفقدان 7 أطفال... وتفاجئ الجمهور بحقيقة ماية الرز والفيلر",
-     "views": 1181
+     "views": 1645
     },
     {
      "embeddable": true,
      "id": "wfnazOnWLCw",
      "published": "2026-12-31T20:15:12+00:00",
      "title": "كواليس تكريم منى زكي في الجونة..  واعتراف صادم الخوف جوايا طول الوقت وحاربته عشان أكمّل",
-     "views": 361
-    },
-    {
-     "embeddable": true,
-     "id": "qQK6LWt7Yps",
-     "published": "2026-12-31T20:00:03+00:00",
-     "title": "كنت بترعش من الهجوم ووحيد حامد أنقذني... . كيف تركت منى زكي أفلام الإيرادات بفضل نصيحة أحمد زكي؟",
-     "views": 840
+     "views": 463
     }
    ],
    "host": "لميس الحديدي",
@@ -1191,56 +1226,56 @@
      "id": "0OUM3av3Yis",
      "published": "2027-01-01T18:40:25+00:00",
      "title": "🔴 تابعوا CNBC عربية على عربسات ومنصاتنا الرقمية",
-     "views": 18
+     "views": 335
     },
     {
      "embeddable": true,
      "id": "841vteorKIA",
      "published": "2027-01-01T16:00:14+00:00",
      "title": "الصناعة العالمية في 2027.. سباق النفوذ وإعادة رسم خريطة الإنتاج",
-     "views": 176
+     "views": 330
     },
     {
      "embeddable": true,
      "id": "Cd05dR3KWpw",
      "published": "2027-01-01T14:00:10+00:00",
      "title": "🔘 الفقر يلاحق ملايين المصريين!",
-     "views": 316
+     "views": 701
     },
     {
      "embeddable": true,
      "id": "3yO2VmswROg",
      "published": "2027-01-01T13:00:12+00:00",
      "title": "🔘 رئيس معهد التخطيط القومي في مصر يكشف عن معدل النمو الاقتصادي المطلوب لتحقيق التنمية بالدول العربية",
-     "views": 89
+     "views": 150
     },
     {
      "embeddable": true,
      "id": "wlse7LIwY9A",
      "published": "2027-01-01T10:30:14+00:00",
      "title": "سوريا تتجه للدفع الرقمي",
-     "views": 247
+     "views": 302
     },
     {
      "embeddable": true,
      "id": "E6iRR9cXdo8",
      "published": "2026-12-31T19:45:21+00:00",
      "title": "تراجع الجنيه المصري يقلل خسائر الذهب في 2026",
-     "views": 602
+     "views": 675
     },
     {
      "embeddable": true,
      "id": "vFLsiVpyhbM",
      "published": "2026-12-31T19:30:21+00:00",
      "title": "الاقتصاد اللبناني في 2026.. حربٌ تضغط على القطاعات وتُبطئ التعافي",
-     "views": 267
+     "views": 299
     },
     {
      "embeddable": true,
      "id": "iD2A7OaRn3I",
      "published": "2026-12-31T19:00:25+00:00",
      "title": "اللبنانيون يودّعون عاماً من التحديات.. ماذا ينتظرون من عام 2027؟",
-     "views": 243
+     "views": 258
     }
    ],
    "host": null,
@@ -1269,59 +1304,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "5mtEd50dRDQ",
-     "published": "2026-12-31T23:00:36+00:00",
-     "title": "الذكاء الاصطناعي يرعب أوروبا.. ماذا لو توقفت الخدمات الرقمية؟",
-     "views": 655
+     "id": "1NwCbv1wGpc",
+     "published": "2027-01-02T00:56:06+00:00",
+     "title": "أنباء غير مؤكدة عن اغتيال محسن رضائي وقائد الشرطة الإيرانية",
+     "views": 0
     },
     {
      "embeddable": true,
-     "id": "I9WeAEvtgJ8",
-     "published": "2026-12-31T22:00:35+00:00",
-     "title": "كيف ستلتف بكين على الحظر الأميركي لسياراتها؟",
-     "views": 1986
+     "id": "gdQ3afli0CU",
+     "published": "2027-01-02T00:51:02+00:00",
+     "title": "وزير الحرب الأميركي: نفذنا ضربات دقيقة ضد الحرس الثوري بأوامر من الرئيس",
+     "views": 17
     },
     {
      "embeddable": true,
-     "id": "1JfYAbTHqfQ",
-     "published": "2026-12-31T21:00:57+00:00",
-     "title": "2027.. عام جديد من الفائدة المرتفعة في أميركا",
-     "views": 2291
+     "id": "PdgMmrkyWEc",
+     "published": "2027-01-02T00:49:14+00:00",
+     "title": "آيزنكوت: عملية عسكرية أميركية إسرائيلية مكثفة ضد إيران",
+     "views": 14
     },
     {
      "embeddable": true,
-     "id": "PO5oqHkPJyA",
-     "published": "2026-12-31T20:00:37+00:00",
-     "title": "ترمب يستخدم سيطرته على صادرات النفط الفنزويلية للضغط على الحكومة الكوبية",
-     "views": 391
+     "id": "ohgUe5r_sEA",
+     "published": "2027-01-02T00:47:29+00:00",
+     "title": "آيزنكوت: النظام الإيراني سرع جهوده للتسلح نوويا والحصول على قدرات للتدمير الشامل",
+     "views": 4
     },
     {
      "embeddable": true,
-     "id": "tgdC2PPeyhU",
-     "published": "2026-12-31T19:00:40+00:00",
-     "title": "كيف وقعت إمبراطورية إيلون ماسك في الفخ؟",
-     "views": 16344
+     "id": "27IMl-hq49o",
+     "published": "2027-01-02T00:45:11+00:00",
+     "title": "الإمارات: رصد تهديد صاروخي على الدولة",
+     "views": 18
     },
     {
      "embeddable": true,
-     "id": "PfbFuujHxoU",
-     "published": "2026-12-31T18:00:44+00:00",
-     "title": "سجلت سرقات العملات المشفرة مستوى قياسياً تجاوز 10 مليارات دولار خلال 2026",
-     "views": 729
+     "id": "32cbWeSn0Zs",
+     "published": "2027-01-02T00:43:45+00:00",
+     "title": "نيويورك تايمز: الغارات استهدفت مخبأ مجتبى خامنئي وكان برفقته قائد الحرس أحمد وحيدي",
+     "views": 56
     },
     {
      "embeddable": true,
-     "id": "oZpoa05ztR8",
-     "published": "2026-12-31T17:00:30+00:00",
-     "title": "الصين تتقن لعبة الانتظار.. كيف سترد بكين على واشنطن؟",
-     "views": 1776
+     "id": "u6V7neeZ6R0",
+     "published": "2027-01-02T00:42:03+00:00",
+     "title": "الغارات بطهران استهدفت رئيس السلطة القضائية غلام إيجئي ووزير الداخلية إسكندر مومني",
+     "views": 4
     },
     {
      "embeddable": true,
-     "id": "ZnFGSEXay6A",
-     "published": "2026-12-31T16:00:55+00:00",
-     "title": "شركات بلا مديرين وروبوتات تنافس البشر قريباً",
-     "views": 1088
+     "id": "gGTXZ0floJ0",
+     "published": "2027-01-02T00:41:19+00:00",
+     "title": "الغارات طالت منازل مساعد الرئيس محمد رضا عارف ورئيس البرلمان محمد باقر قاليباف",
+     "views": 6
     }
    ],
    "host": null,
@@ -1435,59 +1470,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "F0E6_OKVb4k",
-     "published": "2027-01-01T19:47:21+00:00",
-     "title": "Minister of Local Development: A ministry committee to oversee cleaning and maintenance work on I...",
+     "id": "EDYHdx2XadM",
+     "published": "2027-01-02T00:29:05+00:00",
+     "title": "لقاء مع الناقد حسام الخولي في “الإبداع في مصر”",
+     "views": 1
+    },
+    {
+     "embeddable": true,
+     "id": "-ZoiFVmnNbU",
+     "published": "2027-01-02T00:28:25+00:00",
+     "title": "لقاء مع الناقد الموسيقي مصطفى حمدي في “الإبداع في مصر”",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "3nwMtqpCaEw",
+     "published": "2027-01-02T00:27:51+00:00",
+     "title": "لقاء مع الكاتبة الصحفية سارة نعمة الله في “الإبداع في مصر”",
+     "views": 1
+    },
+    {
+     "embeddable": true,
+     "id": "OR6705GkNlM",
+     "published": "2027-01-02T00:26:43+00:00",
+     "title": "حسام الخولي: نموذج البطل الأوحد مبقاش الشئ اللي يستقطب الجمهور ومبقاش المعتمد الرئيسي في العمل",
+     "views": 2
+    },
+    {
+     "embeddable": true,
+     "id": "r8jYUzOAvU4",
+     "published": "2027-01-02T00:25:14+00:00",
+     "title": "حصاد 2026 الفني.. خريطة الموسيقى والسينما والدراما .. وملامح 2027",
      "views": 5
     },
     {
      "embeddable": true,
-     "id": "TGGXbtoTBf4",
-     "published": "2027-01-01T19:46:25+00:00",
-     "title": "مصر تجدد التأكيد على موقفها الثابت الداعم لسيادة السودان ووحدته وسلامة أراضيه والحفاظ على مؤسساته",
-     "views": 10
-    },
-    {
-     "embeddable": true,
-     "id": "mZidjuIeSpg",
-     "published": "2027-01-01T19:45:54+00:00",
-     "title": "US President's Envoy to Visit Israel Early Next Week",
-     "views": 4
-    },
-    {
-     "embeddable": true,
-     "id": "OIbWsl3DFQ8",
-     "published": "2027-01-01T19:45:18+00:00",
-     "title": "Pakistan and India exchange lists of their nuclear facilities and installations",
-     "views": 3
-    },
-    {
-     "embeddable": true,
-     "id": "RsTqdEYbcIQ",
-     "published": "2027-01-01T19:44:31+00:00",
-     "title": "\"Venus\" is the First Astronomical Phenomenon in Egypt's Sky During January",
-     "views": 11
-    },
-    {
-     "embeddable": true,
-     "id": "lxxiUMFC5pY",
-     "published": "2027-01-01T19:43:53+00:00",
-     "title": "Iranian Revolutionary Guard: If Washington were capable of launching an attack, it would have don...",
+     "id": "hUNbm9x-96g",
+     "published": "2027-01-02T00:24:11+00:00",
+     "title": "الناقد الموسيقي مصطفى حمدي: ختام 2026 كان حزين برحيل الكينج محمد منير",
      "views": 8
     },
     {
      "embeddable": true,
-     "id": "qfJ4oGVJsI4",
-     "published": "2027-01-01T19:42:59+00:00",
-     "title": "Yemeni Army announces carrying out 2,101 targeting operations against the Houthis in the past few...",
-     "views": 4
+     "id": "Bxr-GO1j2hQ",
+     "published": "2027-01-02T00:24:01+00:00",
+     "title": "الكاتبة الصحفية سارة نعمة الله: قضايا متعددة تم مناقشتها في مسلسلات الـ OFF Season",
+     "views": 3
     },
     {
      "embeddable": true,
-     "id": "dP-xoxCw5Ts",
-     "published": "2027-01-01T19:41:56+00:00",
-     "title": "Israeli Occupation Targets Internet Stations in Southern Lebanon with Booby-Trapped Drones and Co...",
-     "views": 2
+     "id": "xt0v_Ppy080",
+     "published": "2027-01-02T00:10:30+00:00",
+     "title": "جولة الـ12 منتصف الليل الإخبارية مع محمد الرميحي و جاكلين ماهر",
+     "views": 23
     }
    ],
    "host": null,
@@ -1515,56 +1550,56 @@
      "id": "jxMYjx_oWz8",
      "published": "2027-01-01T19:38:12+00:00",
      "title": "مليون باوند منيو مصر - لؤي خرج للمستثمرين يعرف منهم رأيهم في التجربة🙌🥪",
-     "views": 17
+     "views": 990
     },
     {
      "embeddable": true,
      "id": "QrbYU7SA9d4",
      "published": "2027-01-01T19:37:39+00:00",
      "title": "مليون باوند منيو مصر - عجوة و سمنة!!🤨😋 #shorts",
-     "views": 176
+     "views": 1039
     },
     {
      "embeddable": true,
      "id": "wVYijeohJlk",
      "published": "2027-01-01T19:37:11+00:00",
      "title": "مليون باوند منيو مصر - عمر راح يتأكد من الأوردر😂😋 #shorts",
-     "views": 41
+     "views": 990
     },
     {
      "embeddable": true,
      "id": "ZvTAxnqOXE4",
      "published": "2027-01-01T19:36:43+00:00",
      "title": "مليون باوند منيو مصر - المستثمرين إختاروا قصة البقال🥪 #shorts",
-     "views": 8
+     "views": 435
     },
     {
      "embeddable": true,
      "id": "3Uf8puZoYVY",
      "published": "2027-01-01T19:36:22+00:00",
      "title": "مليون باوند منيو مصر - صورة لؤي و لؤي📷😂 #shorts",
-     "views": 105
+     "views": 1095
     },
     {
      "embeddable": true,
      "id": "JgdKt25R8EE",
      "published": "2027-01-01T19:36:18+00:00",
      "title": "مليون باوند منيو مصر - رأي الضيوف في تجربة البقال🥪",
-     "views": 22
+     "views": 986
     },
     {
      "embeddable": true,
      "id": "40jfmOfG8Kc",
      "published": "2027-01-01T19:28:52+00:00",
      "title": "مليون باوند منيو مصر - يا ترى إيه رأي المستثمرين في أكل البقال؟🤔",
-     "views": 32
+     "views": 1404
     },
     {
      "embeddable": true,
      "id": "5jvS95GU4G0",
      "published": "2027-01-01T19:28:27+00:00",
      "title": "مليون باوند منيو مصر - اليوم بدأ و لؤي لازم يثبت نفسه للمستثمرين🥪🙌",
-     "views": 80
+     "views": 1829
     }
    ],
    "host": null,
@@ -1589,59 +1624,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "Gw00Y3rTjmU",
-     "published": "2027-01-01T20:08:34+00:00",
-     "title": "An exceptional competition between Mahmoud Khalifa and Nour El-Rayes.. Sheikh Taha El-Nomany reci...",
-     "views": 17
+     "id": "LP-0FZ2DyZ0",
+     "published": "2027-01-01T21:54:38+00:00",
+     "title": "المحبة في مواجهة الحـ ـرب.. اللجنة المصرية في غزة تؤكد دعمها لجميع أبناء الشعب الفلسطيني",
+     "views": 115
     },
     {
      "embeddable": true,
-     "id": "yEFUBRA9qC4",
-     "published": "2027-01-01T20:07:09+00:00",
-     "title": "محمد الخولي وإبراهيم الكحلاوي أبدعوا لدرجة إن الشيخ طه النعماني قال لهم: أجمل منافسة حصلت في الحلقة",
-     "views": 6
+     "id": "kGcMe3_A_-o",
+     "published": "2027-01-01T21:53:02+00:00",
+     "title": "19.4 مليون جنيه للتدخلات الدقيقة.. توسُّع علاجي يعزز مظلة التأمين الصحي الشامل",
+     "views": 189
     },
     {
      "embeddable": true,
-     "id": "HUg3Zn0tu8U",
-     "published": "2027-01-01T20:05:53+00:00",
-     "title": "دولة التلاوة | نور الريس ومحمد الخولي عملوا عظمة بصوتهم اللي هيأسر قلبك.. الشيخ طه النعماني استفزهم",
-     "views": 12
+     "id": "Giba5WjFrm0",
+     "published": "2027-01-01T21:51:42+00:00",
+     "title": "إليكم حالة الطقس غدًا السبت 2 يناير في جميع أنحاء الجمهورية",
+     "views": 91
     },
     {
      "embeddable": true,
-     "id": "RbtXeSZ0XjA",
-     "published": "2027-01-01T19:24:00+00:00",
-     "title": "Despite their young age, they amazed the committee.. A powerful recitation by Ibrahim Al-Kahlawi ...",
-     "views": 382
+     "id": "-YEkzuNQueM",
+     "published": "2027-01-01T21:50:33+00:00",
+     "title": "مواهب قرآنية وأصوات تخطف القلوب في حلقة جديدة من \" دولة التلاوة \"",
+     "views": 681
     },
     {
      "embeddable": true,
-     "id": "DhknqmxpeJQ",
-     "published": "2027-01-01T19:22:24+00:00",
-     "title": "4 May God exalt his status",
-     "views": 124
+     "id": "gjVRnT7KJ0Q",
+     "published": "2027-01-01T21:05:04+00:00",
+     "title": "وجاءت اللحظة الحاسمة!.. حقيقي لا خاسر مع القرآن، لحظة إعلان درجات المتسابقين وقرار لجنة التحكيم",
+     "views": 955
     },
     {
      "embeddable": true,
-     "id": "p5yLRpujIIs",
-     "published": "2027-01-01T19:21:36+00:00",
-     "title": "3 The First Reciter of Alexandria",
-     "views": 84
+     "id": "Ju-k2GLjr2k",
+     "published": "2027-01-01T21:04:36+00:00",
+     "title": "تلاوة عذبة لمحمود خليفة اللي هيملى قلبك بالطمأنينة بتلاوته وأدائه اللي يخترق القلوب",
+     "views": 204
     },
     {
      "embeddable": true,
-     "id": "HBED-zXNCjs",
-     "published": "2027-01-01T19:15:52+00:00",
-     "title": "آيات بينات من سورة التوبة تلاها علينا محمود محمد خليفة ومحمد محمود الخولي.. أبهروا اللجنة",
-     "views": 354
+     "id": "O6a1m1aNXBQ",
+     "published": "2027-01-01T21:01:17+00:00",
+     "title": "دولة التلاوة | ما أجمل أن تطمئن القلوب بكلام الله .. دقايق من السكينة هتعيشها بصوت محمد الخولي",
+     "views": 233
     },
     {
      "embeddable": true,
-     "id": "VKYFXwyKD6I",
-     "published": "2027-01-01T19:06:43+00:00",
-     "title": "1 Voices from Heaven",
-     "views": 967
+     "id": "5m1boh1yGn0",
+     "published": "2027-01-01T21:00:11+00:00",
+     "title": "الشيخ طه النعماني استفز محمد الخولي ونور الريس عشان يطلعوا أفضل ما عندهم ففاجأوا الحضور بالعظمة",
+     "views": 389
     }
    ],
    "host": null,
@@ -1666,59 +1701,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "v-cxgPcDgco",
-     "published": "2027-01-01T20:00:38+00:00",
-     "title": "Part 6",
-     "views": 6
+     "id": "Zf-gdbQqr2Q",
+     "published": "2027-01-01T23:56:27+00:00",
+     "title": "الكابتن | آخر تطورات السوبر المصري | الجمعة 1/1/2027 | الحلقة الكاملة",
+     "views": 77
     },
     {
      "embeddable": true,
-     "id": "_OitOBjkMLA",
-     "published": "2027-01-01T19:00:37+00:00",
-     "title": "He Beat Her in the Middle of the Street and Drew a Crowd - Gaafar El Omda",
-     "views": 286
+     "id": "cYQEwN3E3Mk",
+     "published": "2027-01-01T23:35:49+00:00",
+     "title": "الكابتن - علاء ميهوب وضياء السيد وأحمد جعفر في ضيافة الصقر أحمد حسن",
+     "views": 75
     },
     {
      "embeddable": true,
-     "id": "tcyri0MAFmo",
-     "published": "2027-01-01T18:35:07+00:00",
-     "title": "6 Women - \"New Beginnings\" | Friday 1/1/2027 | Full Episode",
-     "views": 57
+     "id": "dbtKr7_vL5k",
+     "published": "2027-01-01T22:47:15+00:00",
+     "title": "الكابتن - سؤال صريح من الصقر لــ ميهوب حول اعتذار الأهلي عن السوبر .. وتعليق ضياء السيد وأحمد جعفر",
+     "views": 456
     },
     {
      "embeddable": true,
-     "id": "fqYRlRnfxMY",
-     "published": "2027-01-01T18:29:04+00:00",
-     "title": "A Special Fashion Show by Hany El Behairy on Set El Setat 👗",
-     "views": 24
+     "id": "6MffbEj5bK4",
+     "published": "2027-01-01T22:45:01+00:00",
+     "title": "الكابتن - أحمد جعفر يعلق على أزمة قطاع الناشئين في الزمالك",
+     "views": 98
     },
     {
      "embeddable": true,
-     "id": "ApNO7IPOQXA",
-     "published": "2027-01-01T18:23:19+00:00",
-     "title": "ست ستات - البدايات الجديدة.. هل نحتاج دائماً للتغيير في حياتنا ؟",
-     "views": 66
+     "id": "Ihongdt3izg",
+     "published": "2027-01-01T22:42:01+00:00",
+     "title": "الكابتن - تشكيل الأفضل في عام 2026 من وجهة نظر ضياء السيد",
+     "views": 60
     },
     {
      "embeddable": true,
-     "id": "_V0d9IUz2pw",
-     "published": "2027-01-01T18:22:54+00:00",
-     "title": "Set Setat - Hany El Behairy: We Consider the Woman's Mind and Body in Our Designs",
-     "views": 35
+     "id": "Uz-3_Rv7fLA",
+     "published": "2027-01-01T22:38:32+00:00",
+     "title": "الكابتن - أحمد جعفر : توقعت هبوط أداء الزمالك بسبب ضغط المباريات",
+     "views": 150
     },
     {
      "embeddable": true,
-     "id": "K5RHYpdyvx8",
-     "published": "2027-01-01T18:00:08+00:00",
-     "title": "p9",
-     "views": 2232
+     "id": "ksaZoEqIarg",
+     "published": "2027-01-01T22:37:53+00:00",
+     "title": "الكابتن - ضياء السيد : دائماً ما يكون الشوط الأول بعيد عن الأهلي في الفترة الأخيرة",
+     "views": 61
     },
     {
      "embeddable": true,
-     "id": "hkdRqW2khJI",
-     "published": "2027-01-01T15:48:56+00:00",
-     "title": "A Door to Livelihood | The Last Family Making Egyptian Tarbooshes in Al-Ghuriya | Friday, 01/01/2...",
-     "views": 373
+     "id": "FEYuRpXtqeI",
+     "published": "2027-01-01T22:37:24+00:00",
+     "title": "الكابتن - علاء ميهوب : الأهلي لم يكن جيداً على المستوى الفني أمام السويس بتروجت",
+     "views": 50
     }
    ],
    "host": null,
@@ -1743,59 +1778,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "JecbuIYZs_I",
+     "published": "2027-01-01T21:13:15+00:00",
+     "title": "في رحاب أم العواجز ..  تلاوة عطرة وابتهالات روحانية استعدادا لمولد السيدة زينب",
+     "views": 66
+    },
+    {
+     "embeddable": true,
+     "id": "2vLw-o6KSdg",
+     "published": "2027-01-01T21:08:12+00:00",
+     "title": "كأس مصر ..  كواليس فوز الأهلي على بتروجيت السويس في الوقت الإضافي",
+     "views": 358
+    },
+    {
+     "embeddable": true,
+     "id": "pvQtSsX82Ro",
+     "published": "2027-01-01T20:30:49+00:00",
+     "title": "سنة الجبر بعد الصبر .. بشرى سارة ومفاجآت سعيدة لمواليد برج القوس في 2027",
+     "views": 922
+    },
+    {
+     "embeddable": true,
+     "id": "Aj0cSGi4_UE",
+     "published": "2027-01-01T20:30:05+00:00",
+     "title": "خلي بالك من صحتك .. عقود ونجاحات مهنية في طريق برج العقرب خلال 2027",
+     "views": 167
+    },
+    {
+     "embeddable": true,
+     "id": "GRYn5V82KG4",
+     "published": "2027-01-01T20:29:21+00:00",
+     "title": "الحب على الأبواب .. برج الميزان يعيش أوقات رومانسية استثنائية في 2027 مع هالة حافظ",
+     "views": 291
+    },
+    {
+     "embeddable": true,
+     "id": "3t6ZFm-v9Co",
+     "published": "2027-01-01T20:28:36+00:00",
+     "title": "مفاجآت مهنية وفلوس في الطريق.. توقعات برج العذراء في 2027 مع هالة حافظ",
+     "views": 187
+    },
+    {
+     "embeddable": true,
      "id": "HA4vGLe_V4k",
      "published": "2027-01-01T19:52:35+00:00",
      "title": "جبرك يارب ..  ابتهالات أمام مقام السيدة زينب مع اقتراب ذكرى مولدها",
-     "views": 18
+     "views": 100
     },
     {
      "embeddable": true,
      "id": "F54ePn-2iS4",
      "published": "2027-01-01T18:14:04+00:00",
      "title": "كأس مصر ..   رد فعل جماهير الأهلي مع اللاعبين بعد الفوز على بتروجيت السويس",
-     "views": 236
-    },
-    {
-     "embeddable": true,
-     "id": "sdsIAfylg94",
-     "published": "2027-01-01T18:08:59+00:00",
-     "title": "كأس مصر  ..   رد فعل دكة بتروجيت السويس بعد الهدف الثاني للأهلي",
-     "views": 46
-    },
-    {
-     "embeddable": true,
-     "id": "HjawNBTTFVU",
-     "published": "2027-01-01T18:04:35+00:00",
-     "title": "احتفال دكة الأهلي وصدمة عبد الرؤوف بعد هدف الشحات",
-     "views": 196
-    },
-    {
-     "embeddable": true,
-     "id": "mS9S-4DfPX4",
-     "published": "2027-01-01T17:59:23+00:00",
-     "title": "قسمة ونصيب  ..  ماذا قالت ملك زاهر بعد فسخ خطوبتها",
-     "views": 512
-    },
-    {
-     "embeddable": true,
-     "id": "R7s4ujc4IQ0",
-     "published": "2027-01-01T17:55:12+00:00",
-     "title": "مصطفى شوبير وزوجته يدعمان لاعبي الأهلي أمام بتروجيت السويس",
-     "views": 114
-    },
-    {
-     "embeddable": true,
-     "id": "_ZLo7pBwK9A",
-     "published": "2027-01-01T17:17:11+00:00",
-     "title": "تحذير عاجل من الصحة بسبب حقنة البرد",
-     "views": 1674
-    },
-    {
-     "embeddable": true,
-     "id": "HBQImwfcLwE",
-     "published": "2027-01-01T17:12:57+00:00",
-     "title": "الغائب الحاضر  ..  محمد منير يتصدر المشهد باحتفالات رأس السنة",
-     "views": 68
+     "views": 576
     }
    ],
    "host": null,
@@ -1820,59 +1855,59 @@
    "episodes": [
     {
      "embeddable": true,
+     "id": "Gd4qBpqYljc",
+     "published": "2027-01-01T21:02:38+00:00",
+     "title": "دولة التلاوة - «وَمَا تَدْرِي نَفْسٌ مَّاذَا تَكْسِبُ غَدًا»❤️",
+     "views": 1428
+    },
+    {
+     "embeddable": true,
+     "id": "cjzsaJWOZ4k",
+     "published": "2027-01-01T21:01:54+00:00",
+     "title": "دولة التلاوة - اللحظة الحاسمة.. مين هيكمل ومين لا في المراحل القادمة ؟ 💔",
+     "views": 1511
+    },
+    {
+     "embeddable": true,
+     "id": "bEUjbLwkX8Y",
+     "published": "2027-01-01T21:01:09+00:00",
+     "title": "دولة التلاوة - تحدي من نوع اخر بين المتسابقين قبل الاعلان عن الفائز والمستمر في السباق القرآني 😌😍",
+     "views": 686
+    },
+    {
+     "embeddable": true,
+     "id": "EO_ORZG2QRU",
+     "published": "2027-01-01T20:57:28+00:00",
+     "title": "دولة التلاوة الموسم الثاني | آية عبد الرحمن | 1 يناير 2027 | الحلقة الكاملة | حلقة رقم 15",
+     "views": 12414
+    },
+    {
+     "embeddable": true,
+     "id": "jE5wBDG-4-o",
+     "published": "2027-01-01T20:51:38+00:00",
+     "title": "دولة التلاوة - المواجهة الأخيرة بين محمود محمد خليفة ونور الريس 🔥👏",
+     "views": 803
+    },
+    {
+     "embeddable": true,
+     "id": "sDDBf4ImDDc",
+     "published": "2027-01-01T20:32:14+00:00",
+     "title": "دولة التلاوة - إبراهيم الكحلاوي ومحمود محمود الخولي في منافسة شريفة ببعض الآيات من سورة لقمان ✅👏",
+     "views": 324
+    },
+    {
+     "embeddable": true,
+     "id": "HliZJ1BSsfM",
+     "published": "2027-01-01T20:19:42+00:00",
+     "title": "دولة التلاوة - ستحتار في أجمل تلاوة.. مواجهة في قمة التألق بين محمد محمود الخولي ونور الريس 😱🔥",
+     "views": 1454
+    },
+    {
+     "embeddable": true,
      "id": "lL_hfzwxePo",
      "published": "2027-01-01T20:05:27+00:00",
      "title": "دولة التلاوة -  وقوف طه النعماني من مكانه صوت الخولي 💥",
-     "views": 24
-    },
-    {
-     "embeddable": true,
-     "id": "PmFOklO3Stc",
-     "published": "2027-01-01T20:01:52+00:00",
-     "title": "دولة التلاوة - بجزء من سورة يونس.. منافسة بطابع خاص بين إبراهيم الكحلاوي ومحمود محمد خليفة 👏🔥",
-     "views": 51
-    },
-    {
-     "embeddable": true,
-     "id": "4KVMWww0g1Y",
-     "published": "2027-01-01T19:59:01+00:00",
-     "title": "الساعة 6 | الإعلامية عزة مصطفى | الجمعة 1 يناير 2027 | الحلقة الكاملة",
-     "views": 19
-    },
-    {
-     "embeddable": true,
-     "id": "biNS3lF_D3I",
-     "published": "2027-01-01T19:46:24+00:00",
-     "title": "مواجهة بين محمود محمد خليفة ومحمد محمود الخولي ببعض الآيات من سورة التوبة وإبداع في فضاء التلاوة 😍✨",
-     "views": 149
-    },
-    {
-     "embeddable": true,
-     "id": "Zaba52-3f2g",
-     "published": "2027-01-01T19:45:54+00:00",
-     "title": "دولة التلاوة يُكرم الشيخ إبراهيم المنصوري ❤️🌸",
-     "views": 18
-    },
-    {
-     "embeddable": true,
-     "id": "4gaeDo270vo",
-     "published": "2027-01-01T19:35:11+00:00",
-     "title": "دولة التلاوة - هل هذه أصوات على الأرض أم من الجنة 🤯😍",
-     "views": 382
-    },
-    {
-     "embeddable": true,
-     "id": "uepoirzbQwk",
-     "published": "2027-01-01T19:21:21+00:00",
-     "title": "كأنك في عالم أخر.. أصوات تقشعر لها الأبدان في المواجهة الأولى من إبراهيم الكحلاوي ونور الريس 😌❤️",
-     "views": 1033
-    },
-    {
-     "embeddable": true,
-     "id": "kXww2-BfOVU",
-     "published": "2027-01-01T19:18:09+00:00",
-     "title": "الساعة 6 - غزة على أعتاب مرحلة جديدة.. تحركات أمريكية لتنفيذ المرحلة الثانية من خطة السلام",
-     "views": 28
+     "views": 2075
     }
    ],
    "host": null,
@@ -1897,59 +1932,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "ocKN5huNXio",
-     "published": "2027-01-01T20:07:41+00:00",
-     "title": "مدير جمعية الإغاثة الطبية في غزة للقاهرة الإخبارية: الاحتلال مستمر في استهداف الكوادر الطبية",
-     "views": 3
+     "id": "zo-RabaU1uU",
+     "published": "2027-01-02T00:23:39+00:00",
+     "title": "مراسلنا: الضربة الإسرائيلية لمدينة مشهد الإيرانية كان الهدف منها اغتيال قيادي إيراني بارز",
+     "views": 231
     },
     {
      "embeddable": true,
-     "id": "CfTdNSJ3xGg",
-     "published": "2027-01-01T20:07:04+00:00",
-     "title": "بعد ضربة ترامب على هافانا.. هل تندلع مواجهات أوسع بين أمريكا وكوبا؟",
-     "views": 7
+     "id": "pzdBAYAbsMg",
+     "published": "2027-01-02T00:22:54+00:00",
+     "title": "مراسلتنا: عدة بلدات إسرائيلية فتحت الملاجئ تحسبا لأي هجمات إيرانية",
+     "views": 64
     },
     {
      "embeddable": true,
-     "id": "OJzrvq4FWPc",
-     "published": "2027-01-01T19:58:53+00:00",
-     "title": "مدير جمعية الإغاثة الطبية في غزة: الاحتلال مستمر في استهداف الكوادر الطبية رغم وقف إطلاق النار",
-     "views": 5
+     "id": "xeNNuNsOolI",
+     "published": "2027-01-02T00:21:37+00:00",
+     "title": "إعلام إسرائيلي: هجوم أمريكي إسرائيلي مشترك على إيران وعمليات اغتيال تستهدف قادة النظام الإيراني",
+     "views": 136
     },
     {
      "embeddable": true,
-     "id": "57_apPE4Dq0",
-     "published": "2027-01-01T19:54:19+00:00",
-     "title": "Dr. Al-Sadiq Mohamed Ahmed: Al-Burhan's accusations against Ethiopia reveal a regional plot to re...",
-     "views": 16
+     "id": "SgyP7S0BrPU",
+     "published": "2027-01-02T00:19:49+00:00",
+     "title": "مراسلتنا: صفارات الإنذار تدوي في جميع أنحاء إسرائيل",
+     "views": 60
     },
     {
      "embeddable": true,
-     "id": "i41DYinzkbk",
-     "published": "2027-01-01T19:50:31+00:00",
-     "title": "صور الأقمار الاصطناعية تكشف تحصينات إيرانية جديدة في جبل الفأس",
-     "views": 66
+     "id": "qGZnxifrSXo",
+     "published": "2027-01-02T00:06:35+00:00",
+     "title": "تغطية خاصة | ترامب يعلن استئناف الضربات على إيران.. وإعلام إسرائيلي: استهداف مجتبى خامنئي",
+     "views": 1707
     },
     {
      "embeddable": true,
-     "id": "De2YOXf-IkU",
-     "published": "2027-01-01T19:50:09+00:00",
-     "title": "Sudanese Foreign Minister: 251 Documented Drone Strikes Launched from Ethiopian Territory on Suda...",
-     "views": 40
+     "id": "Wqhd1aO-hzU",
+     "published": "2027-01-02T00:04:34+00:00",
+     "title": "تغطية خاصة | ترامب يعلن استئناف الضربات على إيران.. وإعلام إسرائيلي: استهداف مجتبى خامنئي",
+     "views": 1096
     },
     {
      "embeddable": true,
-     "id": "TI9W_uImBy8",
-     "published": "2027-01-01T19:49:55+00:00",
-     "title": "إسرائيل تخشى حرب استنزاف مع إيران.. وتترقب التحرك الأمريكي",
-     "views": 33
+     "id": "caefrJZGafs",
+     "published": "2027-01-01T23:59:58+00:00",
+     "title": "مراسلنا: جمود المفاوضات ووصولها لطريق مسدود سبب لجوء ترامب إلى قرار توجيه ضربة",
+     "views": 82
     },
     {
      "embeddable": true,
-     "id": "rnOn6uXyZOI",
-     "published": "2027-01-01T19:49:47+00:00",
-     "title": "24 Hours Separate the Region from an Escalation Scenario.. A Potential U.S.-Israeli Strike Agains...",
-     "views": 45
+     "id": "hWERnQJCYRg",
+     "published": "2027-01-01T23:59:57+00:00",
+     "title": "الباحث السياسي باسم أبوسمية: المفاوضات المباشرة بين الولايات المتحدة وإيران وصلت إلى نفق مسدود",
+     "views": 22
     }
    ],
    "host": null,
@@ -1978,59 +2013,59 @@
    "episodes": [
     {
      "embeddable": true,
-     "id": "z9__LY8JQPw",
-     "published": "2027-01-01T18:47:00+00:00",
-     "title": "العالم يودع 2026 ويستقبل عام الجديد بالامل والفرح",
-     "views": 5
-    },
-    {
-     "embeddable": true,
-     "id": "l-xh_hlKqic",
-     "published": "2027-01-01T18:42:13+00:00",
-     "title": "تطورات جوية عنيفة في الساعات الأولى من عام 2027",
-     "views": 7
-    },
-    {
-     "embeddable": true,
-     "id": "raTNn3aeh9Q",
-     "published": "2027-01-01T18:38:48+00:00",
-     "title": "محمد عبد الله: حزب الله مع بداية العام تلقى أوامر من الحرس الثورى بشكل مباشر لتصعيد احتجاجاته",
-     "views": 13
-    },
-    {
-     "embeddable": true,
-     "id": "XKmFHWJPx0g",
-     "published": "2027-01-01T18:36:02+00:00",
-     "title": "محمد حماده نائب رئيس تحرير الاهرام",
-     "views": 38
-    },
-    {
-     "embeddable": true,
-     "id": "jIr0bk3A0h0",
-     "published": "2027-01-01T18:33:33+00:00",
-     "title": "تصعيد ميداني في تعز وقوات الحكوميه تتصدر هجوم حوثي",
-     "views": 286
-    },
-    {
-     "embeddable": true,
-     "id": "7QXnObmT2lM",
-     "published": "2027-01-01T18:31:05+00:00",
-     "title": "د. تمارا حداد: نتنياهو يعول على سقوط حكومة حتى أبريل المقبل",
-     "views": 5
-    },
-    {
-     "embeddable": true,
-     "id": "bAWvJgrZGyQ",
-     "published": "2027-01-01T18:30:20+00:00",
-     "title": "انهيار ثلجى هائل يضرب مناطق سكنية فى كشمير ويؤدى لدفن المنازل ومقتل العشرات",
+     "id": "bPRhMtkp_rs",
+     "published": "2027-01-01T22:45:28+00:00",
+     "title": "العميد خالد حمادة : شغب واحتجاجات حزب الله تهدف لقلب المعادلة وتوظيف لبنان كورقة إيرانية",
      "views": 8
     },
     {
      "embeddable": true,
-     "id": "yFSS_HYnBkM",
-     "published": "2027-01-01T18:27:33+00:00",
-     "title": "استشهاد 18 فلسطينى فى قطاع غزة جنرال قوات الاحتلال الإسرائيلى منذ فجر اليوم",
-     "views": 4
+     "id": "hmvYQM1Phi0",
+     "published": "2027-01-01T22:44:27+00:00",
+     "title": "الجيش اللبنانى يقول إنه سوف يتعامل بكل حزم مع أى أعمال شغب تستهدف عناصره",
+     "views": 6
+    },
+    {
+     "embeddable": true,
+     "id": "_1EXick-ssk",
+     "published": "2027-01-01T22:37:08+00:00",
+     "title": "محمد صادق إسماعيل : ترامب يسعى لتحرك عسكرى ضد إيران قبل 3 يناير خشية قيود الكونجرس",
+     "views": 6
+    },
+    {
+     "embeddable": true,
+     "id": "m6WqbVXscS8",
+     "published": "2027-01-01T22:28:54+00:00",
+     "title": "الصراع الأمريكى الإيرانى بين استنفار عسكرى وحراك دبلوماسى لاحتواء التصعيد",
+     "views": 14
+    },
+    {
+     "embeddable": true,
+     "id": "Mvi-4Uq5oVc",
+     "published": "2027-01-01T22:22:21+00:00",
+     "title": "د. أيمن الرقب : خروقات الاحتلال مستمرة فى غزة ومماطلة تعطل مسار التهدئة",
+     "views": 7
+    },
+    {
+     "embeddable": true,
+     "id": "kMq-jgSd-zg",
+     "published": "2027-01-01T22:02:14+00:00",
+     "title": "نتنياهو يواصل التصعيد ضد إيران.. هل يسعى رئيس الوزراء السابق لفرض أجندته العسكرية | من القاهرة",
+     "views": 78
+    },
+    {
+     "embeddable": true,
+     "id": "Pep9FiwZCvw",
+     "published": "2027-01-01T21:56:48+00:00",
+     "title": "ماهر الفضالى : مقترحات أوروبية لتجفيف تمويل الإخوان وتضييق الخناق على التنظيم",
+     "views": 15
+    },
+    {
+     "embeddable": true,
+     "id": "FATvn2jw34A",
+     "published": "2027-01-01T21:50:19+00:00",
+     "title": "احتجاجات حزب الله فى بيروت .. تصعيد الشارع واختبار جديد لسلطة الدولة اللبنانية | من القاهرة",
+     "views": 65
     }
    ],
    "host": null,
