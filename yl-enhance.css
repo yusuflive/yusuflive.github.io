@@ -18,3 +18,7 @@
  .hero{padding:34px 0 18px}
 }
 @media(max-width:420px){.grid{grid-template-columns:1fr 1fr;gap:10px}.c-top{flex-direction:column;align-items:flex-start}.c-act .btn{font-size:.9rem;padding:10px 6px}}
+.yl-countries{display:flex;align-items:center;gap:12px;margin:16px auto 4px;padding:14px 16px;background:linear-gradient(135deg,#7c3aed,#4c1d95);border-radius:16px;color:#fff;box-shadow:0 8px 24px #0003}
+.yl-countries label{font-size:1.15rem;font-weight:800;white-space:nowrap}
+.yl-countries select{flex:1;min-height:52px;padding:10px 14px;border:0;border-radius:12px;background:#fff;color:#1f2937;font:inherit;font-size:1.05rem;font-weight:700;cursor:pointer}
+@media(max-width:560px){.yl-countries{flex-direction:column;align-items:stretch;margin-inline:12px}.yl-countries label{text-align:center}}

@@ -34,4 +34,8 @@ if(q&&q.parentNode){var c=document.createElement('button');c.type='button';c.cla
  q.parentNode.appendChild(c);
  q.addEventListener('input',function(){c.hidden=!q.value;});
  c.onclick=function(){q.value='';c.hidden=true;q.dispatchEvent(new Event('input',{bubbles:true}));q.focus();};}
+
+var cs=document.getElementById('ylCountrySelect');
+if(cs){var sync=function(){var m=location.hash.match(/#\/country\/([A-Z]{2})/);cs.value=m?m[1]:'';};sync();addEventListener('hashchange',sync);
+ cs.addEventListener('change',function(){if(cs.value)location.hash='#/country/'+cs.value;});}
 })();
