@@ -22,3 +22,9 @@
 .yl-countries label{font-size:1.15rem;font-weight:800;white-space:nowrap}
 .yl-countries select{flex:1;min-height:52px;padding:10px 14px;border:0;border-radius:12px;background:#fff;color:#1f2937;font:inherit;font-size:1.05rem;font-weight:700;cursor:pointer}
 @media(max-width:560px){.yl-countries{flex-direction:column;align-items:stretch;margin-inline:12px}.yl-countries label{text-align:center}}
+.yl-countries{flex-wrap:wrap}
+.yl-country-links{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.yl-country-links a{min-height:44px;display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#ffffff22;color:#fff;text-decoration:none;font-weight:700}
+.yl-country-links a:hover,.yl-country-links a:focus-visible{background:#ffffff38}
+.yl-country-links a.yl-off{opacity:.55;cursor:not-allowed}
+.yl-pod-note{align-self:center;font-size:.92rem;opacity:.92}

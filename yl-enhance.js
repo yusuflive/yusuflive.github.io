@@ -36,6 +36,37 @@ if(q&&q.parentNode){var c=document.createElement('button');c.type='button';c.cla
  c.onclick=function(){q.value='';c.hidden=true;q.dispatchEvent(new Event('input',{bubbles:true}));q.focus();};}
 
 var cs=document.getElementById('ylCountrySelect');
-if(cs){var sync=function(){var m=location.hash.match(/#\/country\/([A-Z]{2})/);cs.value=m?m[1]:'';};sync();addEventListener('hashchange',sync);
- cs.addEventListener('change',function(){if(cs.value)location.hash='#/country/'+cs.value;});}
+if(cs){
+ /* Countries with podcast chart data in data/shows.json (checked 2027-01-02).
+    Others have no podcast data yet: show a clear disabled state, never invent shows. */
+ var POD_CC={EG:1,SA:1,AE:1,KW:1,QA:1,BH:1,OM:1,JO:1,LB:1,IQ:1,MA:1,DZ:1,TN:1,YE:1};
+ var box=cs.closest('.yl-countries');
+ var links=document.createElement('nav');links.className='yl-country-links';links.setAttribute('aria-label',ar()?'محتوى الدولة المختارة':'Selected country content');
+ links.innerHTML='<a id="ylCRadio" href="#/arab">📻 '+(ar()?'إذاعات الدولة':'Country radio')+'</a>'
+  +'<a id="ylCTv" href="#/tv">📺 '+(ar()?'تلفزيون الدولة':'Country TV')+'</a>'
+  +'<a id="ylCPod" href="#/podcasts">🎙 '+(ar()?'بودكاست الدولة':'Country podcasts')+'</a>'
+  +'<a id="ylCYt" href="arab-youtube/">▶️ '+(ar()?'يوتيوب الدولة':'Country YouTube')+'</a>'
+  +'<span id="ylCPodNote" class="yl-pod-note" hidden></span>';
+ if(box)box.appendChild(links);
+ var nameOf=function(cc){var o=cs.querySelector('option[value="'+cc+'"]');return o?o.textContent:cc;};
+ var update=function(cc){
+  var r=document.getElementById('ylCRadio'),tv=document.getElementById('ylCTv'),pod=document.getElementById('ylCPod'),yt=document.getElementById('ylCYt'),note=document.getElementById('ylCPodNote');
+  if(!cc){r.href='#/arab';tv.href='#/tv';pod.href='#/podcasts';yt.href='arab-youtube/';pod.classList.remove('yl-off');pod.removeAttribute('aria-disabled');note.hidden=true;return;}
+  r.href='#/country/'+cc;tv.href='#/tv?c='+cc;yt.href='arab-youtube/#/c/'+cc;
+  if(POD_CC[cc]){pod.href='#/podcasts?c='+cc;pod.classList.remove('yl-off');pod.removeAttribute('aria-disabled');note.hidden=true;}
+  else{pod.removeAttribute('href');pod.classList.add('yl-off');pod.setAttribute('aria-disabled','true');note.hidden=false;
+   note.textContent=ar()?('لا توجد بيانات بودكاست لـ'+nameOf(cc)+' حالياً'):('No podcast data for '+nameOf(cc)+' yet');}
+ };
+ var fromHash=function(){
+  var h=location.hash||'',m=h.match(/#\/country\/([A-Z]{2})/);
+  if(m)return m[1];
+  m=h.match(/#\/(?:tv|podcasts)\?[^#]*\bc=([A-Z]{2})\b/);
+  return m?m[1]:'';
+ };
+ var sync=function(){var cc=fromHash();if(cc){cs.value=cc;try{localStorage.setItem('yl_country',cc);}catch(e){}}
+  else{try{cs.value=localStorage.getItem('yl_country')||'';}catch(e){cs.value='';}}
+  update(cs.value);};
+ sync();addEventListener('hashchange',sync);
+ cs.addEventListener('change',function(){if(cs.value){try{localStorage.setItem('yl_country',cs.value);}catch(e){}update(cs.value);location.hash='#/country/'+cs.value;}});
+}
 })();
