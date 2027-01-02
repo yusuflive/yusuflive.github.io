@@ -218,7 +218,7 @@ function stationsSearch(p, o) {
 if (window.YLC) stationsSearch = YLC.wrapSearch(stationsSearch); // admin overrides: hidden / edited / custom / featured stations
 
 /* ---------- constants ---------- */
-const ARAB = [['AE', 'الإمارات', 'UAE'], ['KW', 'الكويت', 'Kuwait'], ['QA', 'قطر', 'Qatar'], ['BH', 'البحرين', 'Bahrain'], ['OM', 'عمان', 'Oman'], ['JO', 'الأردن', 'Jordan'], ['LB', 'لبنان', 'Lebanon'], ['SY', 'سوريا', 'Syria'], ['IQ', 'العراق', 'Iraq'], ['PS', 'فلسطين', 'Palestine'], ['MA', 'المغرب', 'Morocco'], ['DZ', 'الجزائر', 'Algeria'], ['TN', 'تونس', 'Tunisia'], ['SD', 'السودان', 'Sudan'], ['YE', 'اليمن', 'Yemen'], ['LY', 'ليبيا', 'Libya']];
+const ARAB = [['AE', 'الإمارات', 'UAE'], ['KW', 'الكويت', 'Kuwait'], ['QA', 'قطر', 'Qatar'], ['BH', 'البحرين', 'Bahrain'], ['OM', 'عمان', 'Oman'], ['JO', 'الأردن', 'Jordan'], ['LB', 'لبنان', 'Lebanon'], ['SY', 'سوريا', 'Syria'], ['IQ', 'العراق', 'Iraq'], ['PS', 'فلسطين', 'Palestine'], ['MA', 'المغرب', 'Morocco'], ['DZ', 'الجزائر', 'Algeria'], ['TN', 'تونس', 'Tunisia'], ['SD', 'السودان', 'Sudan'], ['YE', 'اليمن', 'Yemen'], ['LY', 'ليبيا', 'Libya'], ['MR', 'موريتانيا', 'Mauritania'], ['DJ', 'جيبوتي', 'Djibouti'], ['KM', 'جزر القمر', 'Comoros'], ['SO', 'الصومال', 'Somalia']];
 const GULF = ['AE', 'KW', 'QA', 'BH', 'OM'];
 const WORLD = [['US', 'الولايات المتحدة', 'United States'], ['GB', 'المملكة المتحدة', 'United Kingdom'], ['FR', 'فرنسا', 'France'], ['DE', 'ألمانيا', 'Germany'], ['IT', 'إيطاليا', 'Italy'], ['TR', 'تركيا', 'Turkey'], ['IN', 'الهند', 'India'], ['JP', 'اليابان', 'Japan'], ['CA', 'كندا', 'Canada'], ['AU', 'أستراليا', 'Australia']];
 const CAT_TAGS = ['news', 'talk', 'music', 'pop', 'rock', 'classical', 'jazz', 'sports', 'religious', 'quran', 'arabic', 'english', 'international'];
@@ -480,14 +480,14 @@ async function pageHome() {
   <section class="sec"><div class="sec-h"><h2><span class="ccb">EG</span> ${t('sec_eg')}</h2><a href="#/country/EG">${t('view_all')}</a></div><div id="egH"></div></section>
   <section class="sec"><div class="sec-h"><h2><span class="ccb">SA</span> ${t('sec_sa')}</h2><a href="#/country/SA">${t('view_all')}</a></div><div id="saH"></div></section>
   <section class="sec"><div class="sec-h"><h2>${t('sec_cats')}</h2><a href="#/categories">${t('view_all')}</a></div><div class="chips" id="catH"></div></section>
-  <section class="sec"><div class="sec-h"><h2>${t('sec_top')}</h2></div><div id="topH"></div></section>
+  <section class="sec"><div class="sec-h"><h2>${lang === 'ar' ? 'إذاعات الدول العربية' : 'Arab countries radio'}</h2><a href="#/arab">${t('view_all')}</a></div><div class="chips">${[['EG','مصر','Egypt'],['SA','السعودية','Saudi Arabia'],...ARAB].map(c=>`<a class="chip" href="#/country/${c[0]}">${lang==='ar'?c[1]:c[2]}</a>`).join('')}</div></section>
   ${shareCard()}`;
   if (recents.length) { const r = $('#rec'); r.innerHTML = recents.slice(0, 6).map(s => { reg.set(s.stationuuid, s); return cardHTML(s); }).join(''); }
   const mini = (id, p) => { const h = $(id); h.innerHTML = skeleton(8); stationsSearch({ ...p, limit: 8 }).then(l => { keep(l); if (id === '#egH' && !recents.length && l[0]) { const hs = $('#heroSlot'); const hp = l.find(secure) || l[0]; if (hs) hs.innerHTML = `<div class="hero-card">${logoHTML(hp)}<div class="grow"><span>${t('sec_eg')}</span><b>${esc((hp.name||'').trim())}</b></div>${playBtn(hp, hp.stationuuid)}</div>`; } h.innerHTML = l.length ? `<div class="grid">${l.map(cardHTML).join('')}</div>` : `<div class="msg">${t('none')}</div>`; syncFavUI(); }).catch(() => h.innerHTML = errBox()); };
   locInit();
   shareInit();
   navShareInit(); { const nb = $('#navShare'); if (nb) nb.textContent = stt('nav'); }
-  mini('#egH', { countrycode: 'EG' }); mini('#saH', { countrycode: 'SA' }); mini('#topH', {});
+  mini('#egH', { countrycode: 'EG' }); mini('#saH', { countrycode: 'SA' });
   renderCatChips($('#catH'), 10);
   syncFavUI();
 }
@@ -538,7 +538,7 @@ const linkCards = arr => arr.map(x => `<article class="card"><div class="c-top">
 async function renderArabDirectory(host) {
   const secs = [
     ['إذاعة القرآن الكريم – مصر والسعودية', 'Quran Radio – Egypt & Saudi Arabia', 1], ['الإذاعات الرسمية المصرية', 'Official Egyptian radio', 2], ['الإذاعات الرسمية السعودية', 'Official Saudi radio', 3],
-    ['الإذاعات الرسمية العربية', 'Official Arab radio', 4], ['إذاعات القرآن الكريم من الدول العربية', 'Quran radio from Arab countries', 5], ['الإذاعات العربية الخاصة', 'Private Arab radio', 6], ['الإذاعات العالمية', 'World radio', 7]];
+    ['الإذاعات الرسمية العربية', 'Official Arab radio', 4], ['إذاعات القرآن الكريم من الدول العربية', 'Quran radio from Arab countries', 5], ['الإذاعات العربية الخاصة', 'Private Arab radio', 6]];
   host.innerHTML = secs.map(s => `<section class="sec" id="dsec${s[2]}"><div class="sec-h"><h2>${s[2]}. ${lang === 'ar' ? s[0] : s[1]}</h2></div><div class="grid">${'<div class="skel"></div>'.repeat(2)}</div></section>`).join('');
   const put = (i, list, extra = '') => { const sn = new Set(); list = list.filter(x => { const k = (x.name || '').trim().toLowerCase(); return !sn.has(k) && sn.add(k); }); if (!list.length) { const e = $('#dsec' + i); if (e) e.remove(); return; } const g = $('#dsec' + i + ' .grid'); keep(list); g.innerHTML = extra + list.map(cardHTML).join('') || `<div class="msg">${t('none')}</div>`; syncFavUI(); };
   let ver = [];
@@ -556,12 +556,11 @@ async function renderArabDirectory(host) {
     put(5, rows.slice(0, 12));
   } catch { $('#dsec5 .grid').innerHTML = errBox(); }
   $('#dsec6 .grid').outerHTML = '<div id="cc">' + skeleton(2) + '</div>';
-  $('#dsec7 .grid').outerHTML = `<div class="chips"><a class="chip" href="#/world">${lang === 'ar' ? 'تصفّح الإذاعات العالمية' : 'Browse world radio'}</a></div>`;
 }
 
 async function pageGroup(kind) {
   const list = kind === 'arab' ? ARAB : WORLD;
-  app.innerHTML = pageHead(t(kind === 'arab' ? 'arab_h' : 'world_h'), '') + (kind === 'arab' ? `<div class="chips"><a class="chip on" href="#/gulf">${lang === 'ar' ? 'إذاعات الخليج العربي' : 'Gulf Arab Radio'}</a><a class="chip" href="#/country/EG">${countryName('EG')}</a><a class="chip" href="#/country/SA">${countryName('SA')}</a></div>` : '') + (kind === 'arab' ? '<div id="dir"></div>' : `<div id="cc">${skeleton(6)}</div>`);
+  app.innerHTML = pageHead(t(kind === 'arab' ? 'arab_h' : 'world_h'), '') + (kind === 'arab' ? `<div class="chips"><a class="chip on" href="#/gulf">${lang === 'ar' ? 'إذاعات الخليج العربي' : 'Gulf Arab Radio'}</a>${[['EG','مصر','Egypt'],['SA','السعودية','Saudi Arabia'],...ARAB].map(c=>`<a class="chip" href="#/country/${c[0]}">${lang==='ar'?c[1]:c[2]}</a>`).join('')}</div>` : '') + (kind === 'arab' ? '<div id="dir"></div>' : `<div id="cc">${skeleton(6)}</div>`);
   if (kind === 'arab') { try { await renderArabDirectory($('#dir')); } catch (e) {} }
   try {
     const counts = await countryCounts();
@@ -604,7 +603,7 @@ async function pageSearch() {
     <button class="btn">${t('go')}</button></form><div id="list"></div>`;
   const sel = $('select[name=cc]');
   countryCounts().then(c => {
-    const ccs = Object.keys(c).filter(k => c[k] > 0);
+    const ccs = Object.keys(c).filter(k => c[k] > 0 && ARAB_CC().includes(k));
     const names = (() => { try { return new Intl.DisplayNames([lang], { type: 'region' }); } catch { return null; } })();
     const opts = ccs.map(k => [k, (names && names.of(k)) || k]).sort((a, b) => a[1].localeCompare(b[1], lang));
     sel.insertAdjacentHTML('beforeend', opts.map(([k, n]) => `<option value="${k}" ${v.cc === k ? 'selected' : ''}>${esc(n)} (${c[k]})</option>`).join(''));

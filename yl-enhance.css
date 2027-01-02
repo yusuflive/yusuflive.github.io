@@ -1,0 +1,20 @@
+/* Yusuf Live enhancement layer 2027-01-02: touch, player, focus. Additive only. */
+:focus-visible{outline:3px solid #a78bfa;outline-offset:2px}
+.btn,.chip,.ib,.pbtn,.nav a,.langbtn{min-height:44px}
+.ib{min-width:44px}
+.c-act .btn{padding:11px 14px;font-size:1rem}
+.player{padding-bottom:calc(10px + env(safe-area-inset-bottom));border-radius:18px 18px 0 0}
+.pbtn.big{width:58px;height:58px}
+.yl-tool{font-size:.85rem;font-weight:700;white-space:nowrap}
+.yl-tool.on{color:#fbbf24;border-color:#fbbf2466}
+.hsearch input{padding-inline-end:42px;min-height:44px}
+.yl-clear{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;border-radius:50%;background:#ffffff14;color:#fff;font-size:1rem}
+.yl-clear[hidden]{display:none}
+@media(max-width:860px){
+ .player{padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+ .p-vol{gap:6px}.p-vol .txt{display:none}
+ .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+ .card{padding:12px}
+ .hero{padding:34px 0 18px}
+}
+@media(max-width:420px){.grid{grid-template-columns:1fr 1fr;gap:10px}.c-top{flex-direction:column;align-items:flex-start}.c-act .btn{font-size:.9rem;padding:10px 6px}}
